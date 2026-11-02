@@ -15,6 +15,7 @@ SERIES = [
     ("Neural network (MLP)",   "#eda100", "^", "-"),
     ("Random forest",          "#e87ba4", "D", "-"),
     ("Deep tree (unlimited)",  "#008300", "v", "-"),
+    ("AdaBoost (depth-5 trees)", "#6250d6", "P", "-"),
 ]
 INK, MUTED, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 
@@ -44,7 +45,7 @@ for ax, metric, title in [(axes[0], "accuracy_mean", "Test accuracy"), (axes[1],
     ax.tick_params(colors=MUTED)
 axes[0].set_ylabel("Score on the full test set", color=MUTED)
 handles, labels = axes[0].get_legend_handles_labels()
-fig.legend(handles, labels, loc="lower center", ncol=3, frameon=False, fontsize=9.5,
+fig.legend(handles, labels, loc="lower center", ncol=4, frameon=False, fontsize=9.5,
            bbox_to_anchor=(0.5, -0.01))
 fig.suptitle("Random data, so the true accuracy is 50%: every point above the dotted line is leakage",
              x=0.01, ha="left", color=INK, fontsize=12)

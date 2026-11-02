@@ -1,7 +1,7 @@
 """
 Train-test contamination experiment on a synthetic dataset.
 
-Setup:
+Setup (following the supervisor's suggestion):
   * Features and target are random and binary, and the target is independent of
     the features. A model therefore cannot learn anything real, and the honest
     test accuracy is 50% (AUC 0.5).
@@ -31,6 +31,8 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 N_TRAIN, N_TEST, N_FEATURES = 1000, 1000, 20
 LEVELS = [0.0, 0.05, 0.10, 0.20, 0.30, 0.50, 0.75, 1.00]
 SEEDS = range(20)
+import os
+ONLY = [x for x in os.environ.get("ONLY", "").split("|") if x]
 
 
 def models(seed):
@@ -38,6 +40,8 @@ def models(seed):
         "Logistic regression": LogisticRegression(max_iter=1000),
         "Shallow tree (depth 3)": DecisionTreeClassifier(max_depth=3, random_state=seed),
         "AdaBoost (stumps)": AdaBoostClassifier(n_estimators=100, random_state=seed),
+        "AdaBoost (depth-5 trees)": AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=5),
+                                                       n_estimators=100, random_state=seed),
         "Deep tree (unlimited)": DecisionTreeClassifier(random_state=seed),
         "Random forest": RandomForestClassifier(n_estimators=200, random_state=seed, n_jobs=-1),
         "Neural network (MLP)": MLPClassifier(hidden_layer_sizes=(100,), max_iter=500, random_state=seed),
@@ -62,6 +66,8 @@ for seed in SEEDS:
         is_leaked[leaked] = True
 
         for name, m in models(seed).items():
+            if ONLY and name not in ONLY:
+                continue
             m.fit(Xc, yc)
             pred = m.predict(X_test)
             proba = m.predict_proba(X_test)[:, 1]
@@ -75,6 +81,9 @@ for seed in SEEDS:
     print(f"seed {seed} done", flush=True)
 
 raw = pd.DataFrame(rows)
+if ONLY:  # merge new models into existing raw results
+    old = pd.read_csv(f"{OUT}/results_raw.csv")
+    raw = pd.concat([old[~old.model.isin(ONLY)], raw], ignore_index=True)
 raw.to_csv(f"{OUT}/results_raw.csv", index=False)
 summary = (raw.groupby(["model", "contamination"])
            .agg(accuracy_mean=("accuracy", "mean"), accuracy_sd=("accuracy", "std"),
