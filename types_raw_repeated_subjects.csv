@@ -1,0 +1,1681 @@
+experiment,level,condition,share_seen,seed,model,accuracy,auc,acc_leaked_rows,acc_clean_rows
+repeated_subjects,1,leaky,0.0,0,Logistic regression,0.524,0.513910500778028,,0.524
+repeated_subjects,1,leaky,0.0,0,Shallow tree (depth 3),0.489,0.4877195579040845,,0.489
+repeated_subjects,1,leaky,0.0,0,AdaBoost (stumps),0.512,0.4925317311423211,,0.512
+repeated_subjects,1,leaky,0.0,0,AdaBoost (depth-5 trees),0.464,0.46336068098451544,,0.464
+repeated_subjects,1,leaky,0.0,0,Deep tree (unlimited),0.52,0.5198507146257265,,0.52
+repeated_subjects,1,leaky,0.0,0,Random forest,0.492,0.4920797148697353,,0.492
+repeated_subjects,1,leaky,0.0,0,Neural network (MLP),0.53,0.5403874539483421,,0.53
+repeated_subjects,1,clean,0.0,0,Logistic regression,0.504,0.505182186558716,,0.504
+repeated_subjects,1,clean,0.0,0,Shallow tree (depth 3),0.485,0.4727850202607294,,0.485
+repeated_subjects,1,clean,0.0,0,AdaBoost (stumps),0.471,0.479725270109724,,0.471
+repeated_subjects,1,clean,0.0,0,AdaBoost (depth-5 trees),0.485,0.492257721277966,,0.485
+repeated_subjects,1,clean,0.0,0,Deep tree (unlimited),0.514,0.5139585025060902,,0.514
+repeated_subjects,1,clean,0.0,0,Random forest,0.51,0.4941077878803637,,0.51
+repeated_subjects,1,clean,0.0,0,Neural network (MLP),0.508,0.5270229728270218,,0.508
+repeated_subjects,2,leaky,0.498,0,Logistic regression,0.535,0.5401039100461066,0.5060240963855421,0.5637450199203188
+repeated_subjects,2,leaky,0.498,0,Shallow tree (depth 3),0.536,0.5490047628775953,0.536144578313253,0.5358565737051793
+repeated_subjects,2,leaky,0.498,0,AdaBoost (stumps),0.537,0.5544486238127857,0.5401606425702812,0.5338645418326693
+repeated_subjects,2,leaky,0.498,0,AdaBoost (depth-5 trees),0.542,0.5725066996743298,0.608433734939759,0.4760956175298805
+repeated_subjects,2,leaky,0.498,0,Deep tree (unlimited),0.537,0.5367490656507998,0.5682730923694779,0.5059760956175299
+repeated_subjects,2,leaky,0.498,0,Random forest,0.582,0.613754261153105,0.6506024096385542,0.5139442231075697
+repeated_subjects,2,leaky,0.498,0,Neural network (MLP),0.572,0.5967296776545331,0.6124497991967871,0.5318725099601593
+repeated_subjects,2,clean,0.0,0,Logistic regression,0.502,0.5023600377606042,,0.502
+repeated_subjects,2,clean,0.0,0,Shallow tree (depth 3),0.509,0.5141222259556153,,0.509
+repeated_subjects,2,clean,0.0,0,AdaBoost (stumps),0.487,0.47843965503448055,,0.487
+repeated_subjects,2,clean,0.0,0,AdaBoost (depth-5 trees),0.487,0.47101553624857995,,0.487
+repeated_subjects,2,clean,0.0,0,Deep tree (unlimited),0.527,0.5270044320709132,,0.527
+repeated_subjects,2,clean,0.0,0,Random forest,0.479,0.47093553496855944,,0.479
+repeated_subjects,2,clean,0.0,0,Neural network (MLP),0.481,0.4700595209523352,,0.481
+repeated_subjects,4,leaky,0.876,0,Logistic regression,0.525,0.5244948818157453,0.5388127853881278,0.4274193548387097
+repeated_subjects,4,leaky,0.876,0,Shallow tree (depth 3),0.528,0.5356232824381678,0.5342465753424658,0.4838709677419355
+repeated_subjects,4,leaky,0.876,0,AdaBoost (stumps),0.53,0.5525918933081592,0.5342465753424658,0.5
+repeated_subjects,4,leaky,0.876,0,AdaBoost (depth-5 trees),0.656,0.7438227776199943,0.6735159817351598,0.532258064516129
+repeated_subjects,4,leaky,0.876,0,Deep tree (unlimited),0.542,0.541947510110364,0.5582191780821918,0.4274193548387097
+repeated_subjects,4,leaky,0.876,0,Random forest,0.686,0.7736658519706708,0.7191780821917808,0.45161290322580644
+repeated_subjects,4,leaky,0.876,0,Neural network (MLP),0.716,0.775003900140405,0.7328767123287672,0.5967741935483871
+repeated_subjects,4,clean,0.0,0,Logistic regression,0.445,0.43086921007111284,,0.445
+repeated_subjects,4,clean,0.0,0,Shallow tree (depth 3),0.458,0.4711704785700557,,0.458
+repeated_subjects,4,clean,0.0,0,AdaBoost (stumps),0.434,0.42049658850663085,,0.434
+repeated_subjects,4,clean,0.0,0,AdaBoost (depth-5 trees),0.471,0.457992984816452,,0.471
+repeated_subjects,4,clean,0.0,0,Deep tree (unlimited),0.488,0.4881158306105452,,0.488
+repeated_subjects,4,clean,0.0,0,Random forest,0.477,0.45610104747261193,,0.477
+repeated_subjects,4,clean,0.0,0,Neural network (MLP),0.51,0.5009409635466718,,0.51
+repeated_subjects,5,leaky,0.93,0,Logistic regression,0.58,0.6150101679716898,0.5881720430107527,0.4714285714285714
+repeated_subjects,5,leaky,0.93,0,Shallow tree (depth 3),0.553,0.5788878480728892,0.5666666666666667,0.37142857142857144
+repeated_subjects,5,leaky,0.93,0,AdaBoost (stumps),0.602,0.6374997998430769,0.6043010752688172,0.5714285714285714
+repeated_subjects,5,leaky,0.93,0,AdaBoost (depth-5 trees),0.731,0.8104594001697332,0.7419354838709677,0.5857142857142857
+repeated_subjects,5,leaky,0.93,0,Deep tree (unlimited),0.604,0.6031288530207681,0.621505376344086,0.37142857142857144
+repeated_subjects,5,leaky,0.93,0,Random forest,0.76,0.846323517637828,0.7741935483870968,0.5714285714285714
+repeated_subjects,5,leaky,0.93,0,Neural network (MLP),0.724,0.7956958255272133,0.7494623655913979,0.38571428571428573
+repeated_subjects,5,clean,0.0,0,Logistic regression,0.495,0.5047422680412371,,0.495
+repeated_subjects,5,clean,0.0,0,Shallow tree (depth 3),0.547,0.5433510159143229,,0.547
+repeated_subjects,5,clean,0.0,0,AdaBoost (stumps),0.525,0.5557021319187269,,0.525
+repeated_subjects,5,clean,0.0,0,AdaBoost (depth-5 trees),0.515,0.5065679111200081,,0.515
+repeated_subjects,5,clean,0.0,0,Deep tree (unlimited),0.514,0.5153638274447002,,0.514
+repeated_subjects,5,clean,0.0,0,Random forest,0.523,0.539973976578921,,0.523
+repeated_subjects,5,clean,0.0,0,Neural network (MLP),0.491,0.4952937643879491,,0.491
+repeated_subjects,10,leaky,1.0,0,Logistic regression,0.581,0.6143619598217169,0.581,
+repeated_subjects,10,leaky,1.0,0,Shallow tree (depth 3),0.545,0.5806391705962147,0.545,
+repeated_subjects,10,leaky,1.0,0,AdaBoost (stumps),0.621,0.6676429978683547,0.621,
+repeated_subjects,10,leaky,1.0,0,AdaBoost (depth-5 trees),0.852,0.9273423874426716,0.852,
+repeated_subjects,10,leaky,1.0,0,Deep tree (unlimited),0.674,0.6738744267166203,0.674,
+repeated_subjects,10,leaky,1.0,0,Random forest,0.832,0.915182320263549,0.832,
+repeated_subjects,10,leaky,1.0,0,Neural network (MLP),0.875,0.9509358245591369,0.875,
+repeated_subjects,10,clean,0.0,0,Logistic regression,0.524,0.5280208333333333,,0.524
+repeated_subjects,10,clean,0.0,0,Shallow tree (depth 3),0.49,0.4664823717948718,,0.49
+repeated_subjects,10,clean,0.0,0,AdaBoost (stumps),0.513,0.48176883012820515,,0.513
+repeated_subjects,10,clean,0.0,0,AdaBoost (depth-5 trees),0.498,0.48531650641025637,,0.498
+repeated_subjects,10,clean,0.0,0,Deep tree (unlimited),0.493,0.49062500000000003,,0.493
+repeated_subjects,10,clean,0.0,0,Random forest,0.52,0.5078084935897437,,0.52
+repeated_subjects,10,clean,0.0,0,Neural network (MLP),0.529,0.5356610576923077,,0.529
+repeated_subjects,20,leaky,1.0,0,Logistic regression,0.63,0.687593725116108,0.63,
+repeated_subjects,20,leaky,1.0,0,Shallow tree (depth 3),0.648,0.6773855189390418,0.648,
+repeated_subjects,20,leaky,1.0,0,AdaBoost (stumps),0.714,0.7730932623009794,0.714,
+repeated_subjects,20,leaky,1.0,0,AdaBoost (depth-5 trees),0.948,0.988274002724344,0.948,
+repeated_subjects,20,leaky,1.0,0,Deep tree (unlimited),0.801,0.8008662120703802,0.801,
+repeated_subjects,20,leaky,1.0,0,Random forest,0.952,0.9907598656421408,0.952,
+repeated_subjects,20,leaky,1.0,0,Neural network (MLP),0.954,0.9905052162700738,0.954,
+repeated_subjects,20,clean,0.0,0,Logistic regression,0.541,0.5314533011272142,,0.541
+repeated_subjects,20,clean,0.0,0,Shallow tree (depth 3),0.487,0.4721175523349437,,0.487
+repeated_subjects,20,clean,0.0,0,AdaBoost (stumps),0.501,0.5138264895330112,,0.501
+repeated_subjects,20,clean,0.0,0,AdaBoost (depth-5 trees),0.542,0.5527495974235105,,0.542
+repeated_subjects,20,clean,0.0,0,Deep tree (unlimited),0.456,0.45539452495974236,,0.456
+repeated_subjects,20,clean,0.0,0,Random forest,0.546,0.5650563607085346,,0.546
+repeated_subjects,20,clean,0.0,0,Neural network (MLP),0.505,0.5297423510466989,,0.505
+repeated_subjects,1,leaky,0.0,1,Logistic regression,0.527,0.5158180632722531,,0.527
+repeated_subjects,1,leaky,0.0,1,Shallow tree (depth 3),0.495,0.5028420113680455,,0.495
+repeated_subjects,1,leaky,0.0,1,AdaBoost (stumps),0.504,0.5094000376001504,,0.504
+repeated_subjects,1,leaky,0.0,1,AdaBoost (depth-5 trees),0.515,0.5241740966963868,,0.515
+repeated_subjects,1,leaky,0.0,1,Deep tree (unlimited),0.486,0.48592594370377484,,0.486
+repeated_subjects,1,leaky,0.0,1,Random forest,0.506,0.49591398365593464,,0.506
+repeated_subjects,1,leaky,0.0,1,Neural network (MLP),0.469,0.4708378833515334,,0.469
+repeated_subjects,1,clean,0.0,1,Logistic regression,0.486,0.49463691086065575,,0.486
+repeated_subjects,1,clean,0.0,1,Shallow tree (depth 3),0.49,0.5015308817879098,,0.49
+repeated_subjects,1,clean,0.0,1,AdaBoost (stumps),0.478,0.4773049276383196,,0.478
+repeated_subjects,1,clean,0.0,1,AdaBoost (depth-5 trees),0.474,0.47640240778688525,,0.474
+repeated_subjects,1,clean,0.0,1,Deep tree (unlimited),0.507,0.5067398821721312,,0.507
+repeated_subjects,1,clean,0.0,1,Random forest,0.49,0.506741883324795,,0.49
+repeated_subjects,1,clean,0.0,1,Neural network (MLP),0.517,0.5072081518954918,,0.517
+repeated_subjects,2,leaky,0.506,1,Logistic regression,0.512,0.5128018434654591,0.5395256916996047,0.48380566801619435
+repeated_subjects,2,leaky,0.506,1,Shallow tree (depth 3),0.508,0.51029948312557,0.5118577075098815,0.5040485829959515
+repeated_subjects,2,leaky,0.506,1,AdaBoost (stumps),0.502,0.4930630010721544,0.5276679841897233,0.4757085020242915
+repeated_subjects,2,leaky,0.506,1,AdaBoost (depth-5 trees),0.574,0.5960858363604359,0.6225296442687747,0.5242914979757085
+repeated_subjects,2,leaky,0.506,1,Deep tree (unlimited),0.524,0.5235233873677809,0.5434782608695652,0.5040485829959515
+repeated_subjects,2,leaky,0.506,1,Random forest,0.576,0.6029688275111615,0.6403162055335968,0.5101214574898786
+repeated_subjects,2,leaky,0.506,1,Neural network (MLP),0.567,0.5969619625226033,0.6205533596837944,0.5121457489878543
+repeated_subjects,2,clean,0.0,1,Logistic regression,0.459,0.4615046018407363,,0.459
+repeated_subjects,2,clean,0.0,1,Shallow tree (depth 3),0.456,0.4513085234093637,,0.456
+repeated_subjects,2,clean,0.0,1,AdaBoost (stumps),0.479,0.4757643057222889,,0.479
+repeated_subjects,2,clean,0.0,1,AdaBoost (depth-5 trees),0.507,0.4964585834333733,,0.507
+repeated_subjects,2,clean,0.0,1,Deep tree (unlimited),0.506,0.5056022408963585,,0.506
+repeated_subjects,2,clean,0.0,1,Random forest,0.485,0.47673069227691073,,0.485
+repeated_subjects,2,clean,0.0,1,Neural network (MLP),0.519,0.5112725090036014,,0.519
+repeated_subjects,4,leaky,0.884,1,Logistic regression,0.515,0.5230215625763015,0.5169683257918553,0.5
+repeated_subjects,4,leaky,0.884,1,Shallow tree (depth 3),0.5,0.5076411654278292,0.5203619909502263,0.3448275862068966
+repeated_subjects,4,leaky,0.884,1,AdaBoost (stumps),0.563,0.5796518446469813,0.5769230769230769,0.45689655172413796
+repeated_subjects,4,leaky,0.884,1,AdaBoost (depth-5 trees),0.698,0.7596695366067462,0.7228506787330317,0.5086206896551724
+repeated_subjects,4,leaky,0.884,1,Deep tree (unlimited),0.589,0.5896325916319433,0.6040723981900452,0.47413793103448276
+repeated_subjects,4,leaky,0.884,1,Random forest,0.694,0.7627236011543803,0.7307692307692307,0.41379310344827586
+repeated_subjects,4,leaky,0.884,1,Neural network (MLP),0.702,0.779522957519283,0.7307692307692307,0.4827586206896552
+repeated_subjects,4,clean,0.0,1,Logistic regression,0.456,0.46246552055936885,,0.456
+repeated_subjects,4,clean,0.0,1,Shallow tree (depth 3),0.434,0.432845275514786,,0.434
+repeated_subjects,4,clean,0.0,1,AdaBoost (stumps),0.467,0.45660000641477966,,0.467
+repeated_subjects,4,clean,0.0,1,AdaBoost (depth-5 trees),0.491,0.48662117518763226,,0.491
+repeated_subjects,4,clean,0.0,1,Deep tree (unlimited),0.494,0.49619924305600105,,0.494
+repeated_subjects,4,clean,0.0,1,Random forest,0.471,0.45293155430110976,,0.471
+repeated_subjects,4,clean,0.0,1,Neural network (MLP),0.509,0.510335813714799,,0.509
+repeated_subjects,5,leaky,0.95,1,Logistic regression,0.563,0.5892816978343294,0.5736842105263158,0.36
+repeated_subjects,5,leaky,0.95,1,Shallow tree (depth 3),0.532,0.5348186170554592,0.5389473684210526,0.4
+repeated_subjects,5,leaky,0.95,1,AdaBoost (stumps),0.557,0.6030842330184436,0.5610526315789474,0.48
+repeated_subjects,5,leaky,0.95,1,AdaBoost (depth-5 trees),0.705,0.7767415333204806,0.7305263157894737,0.22
+repeated_subjects,5,leaky,0.95,1,Deep tree (unlimited),0.601,0.6010940813572393,0.6136842105263158,0.36
+repeated_subjects,5,leaky,0.95,1,Random forest,0.732,0.8035332722832723,0.7568421052631579,0.26
+repeated_subjects,5,leaky,0.95,1,Neural network (MLP),0.71,0.7934499710815499,0.728421052631579,0.36
+repeated_subjects,5,clean,0.0,1,Logistic regression,0.464,0.4641543563460959,,0.464
+repeated_subjects,5,clean,0.0,1,Shallow tree (depth 3),0.439,0.45529092553512207,,0.439
+repeated_subjects,5,clean,0.0,1,AdaBoost (stumps),0.498,0.5083207717817304,,0.498
+repeated_subjects,5,clean,0.0,1,AdaBoost (depth-5 trees),0.482,0.47698120791880216,,0.482
+repeated_subjects,5,clean,0.0,1,Deep tree (unlimited),0.488,0.4873078082604763,,0.488
+repeated_subjects,5,clean,0.0,1,Random forest,0.47,0.48202190734599537,,0.47
+repeated_subjects,5,clean,0.0,1,Neural network (MLP),0.516,0.5111807858506683,,0.516
+repeated_subjects,10,leaky,1.0,1,Logistic regression,0.601,0.641220008860672,0.601,
+repeated_subjects,10,leaky,1.0,1,Shallow tree (depth 3),0.577,0.5982315236697815,0.577,
+repeated_subjects,10,leaky,1.0,1,AdaBoost (stumps),0.63,0.690012640683491,0.63,
+repeated_subjects,10,leaky,1.0,1,AdaBoost (depth-5 trees),0.885,0.9539488926192228,0.885,
+repeated_subjects,10,leaky,1.0,1,Deep tree (unlimited),0.673,0.660683003361365,0.673,
+repeated_subjects,10,leaky,1.0,1,Random forest,0.873,0.954156183570363,0.873,
+repeated_subjects,10,leaky,1.0,1,Neural network (MLP),0.843,0.9316224378228759,0.843,
+repeated_subjects,10,clean,0.0,1,Logistic regression,0.53,0.4915151515151515,,0.53
+repeated_subjects,10,clean,0.0,1,Shallow tree (depth 3),0.54,0.48076161616161617,,0.54
+repeated_subjects,10,clean,0.0,1,AdaBoost (stumps),0.507,0.4794949494949495,,0.507
+repeated_subjects,10,clean,0.0,1,AdaBoost (depth-5 trees),0.547,0.527511111111111,,0.547
+repeated_subjects,10,clean,0.0,1,Deep tree (unlimited),0.506,0.4983838383838384,,0.506
+repeated_subjects,10,clean,0.0,1,Random forest,0.509,0.47148484848484845,,0.509
+repeated_subjects,10,clean,0.0,1,Neural network (MLP),0.516,0.48147878787878795,,0.516
+repeated_subjects,20,leaky,1.0,1,Logistic regression,0.649,0.6976634165116428,0.649,
+repeated_subjects,20,leaky,1.0,1,Shallow tree (depth 3),0.637,0.6790304862402976,0.637,
+repeated_subjects,20,leaky,1.0,1,AdaBoost (stumps),0.699,0.7636253929052538,0.699,
+repeated_subjects,20,leaky,1.0,1,AdaBoost (depth-5 trees),0.948,0.9880444544229906,0.948,
+repeated_subjects,20,leaky,1.0,1,Deep tree (unlimited),0.76,0.7615626403233048,0.76,
+repeated_subjects,20,leaky,1.0,1,Random forest,0.915,0.9733526044005388,0.915,
+repeated_subjects,20,leaky,1.0,1,Neural network (MLP),0.943,0.9897483802681378,0.943,
+repeated_subjects,20,clean,0.0,1,Logistic regression,0.595,0.569804,,0.595
+repeated_subjects,20,clean,0.0,1,Shallow tree (depth 3),0.473,0.47653199999999996,,0.473
+repeated_subjects,20,clean,0.0,1,AdaBoost (stumps),0.542,0.539334,,0.542
+repeated_subjects,20,clean,0.0,1,AdaBoost (depth-5 trees),0.524,0.5312680000000001,,0.524
+repeated_subjects,20,clean,0.0,1,Deep tree (unlimited),0.527,0.527,,0.527
+repeated_subjects,20,clean,0.0,1,Random forest,0.523,0.5436559999999999,,0.523
+repeated_subjects,20,clean,0.0,1,Neural network (MLP),0.487,0.502724,,0.487
+repeated_subjects,1,leaky,0.0,2,Logistic regression,0.505,0.492696,,0.505
+repeated_subjects,1,leaky,0.0,2,Shallow tree (depth 3),0.465,0.45981600000000006,,0.465
+repeated_subjects,1,leaky,0.0,2,AdaBoost (stumps),0.495,0.495058,,0.495
+repeated_subjects,1,leaky,0.0,2,AdaBoost (depth-5 trees),0.503,0.496232,,0.503
+repeated_subjects,1,leaky,0.0,2,Deep tree (unlimited),0.482,0.482,,0.482
+repeated_subjects,1,leaky,0.0,2,Random forest,0.481,0.48320399999999997,,0.481
+repeated_subjects,1,leaky,0.0,2,Neural network (MLP),0.507,0.5114960000000001,,0.507
+repeated_subjects,1,clean,0.0,2,Logistic regression,0.514,0.5093133644979508,,0.514
+repeated_subjects,1,clean,0.0,2,Shallow tree (depth 3),0.493,0.5002821625256147,,0.493
+repeated_subjects,1,clean,0.0,2,AdaBoost (stumps),0.527,0.544127417392418,,0.527
+repeated_subjects,1,clean,0.0,2,AdaBoost (depth-5 trees),0.542,0.5414598808913934,,0.542
+repeated_subjects,1,clean,0.0,2,Deep tree (unlimited),0.501,0.5004962858606558,,0.501
+repeated_subjects,1,clean,0.0,2,Random forest,0.514,0.5117607742059427,,0.514
+repeated_subjects,1,clean,0.0,2,Neural network (MLP),0.512,0.5207119300717213,,0.512
+repeated_subjects,2,leaky,0.518,2,Logistic regression,0.529,0.5305038832581757,0.5579150579150579,0.4979253112033195
+repeated_subjects,2,leaky,0.518,2,Shallow tree (depth 3),0.504,0.49675894989976754,0.5057915057915058,0.5020746887966805
+repeated_subjects,2,leaky,0.518,2,AdaBoost (stumps),0.49,0.4868937535761586,0.5057915057915058,0.4730290456431535
+repeated_subjects,2,leaky,0.518,2,AdaBoost (depth-5 trees),0.597,0.6194126897114666,0.6525096525096525,0.5373443983402489
+repeated_subjects,2,leaky,0.518,2,Deep tree (unlimited),0.554,0.5541075308399922,0.5598455598455598,0.5477178423236515
+repeated_subjects,2,leaky,0.518,2,Random forest,0.598,0.6268531004045311,0.6891891891891891,0.5
+repeated_subjects,2,leaky,0.518,2,Neural network (MLP),0.572,0.604199760722474,0.6621621621621622,0.475103734439834
+repeated_subjects,2,clean,0.0,2,Logistic regression,0.512,0.5087837512634162,,0.512
+repeated_subjects,2,clean,0.0,2,Shallow tree (depth 3),0.499,0.501275448813592,,0.499
+repeated_subjects,2,clean,0.0,2,AdaBoost (stumps),0.498,0.505282283294027,,0.498
+repeated_subjects,2,clean,0.0,2,AdaBoost (depth-5 trees),0.507,0.5323675217788901,,0.507
+repeated_subjects,2,clean,0.0,2,Deep tree (unlimited),0.495,0.49514286631050364,,0.495
+repeated_subjects,2,clean,0.0,2,Random forest,0.508,0.5278493045194206,,0.508
+repeated_subjects,2,clean,0.0,2,Neural network (MLP),0.529,0.5197373698480692,,0.529
+repeated_subjects,4,leaky,0.88,2,Logistic regression,0.554,0.5633330133282132,0.5568181818181818,0.5333333333333333
+repeated_subjects,4,leaky,0.88,2,Shallow tree (depth 3),0.505,0.5255884094145507,0.5204545454545455,0.39166666666666666
+repeated_subjects,4,leaky,0.88,2,AdaBoost (stumps),0.544,0.5670770732331718,0.55,0.5
+repeated_subjects,4,leaky,0.88,2,AdaBoost (depth-5 trees),0.661,0.7231355701691228,0.6875,0.4666666666666667
+repeated_subjects,4,leaky,0.88,2,Deep tree (unlimited),0.562,0.5620089921438742,0.5738636363636364,0.475
+repeated_subjects,4,leaky,0.88,2,Random forest,0.689,0.7457339317429078,0.7147727272727272,0.5
+repeated_subjects,4,leaky,0.88,2,Neural network (MLP),0.682,0.747323957183315,0.6977272727272728,0.5666666666666667
+repeated_subjects,4,clean,0.0,2,Logistic regression,0.484,0.47780231739325263,,0.484
+repeated_subjects,4,clean,0.0,2,Shallow tree (depth 3),0.474,0.5117410056974585,,0.474
+repeated_subjects,4,clean,0.0,2,AdaBoost (stumps),0.505,0.5136915050252865,,0.505
+repeated_subjects,4,clean,0.0,2,AdaBoost (depth-5 trees),0.485,0.47839847000832214,,0.485
+repeated_subjects,4,clean,0.0,2,Deep tree (unlimited),0.487,0.48659656872159274,,0.487
+repeated_subjects,4,clean,0.0,2,Random forest,0.468,0.467063568273478,,0.468
+repeated_subjects,4,clean,0.0,2,Neural network (MLP),0.482,0.4811231675308879,,0.482
+repeated_subjects,5,leaky,0.95,2,Logistic regression,0.584,0.6187674834619956,0.5873684210526315,0.52
+repeated_subjects,5,leaky,0.95,2,Shallow tree (depth 3),0.533,0.5654796921710108,0.5231578947368422,0.72
+repeated_subjects,5,leaky,0.95,2,AdaBoost (stumps),0.585,0.6187674834619956,0.5842105263157895,0.6
+repeated_subjects,5,leaky,0.95,2,AdaBoost (depth-5 trees),0.719,0.7924355388007795,0.7368421052631579,0.38
+repeated_subjects,5,leaky,0.95,2,Deep tree (unlimited),0.569,0.5687252630273052,0.5768421052631579,0.42
+repeated_subjects,5,leaky,0.95,2,Random forest,0.752,0.8441225553167734,0.7694736842105263,0.42
+repeated_subjects,5,leaky,0.95,2,Neural network (MLP),0.732,0.8151745444795281,0.7557894736842106,0.28
+repeated_subjects,5,clean,0.0,2,Logistic regression,0.529,0.532443198878991,,0.529
+repeated_subjects,5,clean,0.0,2,Shallow tree (depth 3),0.523,0.5350835752176959,,0.523
+repeated_subjects,5,clean,0.0,2,AdaBoost (stumps),0.507,0.5149734761285156,,0.507
+repeated_subjects,5,clean,0.0,2,AdaBoost (depth-5 trees),0.513,0.525168651786608,,0.513
+repeated_subjects,5,clean,0.0,2,Deep tree (unlimited),0.503,0.5028225402862576,,0.503
+repeated_subjects,5,clean,0.0,2,Random forest,0.526,0.5267220498448603,,0.526
+repeated_subjects,5,clean,0.0,2,Neural network (MLP),0.479,0.4949974977479732,,0.479
+repeated_subjects,10,leaky,1.0,2,Logistic regression,0.621,0.651607715112162,0.621,
+repeated_subjects,10,leaky,1.0,2,Shallow tree (depth 3),0.629,0.6540301899172238,0.629,
+repeated_subjects,10,leaky,1.0,2,AdaBoost (stumps),0.644,0.7264483838832411,0.644,
+repeated_subjects,10,leaky,1.0,2,AdaBoost (depth-5 trees),0.855,0.9329748630731622,0.855,
+repeated_subjects,10,leaky,1.0,2,Deep tree (unlimited),0.693,0.6924777256342243,0.693,
+repeated_subjects,10,leaky,1.0,2,Random forest,0.857,0.931292533336534,0.857,
+repeated_subjects,10,leaky,1.0,2,Neural network (MLP),0.864,0.9333389344311487,0.864,
+repeated_subjects,10,clean,0.0,2,Logistic regression,0.544,0.5440311986863711,,0.544
+repeated_subjects,10,clean,0.0,2,Shallow tree (depth 3),0.478,0.5340701970443349,,0.478
+repeated_subjects,10,clean,0.0,2,AdaBoost (stumps),0.564,0.5638362068965517,,0.564
+repeated_subjects,10,clean,0.0,2,AdaBoost (depth-5 trees),0.535,0.5372126436781609,,0.535
+repeated_subjects,10,clean,0.0,2,Deep tree (unlimited),0.516,0.5121510673234811,,0.516
+repeated_subjects,10,clean,0.0,2,Random forest,0.513,0.5203633004926108,,0.513
+repeated_subjects,10,clean,0.0,2,Neural network (MLP),0.46,0.4373234811165846,,0.46
+repeated_subjects,20,leaky,1.0,2,Logistic regression,0.649,0.6785465469819063,0.649,
+repeated_subjects,20,leaky,1.0,2,Shallow tree (depth 3),0.634,0.6397456497489117,0.634,
+repeated_subjects,20,leaky,1.0,2,AdaBoost (stumps),0.716,0.7831801030126571,0.716,
+repeated_subjects,20,leaky,1.0,2,AdaBoost (depth-5 trees),0.954,0.9909390743358342,0.954,
+repeated_subjects,20,leaky,1.0,2,Deep tree (unlimited),0.773,0.7684087806410304,0.773,
+repeated_subjects,20,leaky,1.0,2,Random forest,0.926,0.9837789295221068,0.926,
+repeated_subjects,20,leaky,1.0,2,Neural network (MLP),0.942,0.9846648866981584,0.942,
+repeated_subjects,20,clean,0.0,2,Logistic regression,0.557,0.5464983579638751,,0.557
+repeated_subjects,20,clean,0.0,2,Shallow tree (depth 3),0.487,0.44247331691297204,,0.487
+repeated_subjects,20,clean,0.0,2,AdaBoost (stumps),0.517,0.5215004105090313,,0.517
+repeated_subjects,20,clean,0.0,2,AdaBoost (depth-5 trees),0.553,0.5420402298850575,,0.553
+repeated_subjects,20,clean,0.0,2,Deep tree (unlimited),0.507,0.4876436781609196,,0.507
+repeated_subjects,20,clean,0.0,2,Random forest,0.56,0.5236432676518883,,0.56
+repeated_subjects,20,clean,0.0,2,Neural network (MLP),0.526,0.46225779967159275,,0.526
+repeated_subjects,1,leaky,0.0,3,Logistic regression,0.507,0.5070672368505349,,0.507
+repeated_subjects,1,leaky,0.0,3,Shallow tree (depth 3),0.492,0.4830906848612979,,0.492
+repeated_subjects,1,leaky,0.0,3,AdaBoost (stumps),0.489,0.48580546479595105,,0.489
+repeated_subjects,1,leaky,0.0,3,AdaBoost (depth-5 trees),0.48,0.470249535524377,,0.48
+repeated_subjects,1,leaky,0.0,3,Deep tree (unlimited),0.454,0.4540169133192389,,0.454
+repeated_subjects,1,leaky,0.0,3,Random forest,0.516,0.5036917803831122,,0.516
+repeated_subjects,1,leaky,0.0,3,Neural network (MLP),0.528,0.5305552886155424,,0.528
+repeated_subjects,1,clean,0.0,3,Logistic regression,0.543,0.5339946518070167,,0.543
+repeated_subjects,1,clean,0.0,3,Shallow tree (depth 3),0.507,0.5199176154104818,,0.507
+repeated_subjects,1,clean,0.0,3,AdaBoost (stumps),0.531,0.5169192647035274,,0.531
+repeated_subjects,1,clean,0.0,3,AdaBoost (depth-5 trees),0.491,0.49275431938639896,,0.491
+repeated_subjects,1,clean,0.0,3,Deep tree (unlimited),0.502,0.502113657107172,,0.502
+repeated_subjects,1,clean,0.0,3,Random forest,0.518,0.5087808842132232,,0.518
+repeated_subjects,1,clean,0.0,3,Neural network (MLP),0.508,0.5325014811612305,,0.508
+repeated_subjects,2,leaky,0.502,3,Logistic regression,0.516,0.536880634012919,0.5637450199203188,0.4678714859437751
+repeated_subjects,2,leaky,0.502,3,Shallow tree (depth 3),0.496,0.5085959369030599,0.50199203187251,0.4899598393574297
+repeated_subjects,2,leaky,0.502,3,AdaBoost (stumps),0.526,0.539489650035441,0.5756972111553785,0.4759036144578313
+repeated_subjects,2,leaky,0.502,3,AdaBoost (depth-5 trees),0.553,0.56906984474052,0.6274900398406374,0.4779116465863454
+repeated_subjects,2,leaky,0.502,3,Deep tree (unlimited),0.511,0.5126466194921329,0.5378486055776892,0.4839357429718876
+repeated_subjects,2,leaky,0.502,3,Random forest,0.582,0.6163805358994999,0.6932270916334662,0.46987951807228917
+repeated_subjects,2,leaky,0.502,3,Neural network (MLP),0.562,0.5914477135568718,0.6653386454183267,0.4578313253012048
+repeated_subjects,2,clean,0.0,3,Logistic regression,0.496,0.5051653223225145,,0.496
+repeated_subjects,2,clean,0.0,3,Shallow tree (depth 3),0.507,0.49019348953332054,,0.507
+repeated_subjects,2,clean,0.0,3,AdaBoost (stumps),0.48,0.49590095064336476,,0.48
+repeated_subjects,2,clean,0.0,3,AdaBoost (depth-5 trees),0.513,0.5216135330644646,,0.513
+repeated_subjects,2,clean,0.0,3,Deep tree (unlimited),0.503,0.5031768132641956,,0.503
+repeated_subjects,2,clean,0.0,3,Random forest,0.503,0.5101566000896228,,0.503
+repeated_subjects,2,clean,0.0,3,Neural network (MLP),0.495,0.4982995646885603,,0.495
+repeated_subjects,4,leaky,0.848,3,Logistic regression,0.519,0.531109110911091,0.5247641509433962,0.4868421052631579
+repeated_subjects,4,leaky,0.848,3,Shallow tree (depth 3),0.535,0.544922492249225,0.5400943396226415,0.506578947368421
+repeated_subjects,4,leaky,0.848,3,AdaBoost (stumps),0.537,0.5548134813481348,0.527122641509434,0.5921052631578947
+repeated_subjects,4,leaky,0.848,3,AdaBoost (depth-5 trees),0.66,0.7084868486848686,0.6992924528301887,0.4407894736842105
+repeated_subjects,4,leaky,0.848,3,Deep tree (unlimited),0.566,0.5662566256625663,0.5660377358490566,0.5657894736842105
+repeated_subjects,4,leaky,0.848,3,Random forest,0.692,0.7653665366536655,0.7323113207547169,0.46710526315789475
+repeated_subjects,4,leaky,0.848,3,Neural network (MLP),0.658,0.7031623162316231,0.6992924528301887,0.4276315789473684
+repeated_subjects,4,clean,0.0,3,Logistic regression,0.483,0.47706278816598363,,0.483
+repeated_subjects,4,clean,0.0,3,Shallow tree (depth 3),0.467,0.5007584368596312,,0.467
+repeated_subjects,4,clean,0.0,3,AdaBoost (stumps),0.49,0.4783675397028689,,0.49
+repeated_subjects,4,clean,0.0,3,AdaBoost (depth-5 trees),0.454,0.4481661436987705,,0.454
+repeated_subjects,4,clean,0.0,3,Deep tree (unlimited),0.487,0.4872566598360656,,0.487
+repeated_subjects,4,clean,0.0,3,Random forest,0.481,0.4713555007684427,,0.481
+repeated_subjects,4,clean,0.0,3,Neural network (MLP),0.473,0.43964923796106553,,0.473
+repeated_subjects,5,leaky,0.94,3,Logistic regression,0.552,0.5745217064689276,0.5627659574468085,0.38333333333333336
+repeated_subjects,5,leaky,0.94,3,Shallow tree (depth 3),0.558,0.5703052112488337,0.5680851063829787,0.4
+repeated_subjects,5,leaky,0.94,3,AdaBoost (stumps),0.585,0.5919187880403394,0.5946808510638298,0.43333333333333335
+repeated_subjects,5,leaky,0.94,3,AdaBoost (depth-5 trees),0.722,0.7971558851206992,0.7425531914893617,0.4
+repeated_subjects,5,leaky,0.94,3,Deep tree (unlimited),0.608,0.6022197181733367,0.6074468085106383,0.6166666666666667
+repeated_subjects,5,leaky,0.94,3,Random forest,0.697,0.7835593035513068,0.7191489361702128,0.35
+repeated_subjects,5,leaky,0.94,3,Neural network (MLP),0.736,0.8054757894821869,0.7574468085106383,0.4
+repeated_subjects,5,clean,0.0,3,Logistic regression,0.517,0.5049476650563607,,0.517
+repeated_subjects,5,clean,0.0,3,Shallow tree (depth 3),0.503,0.5186775362318841,,0.503
+repeated_subjects,5,clean,0.0,3,AdaBoost (stumps),0.493,0.48219605475040256,,0.493
+repeated_subjects,5,clean,0.0,3,AdaBoost (depth-5 trees),0.463,0.43966183574879225,,0.463
+repeated_subjects,5,clean,0.0,3,Deep tree (unlimited),0.523,0.5137278582930758,,0.523
+repeated_subjects,5,clean,0.0,3,Random forest,0.497,0.4880756843800322,,0.497
+repeated_subjects,5,clean,0.0,3,Neural network (MLP),0.51,0.503840579710145,,0.51
+repeated_subjects,10,leaky,1.0,3,Logistic regression,0.566,0.6077604166666666,0.566,
+repeated_subjects,10,leaky,1.0,3,Shallow tree (depth 3),0.566,0.5869370993589743,0.566,
+repeated_subjects,10,leaky,1.0,3,AdaBoost (stumps),0.629,0.6506911057692308,0.629,
+repeated_subjects,10,leaky,1.0,3,AdaBoost (depth-5 trees),0.848,0.9291185897435897,0.848,
+repeated_subjects,10,leaky,1.0,3,Deep tree (unlimited),0.685,0.6853365384615385,0.685,
+repeated_subjects,10,leaky,1.0,3,Random forest,0.891,0.9452123397435898,0.891,
+repeated_subjects,10,leaky,1.0,3,Neural network (MLP),0.874,0.9415384615384615,0.874,
+repeated_subjects,10,clean,0.0,3,Logistic regression,0.439,0.4071948779511805,,0.439
+repeated_subjects,10,clean,0.0,3,Shallow tree (depth 3),0.478,0.45428571428571424,,0.478
+repeated_subjects,10,clean,0.0,3,AdaBoost (stumps),0.416,0.389171668667467,,0.416
+repeated_subjects,10,clean,0.0,3,AdaBoost (depth-5 trees),0.455,0.4380752300920368,,0.455
+repeated_subjects,10,clean,0.0,3,Deep tree (unlimited),0.459,0.45864345738295315,,0.459
+repeated_subjects,10,clean,0.0,3,Random forest,0.474,0.4433233293317327,,0.474
+repeated_subjects,10,clean,0.0,3,Neural network (MLP),0.466,0.4384353741496599,,0.466
+repeated_subjects,20,leaky,1.0,3,Logistic regression,0.646,0.7073301559224319,0.646,
+repeated_subjects,20,leaky,1.0,3,Shallow tree (depth 3),0.647,0.6977590245020965,0.647,
+repeated_subjects,20,leaky,1.0,3,AdaBoost (stumps),0.743,0.8209021226415094,0.743,
+repeated_subjects,20,leaky,1.0,3,AdaBoost (depth-5 trees),0.933,0.9865656118972747,0.933,
+repeated_subjects,20,leaky,1.0,3,Deep tree (unlimited),0.772,0.7731426886792453,0.772,
+repeated_subjects,20,leaky,1.0,3,Random forest,0.943,0.9836072621855346,0.943,
+repeated_subjects,20,leaky,1.0,3,Neural network (MLP),0.951,0.9868727070230607,0.951,
+repeated_subjects,20,clean,0.0,3,Logistic regression,0.429,0.4183999999999999,,0.429
+repeated_subjects,20,clean,0.0,3,Shallow tree (depth 3),0.54,0.535752,,0.54
+repeated_subjects,20,clean,0.0,3,AdaBoost (stumps),0.509,0.5082880000000001,,0.509
+repeated_subjects,20,clean,0.0,3,AdaBoost (depth-5 trees),0.512,0.507972,,0.512
+repeated_subjects,20,clean,0.0,3,Deep tree (unlimited),0.462,0.462,,0.462
+repeated_subjects,20,clean,0.0,3,Random forest,0.498,0.47225800000000007,,0.498
+repeated_subjects,20,clean,0.0,3,Neural network (MLP),0.497,0.46043600000000007,,0.497
+repeated_subjects,1,leaky,0.0,4,Logistic regression,0.488,0.4956716202568172,,0.488
+repeated_subjects,1,leaky,0.0,4,Shallow tree (depth 3),0.478,0.47004801295307713,,0.478
+repeated_subjects,1,leaky,0.0,4,AdaBoost (stumps),0.488,0.48420341781689347,,0.488
+repeated_subjects,1,leaky,0.0,4,AdaBoost (depth-5 trees),0.488,0.47490341300758265,,0.488
+repeated_subjects,1,leaky,0.0,4,Deep tree (unlimited),0.468,0.46837878132063676,,0.468
+repeated_subjects,1,leaky,0.0,4,Random forest,0.476,0.4904555218903798,,0.476
+repeated_subjects,1,leaky,0.0,4,Neural network (MLP),0.495,0.5019357476073678,,0.495
+repeated_subjects,1,clean,0.0,4,Logistic regression,0.489,0.49049704970497043,,0.489
+repeated_subjects,1,clean,0.0,4,Shallow tree (depth 3),0.506,0.5093129312931293,,0.506
+repeated_subjects,1,clean,0.0,4,AdaBoost (stumps),0.51,0.5072567256725672,,0.51
+repeated_subjects,1,clean,0.0,4,AdaBoost (depth-5 trees),0.505,0.5131713171317132,,0.505
+repeated_subjects,1,clean,0.0,4,Deep tree (unlimited),0.489,0.48933893389338934,,0.489
+repeated_subjects,1,clean,0.0,4,Random forest,0.492,0.4932573257325732,,0.492
+repeated_subjects,1,clean,0.0,4,Neural network (MLP),0.502,0.5007460746074607,,0.502
+repeated_subjects,2,leaky,0.474,4,Logistic regression,0.535,0.5166290281247998,0.5274261603375527,0.5418250950570342
+repeated_subjects,2,leaky,0.474,4,Shallow tree (depth 3),0.536,0.525065667243257,0.5632911392405063,0.5114068441064639
+repeated_subjects,2,leaky,0.474,4,AdaBoost (stumps),0.523,0.5233879492600423,0.5485232067510548,0.5
+repeated_subjects,2,leaky,0.474,4,AdaBoost (depth-5 trees),0.579,0.6002626689730284,0.6497890295358649,0.5152091254752852
+repeated_subjects,2,leaky,0.474,4,Deep tree (unlimited),0.548,0.5469600871292204,0.5780590717299579,0.5209125475285171
+repeated_subjects,2,leaky,0.474,4,Random forest,0.591,0.6203572458197194,0.6729957805907173,0.5171102661596958
+repeated_subjects,2,leaky,0.474,4,Neural network (MLP),0.575,0.5987851559997437,0.6666666666666666,0.4923954372623574
+repeated_subjects,2,clean,0.0,4,Logistic regression,0.472,0.4801851466611192,,0.472
+repeated_subjects,2,clean,0.0,4,Shallow tree (depth 3),0.516,0.5133279192203677,,0.516
+repeated_subjects,2,clean,0.0,4,AdaBoost (stumps),0.525,0.5232793522267206,,0.525
+repeated_subjects,2,clean,0.0,4,AdaBoost (depth-5 trees),0.485,0.4722360019842858,,0.485
+repeated_subjects,2,clean,0.0,4,Deep tree (unlimited),0.509,0.508629242610936,,0.509
+repeated_subjects,2,clean,0.0,4,Random forest,0.484,0.4848838232705509,,0.484
+repeated_subjects,2,clean,0.0,4,Neural network (MLP),0.505,0.50190827479157,,0.505
+repeated_subjects,4,leaky,0.86,4,Logistic regression,0.549,0.5755075808713859,0.5674418604651162,0.4357142857142857
+repeated_subjects,4,leaky,0.86,4,Shallow tree (depth 3),0.566,0.5275688260663948,0.5558139534883721,0.6285714285714286
+repeated_subjects,4,leaky,0.86,4,AdaBoost (stumps),0.547,0.5427285478114301,0.5534883720930233,0.5071428571428571
+repeated_subjects,4,leaky,0.86,4,AdaBoost (depth-5 trees),0.668,0.7169349916531595,0.6837209302325581,0.5714285714285714
+repeated_subjects,4,leaky,0.86,4,Deep tree (unlimited),0.563,0.5622193299083666,0.5558139534883721,0.6071428571428571
+repeated_subjects,4,leaky,0.86,4,Random forest,0.695,0.7701607524686842,0.7302325581395349,0.4785714285714286
+repeated_subjects,4,leaky,0.86,4,Neural network (MLP),0.718,0.7903791042000978,0.7290697674418605,0.65
+repeated_subjects,4,clean,0.0,4,Logistic regression,0.525,0.5242914653784219,,0.525
+repeated_subjects,4,clean,0.0,4,Shallow tree (depth 3),0.536,0.5272987117552336,,0.536
+repeated_subjects,4,clean,0.0,4,AdaBoost (stumps),0.501,0.5023792270531401,,0.501
+repeated_subjects,4,clean,0.0,4,AdaBoost (depth-5 trees),0.521,0.5336272141706924,,0.521
+repeated_subjects,4,clean,0.0,4,Deep tree (unlimited),0.499,0.49585346215781,,0.499
+repeated_subjects,4,clean,0.0,4,Random forest,0.545,0.5399657809983897,,0.545
+repeated_subjects,4,clean,0.0,4,Neural network (MLP),0.49,0.47668679549114334,,0.49
+repeated_subjects,5,leaky,0.93,4,Logistic regression,0.582,0.6100308252261786,0.5817204301075268,0.5857142857142857
+repeated_subjects,5,leaky,0.93,4,Shallow tree (depth 3),0.529,0.5362847785914997,0.5301075268817205,0.5142857142857142
+repeated_subjects,5,leaky,0.93,4,AdaBoost (stumps),0.576,0.6053048250097206,0.5774193548387097,0.5571428571428572
+repeated_subjects,5,leaky,0.93,4,AdaBoost (depth-5 trees),0.732,0.8055565576760424,0.7451612903225806,0.5571428571428572
+repeated_subjects,5,leaky,0.93,4,Deep tree (unlimited),0.573,0.5725094299537822,0.5827956989247312,0.44285714285714284
+repeated_subjects,5,leaky,0.93,4,Random forest,0.744,0.8288939395761431,0.7591397849462366,0.5428571428571428
+repeated_subjects,5,leaky,0.93,4,Neural network (MLP),0.668,0.7481831555571589,0.6881720430107527,0.4
+repeated_subjects,5,clean,0.0,4,Logistic regression,0.478,0.4739528822055138,,0.478
+repeated_subjects,5,clean,0.0,4,Shallow tree (depth 3),0.511,0.5030556390977443,,0.511
+repeated_subjects,5,clean,0.0,4,AdaBoost (stumps),0.478,0.46712380952380955,,0.478
+repeated_subjects,5,clean,0.0,4,AdaBoost (depth-5 trees),0.503,0.4935137844611529,,0.503
+repeated_subjects,5,clean,0.0,4,Deep tree (unlimited),0.51,0.5090726817042607,,0.51
+repeated_subjects,5,clean,0.0,4,Random forest,0.471,0.46637593984962405,,0.471
+repeated_subjects,5,clean,0.0,4,Neural network (MLP),0.461,0.46513483709273185,,0.461
+repeated_subjects,10,leaky,1.0,4,Logistic regression,0.605,0.6486858808782954,0.605,
+repeated_subjects,10,leaky,1.0,4,Shallow tree (depth 3),0.556,0.5799203879684915,0.556,
+repeated_subjects,10,leaky,1.0,4,AdaBoost (stumps),0.606,0.6348098401752426,0.606,
+repeated_subjects,10,leaky,1.0,4,AdaBoost (depth-5 trees),0.858,0.931817180660844,0.858,
+repeated_subjects,10,leaky,1.0,4,Deep tree (unlimited),0.695,0.6967914909635538,0.695,
+repeated_subjects,10,leaky,1.0,4,Random forest,0.855,0.9394680250369426,0.855,
+repeated_subjects,10,leaky,1.0,4,Neural network (MLP),0.851,0.9192947046786085,0.851,
+repeated_subjects,10,clean,0.0,4,Logistic regression,0.511,0.526422569027611,,0.511
+repeated_subjects,10,clean,0.0,4,Shallow tree (depth 3),0.498,0.4933073229291716,,0.498
+repeated_subjects,10,clean,0.0,4,AdaBoost (stumps),0.527,0.5272769107643057,,0.527
+repeated_subjects,10,clean,0.0,4,AdaBoost (depth-5 trees),0.502,0.493109243697479,,0.502
+repeated_subjects,10,clean,0.0,4,Deep tree (unlimited),0.487,0.486734693877551,,0.487
+repeated_subjects,10,clean,0.0,4,Random forest,0.529,0.5214845938375351,,0.529
+repeated_subjects,10,clean,0.0,4,Neural network (MLP),0.504,0.49318127250900357,,0.504
+repeated_subjects,20,leaky,1.0,4,Logistic regression,0.668,0.7327818986271064,0.668,
+repeated_subjects,20,leaky,1.0,4,Shallow tree (depth 3),0.631,0.6759121445767453,0.631,
+repeated_subjects,20,leaky,1.0,4,AdaBoost (stumps),0.715,0.78219142429566,0.715,
+repeated_subjects,20,leaky,1.0,4,AdaBoost (depth-5 trees),0.945,0.9909395536469516,0.945,
+repeated_subjects,20,leaky,1.0,4,Deep tree (unlimited),0.791,0.7876488385711498,0.791,
+repeated_subjects,20,leaky,1.0,4,Random forest,0.939,0.9907260556965319,0.939,
+repeated_subjects,20,leaky,1.0,4,Neural network (MLP),0.954,0.9914478821003319,0.954,
+repeated_subjects,20,clean,0.0,4,Logistic regression,0.56,0.5594363929146537,,0.56
+repeated_subjects,20,clean,0.0,4,Shallow tree (depth 3),0.459,0.44335144927536235,,0.459
+repeated_subjects,20,clean,0.0,4,AdaBoost (stumps),0.496,0.4861352657004831,,0.496
+repeated_subjects,20,clean,0.0,4,AdaBoost (depth-5 trees),0.455,0.4501529790660226,,0.455
+repeated_subjects,20,clean,0.0,4,Deep tree (unlimited),0.481,0.4788647342995169,,0.481
+repeated_subjects,20,clean,0.0,4,Random forest,0.486,0.473780193236715,,0.486
+repeated_subjects,20,clean,0.0,4,Neural network (MLP),0.464,0.44360708534621585,,0.464
+repeated_subjects,1,leaky,0.0,5,Logistic regression,0.498,0.5108705663747292,,0.498
+repeated_subjects,1,leaky,0.0,5,Shallow tree (depth 3),0.509,0.4889972808566703,,0.509
+repeated_subjects,1,leaky,0.0,5,AdaBoost (stumps),0.526,0.5251630885303411,,0.526
+repeated_subjects,1,leaky,0.0,5,AdaBoost (depth-5 trees),0.498,0.48620204956930213,,0.498
+repeated_subjects,1,leaky,0.0,5,Deep tree (unlimited),0.493,0.493468449527654,,0.493
+repeated_subjects,1,leaky,0.0,5,Random forest,0.487,0.4943594795583695,,0.487
+repeated_subjects,1,leaky,0.0,5,Neural network (MLP),0.484,0.4881883457276612,,0.484
+repeated_subjects,1,clean,0.0,5,Logistic regression,0.502,0.5049003136200717,,0.502
+repeated_subjects,1,clean,0.0,5,Shallow tree (depth 3),0.494,0.49208549347158226,,0.494
+repeated_subjects,1,clean,0.0,5,AdaBoost (stumps),0.492,0.4825848854326677,,0.492
+repeated_subjects,1,clean,0.0,5,AdaBoost (depth-5 trees),0.475,0.47857062852022525,,0.475
+repeated_subjects,1,clean,0.0,5,Deep tree (unlimited),0.492,0.4921754992319509,,0.492
+repeated_subjects,1,clean,0.0,5,Random forest,0.482,0.4910834293394778,,0.482
+repeated_subjects,1,clean,0.0,5,Neural network (MLP),0.503,0.5141769073220686,,0.503
+repeated_subjects,2,leaky,0.512,5,Logistic regression,0.527,0.5267598534188923,0.52734375,0.5266393442622951
+repeated_subjects,2,leaky,0.512,5,Shallow tree (depth 3),0.515,0.5142420508553233,0.50390625,0.5266393442622951
+repeated_subjects,2,leaky,0.512,5,AdaBoost (stumps),0.542,0.5361432046214655,0.54296875,0.5409836065573771
+repeated_subjects,2,leaky,0.512,5,AdaBoost (depth-5 trees),0.573,0.5963618761101599,0.64453125,0.4979508196721312
+repeated_subjects,2,leaky,0.512,5,Deep tree (unlimited),0.545,0.5448024515530235,0.5625,0.5266393442622951
+repeated_subjects,2,leaky,0.512,5,Random forest,0.591,0.6263401929877902,0.640625,0.5389344262295082
+repeated_subjects,2,leaky,0.512,5,Neural network (MLP),0.581,0.6032108623641804,0.642578125,0.5163934426229508
+repeated_subjects,2,clean,0.0,5,Logistic regression,0.471,0.4628994063905022,,0.471
+repeated_subjects,2,clean,0.0,5,Shallow tree (depth 3),0.485,0.49656994511912195,,0.485
+repeated_subjects,2,clean,0.0,5,AdaBoost (stumps),0.496,0.48678378854061666,,0.496
+repeated_subjects,2,clean,0.0,5,AdaBoost (depth-5 trees),0.469,0.458031328501256,,0.469
+repeated_subjects,2,clean,0.0,5,Deep tree (unlimited),0.521,0.5210283364533832,,0.521
+repeated_subjects,2,clean,0.0,5,Random forest,0.488,0.47694963119409906,,0.488
+repeated_subjects,2,clean,0.0,5,Neural network (MLP),0.458,0.44818717099473593,,0.458
+repeated_subjects,4,leaky,0.868,5,Logistic regression,0.554,0.599641529739829,0.5702764976958525,0.44696969696969696
+repeated_subjects,4,leaky,0.868,5,Shallow tree (depth 3),0.554,0.5773231553384464,0.5737327188940092,0.42424242424242425
+repeated_subjects,4,leaky,0.868,5,AdaBoost (stumps),0.554,0.6020760068973519,0.5725806451612904,0.4318181818181818
+repeated_subjects,4,leaky,0.868,5,AdaBoost (depth-5 trees),0.684,0.7431456565486836,0.7073732718894009,0.5303030303030303
+repeated_subjects,4,leaky,0.868,5,Deep tree (unlimited),0.581,0.5812679285139888,0.6025345622119815,0.4393939393939394
+repeated_subjects,4,leaky,0.868,5,Random forest,0.699,0.7812471244363896,0.7430875576036866,0.4090909090909091
+repeated_subjects,4,leaky,0.868,5,Neural network (MLP),0.685,0.7408972158543076,0.728110599078341,0.4015151515151515
+repeated_subjects,4,clean,0.0,5,Logistic regression,0.526,0.5492698091382302,,0.526
+repeated_subjects,4,clean,0.0,5,Shallow tree (depth 3),0.484,0.49246112075059445,,0.484
+repeated_subjects,4,clean,0.0,5,AdaBoost (stumps),0.503,0.5023496240601504,,0.503
+repeated_subjects,4,clean,0.0,5,AdaBoost (depth-5 trees),0.494,0.5002128719233983,,0.494
+repeated_subjects,4,clean,0.0,5,Deep tree (unlimited),0.498,0.5006908296381981,,0.498
+repeated_subjects,4,clean,0.0,5,Random forest,0.497,0.5121577983420089,,0.497
+repeated_subjects,4,clean,0.0,5,Neural network (MLP),0.502,0.5210863697705803,,0.502
+repeated_subjects,5,leaky,0.945,5,Logistic regression,0.536,0.5371114646235959,0.5396825396825397,0.4727272727272727
+repeated_subjects,5,leaky,0.945,5,Shallow tree (depth 3),0.548,0.5425210070564476,0.5502645502645502,0.509090909090909
+repeated_subjects,5,leaky,0.945,5,AdaBoost (stumps),0.544,0.5564656053277982,0.5492063492063493,0.45454545454545453
+repeated_subjects,5,leaky,0.945,5,AdaBoost (depth-5 trees),0.738,0.7967534731265953,0.7523809523809524,0.4909090909090909
+repeated_subjects,5,leaky,0.945,5,Deep tree (unlimited),0.585,0.5852343533993966,0.5841269841269842,0.6
+repeated_subjects,5,leaky,0.945,5,Random forest,0.728,0.8015859976999427,0.7375661375661375,0.5636363636363636
+repeated_subjects,5,leaky,0.945,5,Neural network (MLP),0.756,0.8322440785545702,0.7735449735449735,0.45454545454545453
+repeated_subjects,5,clean,0.0,5,Logistic regression,0.485,0.4971439999999999,,0.485
+repeated_subjects,5,clean,0.0,5,Shallow tree (depth 3),0.493,0.479406,,0.493
+repeated_subjects,5,clean,0.0,5,AdaBoost (stumps),0.517,0.502304,,0.517
+repeated_subjects,5,clean,0.0,5,AdaBoost (depth-5 trees),0.502,0.49149999999999994,,0.502
+repeated_subjects,5,clean,0.0,5,Deep tree (unlimited),0.509,0.509,,0.509
+repeated_subjects,5,clean,0.0,5,Random forest,0.506,0.49316,,0.506
+repeated_subjects,5,clean,0.0,5,Neural network (MLP),0.556,0.5696359999999999,,0.556
+repeated_subjects,10,leaky,1.0,5,Logistic regression,0.609,0.6729324819866186,0.609,
+repeated_subjects,10,leaky,1.0,5,Shallow tree (depth 3),0.65,0.6681114899639733,0.65,
+repeated_subjects,10,leaky,1.0,5,AdaBoost (stumps),0.647,0.7135570799022131,0.647,
+repeated_subjects,10,leaky,1.0,5,AdaBoost (depth-5 trees),0.852,0.9319472143592382,0.852,
+repeated_subjects,10,leaky,1.0,5,Deep tree (unlimited),0.712,0.7107887287699435,0.712,
+repeated_subjects,10,leaky,1.0,5,Random forest,0.858,0.9227294293618116,0.858,
+repeated_subjects,10,leaky,1.0,5,Neural network (MLP),0.834,0.9171022581060215,0.834,
+repeated_subjects,10,clean,0.0,5,Logistic regression,0.569,0.654992,,0.569
+repeated_subjects,10,clean,0.0,5,Shallow tree (depth 3),0.543,0.53007,,0.543
+repeated_subjects,10,clean,0.0,5,AdaBoost (stumps),0.579,0.6398760000000001,,0.579
+repeated_subjects,10,clean,0.0,5,AdaBoost (depth-5 trees),0.56,0.602124,,0.56
+repeated_subjects,10,clean,0.0,5,Deep tree (unlimited),0.586,0.586,,0.586
+repeated_subjects,10,clean,0.0,5,Random forest,0.588,0.632876,,0.588
+repeated_subjects,10,clean,0.0,5,Neural network (MLP),0.536,0.5400479999999999,,0.536
+repeated_subjects,20,leaky,1.0,5,Logistic regression,0.644,0.6970383022607518,0.644,
+repeated_subjects,20,leaky,1.0,5,Shallow tree (depth 3),0.654,0.6898455502022269,0.654,
+repeated_subjects,20,leaky,1.0,5,AdaBoost (stumps),0.691,0.7292777840442161,0.691,
+repeated_subjects,20,leaky,1.0,5,AdaBoost (depth-5 trees),0.964,0.9940339032211283,0.964,
+repeated_subjects,20,leaky,1.0,5,Deep tree (unlimited),0.736,0.7366618862695178,0.736,
+repeated_subjects,20,leaky,1.0,5,Random forest,0.951,0.9891454100130521,0.951,
+repeated_subjects,20,leaky,1.0,5,Neural network (MLP),0.957,0.9933853268663692,0.957,
+repeated_subjects,20,clean,0.0,5,Logistic regression,0.486,0.522913961038961,,0.486
+repeated_subjects,20,clean,0.0,5,Shallow tree (depth 3),0.485,0.5524107142857143,,0.485
+repeated_subjects,20,clean,0.0,5,AdaBoost (stumps),0.487,0.4872483766233766,,0.487
+repeated_subjects,20,clean,0.0,5,AdaBoost (depth-5 trees),0.484,0.5266720779220779,,0.484
+repeated_subjects,20,clean,0.0,5,Deep tree (unlimited),0.557,0.5771915584415584,,0.557
+repeated_subjects,20,clean,0.0,5,Random forest,0.481,0.5475385551948052,,0.481
+repeated_subjects,20,clean,0.0,5,Neural network (MLP),0.525,0.5745008116883117,,0.525
+repeated_subjects,1,leaky,0.0,6,Logistic regression,0.464,0.46821586326099485,,0.464
+repeated_subjects,1,leaky,0.0,6,Shallow tree (depth 3),0.495,0.48028895397221694,,0.495
+repeated_subjects,1,leaky,0.0,6,AdaBoost (stumps),0.49,0.49991397797836246,,0.49
+repeated_subjects,1,leaky,0.0,6,AdaBoost (depth-5 trees),0.494,0.49507473913321814,,0.494
+repeated_subjects,1,leaky,0.0,6,Deep tree (unlimited),0.448,0.44753856987388774,,0.448
+repeated_subjects,1,leaky,0.0,6,Random forest,0.492,0.48919123295563666,,0.492
+repeated_subjects,1,leaky,0.0,6,Neural network (MLP),0.511,0.49328628128800966,,0.511
+repeated_subjects,1,clean,0.0,6,Logistic regression,0.466,0.4697743541674178,,0.466
+repeated_subjects,1,clean,0.0,6,Shallow tree (depth 3),0.499,0.5092313300405786,,0.499
+repeated_subjects,1,clean,0.0,6,AdaBoost (stumps),0.493,0.49379904582216716,,0.493
+repeated_subjects,1,clean,0.0,6,AdaBoost (depth-5 trees),0.514,0.5115346560433265,,0.514
+repeated_subjects,1,clean,0.0,6,Deep tree (unlimited),0.494,0.493877158617043,,0.494
+repeated_subjects,1,clean,0.0,6,Random forest,0.518,0.5145109538173122,,0.518
+repeated_subjects,1,clean,0.0,6,Neural network (MLP),0.52,0.5206758559359715,,0.52
+repeated_subjects,2,leaky,0.504,6,Logistic regression,0.535,0.548834286080287,0.5496031746031746,0.5201612903225806
+repeated_subjects,2,leaky,0.504,6,Shallow tree (depth 3),0.492,0.49824462378504747,0.4880952380952381,0.4959677419354839
+repeated_subjects,2,leaky,0.504,6,AdaBoost (stumps),0.538,0.5620506477078029,0.5436507936507936,0.532258064516129
+repeated_subjects,2,leaky,0.504,6,AdaBoost (depth-5 trees),0.581,0.6043097788666314,0.6130952380952381,0.5483870967741935
+repeated_subjects,2,leaky,0.504,6,Deep tree (unlimited),0.541,0.5421810699588477,0.5595238095238095,0.5221774193548387
+repeated_subjects,2,leaky,0.504,6,Random forest,0.587,0.6257605963075051,0.6825396825396826,0.4899193548387097
+repeated_subjects,2,leaky,0.504,6,Neural network (MLP),0.58,0.6110110326495972,0.621031746031746,0.5383064516129032
+repeated_subjects,2,clean,0.0,6,Logistic regression,0.541,0.5417766684266949,,0.541
+repeated_subjects,2,clean,0.0,6,Shallow tree (depth 3),0.506,0.50308604937679,,0.506
+repeated_subjects,2,clean,0.0,6,AdaBoost (stumps),0.518,0.5202923246771949,,0.518
+repeated_subjects,2,clean,0.0,6,AdaBoost (depth-5 trees),0.502,0.5078001248019969,,0.502
+repeated_subjects,2,clean,0.0,6,Deep tree (unlimited),0.499,0.4990919854717676,,0.499
+repeated_subjects,2,clean,0.0,6,Random forest,0.51,0.5090521448343174,,0.51
+repeated_subjects,2,clean,0.0,6,Neural network (MLP),0.51,0.5184962959407351,,0.51
+repeated_subjects,4,leaky,0.864,6,Logistic regression,0.543,0.5496954479378161,0.5555555555555556,0.4632352941176471
+repeated_subjects,4,leaky,0.864,6,Shallow tree (depth 3),0.509,0.517524258042297,0.5,0.5661764705882353
+repeated_subjects,4,leaky,0.864,6,AdaBoost (stumps),0.519,0.5524646491343994,0.5254629629629629,0.47794117647058826
+repeated_subjects,4,leaky,0.864,6,AdaBoost (depth-5 trees),0.65,0.7082227054474974,0.6724537037037037,0.5073529411764706
+repeated_subjects,4,leaky,0.864,6,Deep tree (unlimited),0.592,0.5909150978531182,0.6006944444444444,0.5367647058823529
+repeated_subjects,4,leaky,0.864,6,Random forest,0.67,0.7474820892952253,0.6944444444444444,0.5147058823529411
+repeated_subjects,4,leaky,0.864,6,Neural network (MLP),0.708,0.7663819375197728,0.7442129629629629,0.47794117647058826
+repeated_subjects,4,clean,0.0,6,Logistic regression,0.489,0.48784355179704014,,0.489
+repeated_subjects,4,clean,0.0,6,Shallow tree (depth 3),0.506,0.5061262733038631,,0.506
+repeated_subjects,4,clean,0.0,6,AdaBoost (stumps),0.488,0.4859896534050868,,0.488
+repeated_subjects,4,clean,0.0,6,AdaBoost (depth-5 trees),0.508,0.5102344801076302,,0.508
+repeated_subjects,4,clean,0.0,6,Deep tree (unlimited),0.499,0.4974293676724967,,0.499
+repeated_subjects,4,clean,0.0,6,Random forest,0.505,0.505799939137677,,0.505
+repeated_subjects,4,clean,0.0,6,Neural network (MLP),0.493,0.4989389134473701,,0.493
+repeated_subjects,5,leaky,0.93,6,Logistic regression,0.56,0.5633990591532378,0.5731182795698925,0.38571428571428573
+repeated_subjects,5,leaky,0.93,6,Shallow tree (depth 3),0.56,0.5840196176558904,0.5645161290322581,0.5
+repeated_subjects,5,leaky,0.93,6,AdaBoost (stumps),0.598,0.6282234010609549,0.6129032258064516,0.4
+repeated_subjects,5,leaky,0.93,6,AdaBoost (depth-5 trees),0.747,0.8179321389250325,0.7677419354838709,0.4714285714285714
+repeated_subjects,5,leaky,0.93,6,Deep tree (unlimited),0.612,0.6128515664097688,0.6225806451612903,0.4714285714285714
+repeated_subjects,5,leaky,0.93,6,Random forest,0.776,0.8430267240516464,0.8032258064516129,0.4142857142857143
+repeated_subjects,5,leaky,0.93,6,Neural network (MLP),0.737,0.8086477830047043,0.7559139784946236,0.4857142857142857
+repeated_subjects,5,clean,0.0,6,Logistic regression,0.492,0.49508592101296356,,0.492
+repeated_subjects,5,clean,0.0,6,Shallow tree (depth 3),0.502,0.5217224399557834,,0.502
+repeated_subjects,5,clean,0.0,6,AdaBoost (stumps),0.515,0.5356446588282584,,0.515
+repeated_subjects,5,clean,0.0,6,AdaBoost (depth-5 trees),0.509,0.5380444176464677,,0.509
+repeated_subjects,5,clean,0.0,6,Deep tree (unlimited),0.502,0.5030650185910963,,0.502
+repeated_subjects,5,clean,0.0,6,Random forest,0.506,0.5280112551502362,,0.506
+repeated_subjects,5,clean,0.0,6,Neural network (MLP),0.529,0.540946638528791,,0.529
+repeated_subjects,10,leaky,1.0,6,Logistic regression,0.652,0.6997038815526212,0.652,
+repeated_subjects,10,leaky,1.0,6,Shallow tree (depth 3),0.577,0.6242336934773909,0.577,
+repeated_subjects,10,leaky,1.0,6,AdaBoost (stumps),0.645,0.6906242496998799,0.645,
+repeated_subjects,10,leaky,1.0,6,AdaBoost (depth-5 trees),0.869,0.9407202881152461,0.869,
+repeated_subjects,10,leaky,1.0,6,Deep tree (unlimited),0.706,0.7062424969987995,0.706,
+repeated_subjects,10,leaky,1.0,6,Random forest,0.869,0.9462645058023209,0.869,
+repeated_subjects,10,leaky,1.0,6,Neural network (MLP),0.849,0.927703081232493,0.849,
+repeated_subjects,10,clean,0.0,6,Logistic regression,0.522,0.5389818181818181,,0.522
+repeated_subjects,10,clean,0.0,6,Shallow tree (depth 3),0.467,0.480810101010101,,0.467
+repeated_subjects,10,clean,0.0,6,AdaBoost (stumps),0.504,0.4955616161616161,,0.504
+repeated_subjects,10,clean,0.0,6,AdaBoost (depth-5 trees),0.55,0.5496121212121212,,0.55
+repeated_subjects,10,clean,0.0,6,Deep tree (unlimited),0.486,0.48323232323232324,,0.486
+repeated_subjects,10,clean,0.0,6,Random forest,0.539,0.542640404040404,,0.539
+repeated_subjects,10,clean,0.0,6,Neural network (MLP),0.526,0.5379515151515151,,0.526
+repeated_subjects,20,leaky,1.0,6,Logistic regression,0.644,0.6612715449924752,0.644,
+repeated_subjects,20,leaky,1.0,6,Shallow tree (depth 3),0.669,0.706558115195989,0.669,
+repeated_subjects,20,leaky,1.0,6,AdaBoost (stumps),0.658,0.71183965536125,0.658,
+repeated_subjects,20,leaky,1.0,6,AdaBoost (depth-5 trees),0.949,0.9913718618037555,0.949,
+repeated_subjects,20,leaky,1.0,6,Deep tree (unlimited),0.752,0.7465834276465506,0.752,
+repeated_subjects,20,leaky,1.0,6,Random forest,0.929,0.9884937874971097,0.929,
+repeated_subjects,20,leaky,1.0,6,Neural network (MLP),0.953,0.9927713482530759,0.953,
+repeated_subjects,20,clean,0.0,6,Logistic regression,0.42,0.4061191626409018,,0.42
+repeated_subjects,20,clean,0.0,6,Shallow tree (depth 3),0.417,0.39671296296296293,,0.417
+repeated_subjects,20,clean,0.0,6,AdaBoost (stumps),0.437,0.3742512077294686,,0.437
+repeated_subjects,20,clean,0.0,6,AdaBoost (depth-5 trees),0.433,0.3833856682769727,,0.433
+repeated_subjects,20,clean,0.0,6,Deep tree (unlimited),0.413,0.40768921095008054,,0.413
+repeated_subjects,20,clean,0.0,6,Random forest,0.437,0.35722423510466994,,0.437
+repeated_subjects,20,clean,0.0,6,Neural network (MLP),0.422,0.40237117552334944,,0.422
+repeated_subjects,1,leaky,0.0,7,Logistic regression,0.504,0.5117256884991438,,0.504
+repeated_subjects,1,leaky,0.0,7,Shallow tree (depth 3),0.525,0.5158342801363396,,0.525
+repeated_subjects,1,leaky,0.0,7,AdaBoost (stumps),0.518,0.5293962330575602,,0.518
+repeated_subjects,1,leaky,0.0,7,AdaBoost (depth-5 trees),0.497,0.46963562753036436,,0.497
+repeated_subjects,1,leaky,0.0,7,Deep tree (unlimited),0.504,0.5044086348434175,,0.504
+repeated_subjects,1,leaky,0.0,7,Random forest,0.482,0.4996459490166584,,0.482
+repeated_subjects,1,leaky,0.0,7,Neural network (MLP),0.533,0.5278120049287097,,0.533
+repeated_subjects,1,clean,0.0,7,Logistic regression,0.52,0.5349918316355948,,0.52
+repeated_subjects,1,clean,0.0,7,Shallow tree (depth 3),0.482,0.48376937984496127,,0.482
+repeated_subjects,1,clean,0.0,7,AdaBoost (stumps),0.483,0.49976976423858027,,0.483
+repeated_subjects,1,clean,0.0,7,AdaBoost (depth-5 trees),0.514,0.5170054135434685,,0.514
+repeated_subjects,1,clean,0.0,7,Deep tree (unlimited),0.516,0.51665705682619,,0.516
+repeated_subjects,1,clean,0.0,7,Random forest,0.519,0.5221787110000641,,0.519
+repeated_subjects,1,clean,0.0,7,Neural network (MLP),0.518,0.5183908322121853,,0.518
+repeated_subjects,2,leaky,0.498,7,Logistic regression,0.513,0.5187376725838264,0.5381526104417671,0.48804780876494025
+repeated_subjects,2,leaky,0.498,7,Shallow tree (depth 3),0.518,0.5062252201431481,0.5642570281124498,0.4721115537848606
+repeated_subjects,2,leaky,0.498,7,AdaBoost (stumps),0.538,0.5409940348308268,0.5783132530120482,0.49800796812749004
+repeated_subjects,2,leaky,0.498,7,AdaBoost (depth-5 trees),0.567,0.6016259186800613,0.6405622489959839,0.4940239043824701
+repeated_subjects,2,leaky,0.498,7,Deep tree (unlimited),0.541,0.5406719717064544,0.5863453815261044,0.4960159362549801
+repeated_subjects,2,leaky,0.498,7,Random forest,0.612,0.6459005965169173,0.7228915662650602,0.50199203187251
+repeated_subjects,2,leaky,0.498,7,Neural network (MLP),0.585,0.6164688278902666,0.6686746987951807,0.50199203187251
+repeated_subjects,2,clean,0.0,7,Logistic regression,0.511,0.5172252959341226,,0.511
+repeated_subjects,2,clean,0.0,7,Shallow tree (depth 3),0.468,0.47589101904271747,,0.468
+repeated_subjects,2,clean,0.0,7,AdaBoost (stumps),0.51,0.5165839713072569,,0.51
+repeated_subjects,2,clean,0.0,7,AdaBoost (depth-5 trees),0.489,0.49618421899125065,,0.489
+repeated_subjects,2,clean,0.0,7,Deep tree (unlimited),0.498,0.5005950849202264,,0.498
+repeated_subjects,2,clean,0.0,7,Random forest,0.502,0.5128687113998971,,0.502
+repeated_subjects,2,clean,0.0,7,Neural network (MLP),0.527,0.563553461142563,,0.527
+repeated_subjects,4,leaky,0.888,7,Logistic regression,0.543,0.5590982363929456,0.5472972972972973,0.5089285714285714
+repeated_subjects,4,leaky,0.888,7,Shallow tree (depth 3),0.584,0.5963843855375421,0.579954954954955,0.6160714285714286
+repeated_subjects,4,leaky,0.888,7,AdaBoost (stumps),0.583,0.6041284165136661,0.5822072072072072,0.5892857142857143
+repeated_subjects,4,leaky,0.888,7,AdaBoost (depth-5 trees),0.696,0.7625910503642015,0.7015765765765766,0.6517857142857143
+repeated_subjects,4,leaky,0.888,7,Deep tree (unlimited),0.61,0.6100064400257601,0.6182432432432432,0.5446428571428571
+repeated_subjects,4,leaky,0.888,7,Random forest,0.726,0.7805251221004885,0.7364864864864865,0.6428571428571429
+repeated_subjects,4,leaky,0.888,7,Neural network (MLP),0.705,0.7742750971003884,0.7274774774774775,0.5267857142857143
+repeated_subjects,4,clean,0.0,7,Logistic regression,0.478,0.4831342853483606,,0.478
+repeated_subjects,4,clean,0.0,7,Shallow tree (depth 3),0.462,0.4701968333760246,,0.462
+repeated_subjects,4,clean,0.0,7,AdaBoost (stumps),0.527,0.53271484375,,0.527
+repeated_subjects,4,clean,0.0,7,AdaBoost (depth-5 trees),0.548,0.5580854572233607,,0.548
+repeated_subjects,4,clean,0.0,7,Deep tree (unlimited),0.538,0.5379258452868853,,0.538
+repeated_subjects,4,clean,0.0,7,Random forest,0.537,0.5496485975922132,,0.537
+repeated_subjects,4,clean,0.0,7,Neural network (MLP),0.555,0.5576452036372951,,0.555
+repeated_subjects,5,leaky,0.92,7,Logistic regression,0.568,0.5881619937694704,0.5902173913043478,0.3125
+repeated_subjects,5,leaky,0.92,7,Shallow tree (depth 3),0.548,0.5736910863229826,0.5521739130434783,0.5
+repeated_subjects,5,leaky,0.92,7,AdaBoost (stumps),0.596,0.6040277359059392,0.6141304347826086,0.3875
+repeated_subjects,5,leaky,0.92,7,AdaBoost (depth-5 trees),0.715,0.7740327605265804,0.7478260869565218,0.3375
+repeated_subjects,5,leaky,0.92,7,Deep tree (unlimited),0.591,0.5903225806451613,0.6010869565217392,0.475
+repeated_subjects,5,leaky,0.92,7,Random forest,0.766,0.8263933273037886,0.8010869565217391,0.3625
+repeated_subjects,5,leaky,0.92,7,Neural network (MLP),0.717,0.7768787056577229,0.7456521739130435,0.3875
+repeated_subjects,5,clean,0.0,7,Logistic regression,0.486,0.48072115384615377,,0.486
+repeated_subjects,5,clean,0.0,7,Shallow tree (depth 3),0.484,0.46790264423076927,,0.484
+repeated_subjects,5,clean,0.0,7,AdaBoost (stumps),0.497,0.5021794871794872,,0.497
+repeated_subjects,5,clean,0.0,7,AdaBoost (depth-5 trees),0.49,0.4883653846153846,,0.49
+repeated_subjects,5,clean,0.0,7,Deep tree (unlimited),0.469,0.4700320512820513,,0.469
+repeated_subjects,5,clean,0.0,7,Random forest,0.466,0.4764282852564103,,0.466
+repeated_subjects,5,clean,0.0,7,Neural network (MLP),0.478,0.4840625,,0.478
+repeated_subjects,10,leaky,1.0,7,Logistic regression,0.576,0.6101850185018503,0.576,
+repeated_subjects,10,leaky,1.0,7,Shallow tree (depth 3),0.566,0.6034983498349835,0.566,
+repeated_subjects,10,leaky,1.0,7,AdaBoost (stumps),0.632,0.6759695969596958,0.632,
+repeated_subjects,10,leaky,1.0,7,AdaBoost (depth-5 trees),0.841,0.9223922392239224,0.841,
+repeated_subjects,10,leaky,1.0,7,Deep tree (unlimited),0.652,0.6521252125212522,0.652,
+repeated_subjects,10,leaky,1.0,7,Random forest,0.85,0.9287068706870687,0.85,
+repeated_subjects,10,leaky,1.0,7,Neural network (MLP),0.836,0.9197239723972397,0.836,
+repeated_subjects,10,clean,0.0,7,Logistic regression,0.458,0.43222756410256413,,0.458
+repeated_subjects,10,clean,0.0,7,Shallow tree (depth 3),0.507,0.5143028846153846,,0.507
+repeated_subjects,10,clean,0.0,7,AdaBoost (stumps),0.497,0.4820472756410257,,0.497
+repeated_subjects,10,clean,0.0,7,AdaBoost (depth-5 trees),0.484,0.48685496794871796,,0.484
+repeated_subjects,10,clean,0.0,7,Deep tree (unlimited),0.477,0.47820512820512817,,0.477
+repeated_subjects,10,clean,0.0,7,Random forest,0.495,0.5046754807692307,,0.495
+repeated_subjects,10,clean,0.0,7,Neural network (MLP),0.518,0.5108253205128205,,0.518
+repeated_subjects,20,leaky,1.0,7,Logistic regression,0.681,0.7301948051948053,0.681,
+repeated_subjects,20,leaky,1.0,7,Shallow tree (depth 3),0.613,0.697041396103896,0.613,
+repeated_subjects,20,leaky,1.0,7,AdaBoost (stumps),0.715,0.7718405032467532,0.715,
+repeated_subjects,20,leaky,1.0,7,AdaBoost (depth-5 trees),0.945,0.989926948051948,0.945,
+repeated_subjects,20,leaky,1.0,7,Deep tree (unlimited),0.759,0.7563311688311688,0.759,
+repeated_subjects,20,leaky,1.0,7,Random forest,0.938,0.9851237824675325,0.938,
+repeated_subjects,20,leaky,1.0,7,Neural network (MLP),0.948,0.9922930194805194,0.948,
+repeated_subjects,20,clean,0.0,7,Logistic regression,0.528,0.5048357963875205,,0.528
+repeated_subjects,20,clean,0.0,7,Shallow tree (depth 3),0.478,0.49604679802955665,,0.478
+repeated_subjects,20,clean,0.0,7,AdaBoost (stumps),0.513,0.48704022988505746,,0.513
+repeated_subjects,20,clean,0.0,7,AdaBoost (depth-5 trees),0.506,0.5028735632183908,,0.506
+repeated_subjects,20,clean,0.0,7,Deep tree (unlimited),0.459,0.45414614121510677,,0.459
+repeated_subjects,20,clean,0.0,7,Random forest,0.537,0.511559934318555,,0.537
+repeated_subjects,20,clean,0.0,7,Neural network (MLP),0.512,0.5175246305418719,,0.512
+repeated_subjects,1,leaky,0.0,8,Logistic regression,0.502,0.5000800115216592,,0.502
+repeated_subjects,1,leaky,0.0,8,Shallow tree (depth 3),0.499,0.4953933366404762,,0.499
+repeated_subjects,1,leaky,0.0,8,AdaBoost (stumps),0.485,0.4936390840281001,,0.485
+repeated_subjects,1,leaky,0.0,8,AdaBoost (depth-5 trees),0.495,0.49313101086556466,,0.495
+repeated_subjects,1,leaky,0.0,8,Deep tree (unlimited),0.504,0.5037365380614809,,0.504
+repeated_subjects,1,leaky,0.0,8,Random forest,0.499,0.5056688163095486,,0.499
+repeated_subjects,1,leaky,0.0,8,Neural network (MLP),0.507,0.4998439775327647,,0.507
+repeated_subjects,1,clean,0.0,8,Logistic regression,0.482,0.4777251981071319,,0.482
+repeated_subjects,1,clean,0.0,8,Shallow tree (depth 3),0.516,0.49495181826545764,,0.516
+repeated_subjects,1,clean,0.0,8,AdaBoost (stumps),0.493,0.487163537887364,,0.493
+repeated_subjects,1,clean,0.0,8,AdaBoost (depth-5 trees),0.491,0.47828521826785764,,0.491
+repeated_subjects,1,clean,0.0,8,Deep tree (unlimited),0.505,0.505060182166558,,0.505
+repeated_subjects,1,clean,0.0,8,Random forest,0.483,0.4812913264877536,,0.483
+repeated_subjects,1,clean,0.0,8,Neural network (MLP),0.493,0.5041421491173682,,0.493
+repeated_subjects,2,leaky,0.496,8,Logistic regression,0.507,0.5204335608189482,0.5241935483870968,0.49007936507936506
+repeated_subjects,2,leaky,0.496,8,Shallow tree (depth 3),0.504,0.5135668406262546,0.49798387096774194,0.5099206349206349
+repeated_subjects,2,leaky,0.496,8,AdaBoost (stumps),0.53,0.5289441991168206,0.5282258064516129,0.5317460317460317
+repeated_subjects,2,leaky,0.496,8,AdaBoost (depth-5 trees),0.56,0.596527498996387,0.6048387096774194,0.5158730158730159
+repeated_subjects,2,leaky,0.496,8,Deep tree (unlimited),0.524,0.5221597751906865,0.5483870967741935,0.5
+repeated_subjects,2,leaky,0.496,8,Random forest,0.594,0.6117021276595745,0.6673387096774194,0.5218253968253969
+repeated_subjects,2,leaky,0.496,8,Neural network (MLP),0.588,0.6252067442794059,0.6451612903225806,0.5317460317460317
+repeated_subjects,2,clean,0.0,8,Logistic regression,0.533,0.5388552237131086,,0.533
+repeated_subjects,2,clean,0.0,8,Shallow tree (depth 3),0.473,0.4724005674986774,,0.473
+repeated_subjects,2,clean,0.0,8,AdaBoost (stumps),0.528,0.5091597332435596,,0.528
+repeated_subjects,2,clean,0.0,8,AdaBoost (depth-5 trees),0.513,0.5153857868834063,,0.513
+repeated_subjects,2,clean,0.0,8,Deep tree (unlimited),0.47,0.46853107616345246,,0.47
+repeated_subjects,2,clean,0.0,8,Random forest,0.51,0.506456499783581,,0.51
+repeated_subjects,2,clean,0.0,8,Neural network (MLP),0.495,0.48514724506644863,,0.495
+repeated_subjects,4,leaky,0.9,8,Logistic regression,0.561,0.5806260626062606,0.5533333333333333,0.63
+repeated_subjects,4,leaky,0.9,8,Shallow tree (depth 3),0.534,0.555951595159516,0.53,0.57
+repeated_subjects,4,leaky,0.9,8,AdaBoost (stumps),0.536,0.5692929292929293,0.5377777777777778,0.52
+repeated_subjects,4,leaky,0.9,8,AdaBoost (depth-5 trees),0.683,0.7336933693369336,0.7111111111111111,0.43
+repeated_subjects,4,leaky,0.9,8,Deep tree (unlimited),0.567,0.5665666566656666,0.5733333333333334,0.51
+repeated_subjects,4,leaky,0.9,8,Random forest,0.701,0.774951495149515,0.73,0.44
+repeated_subjects,4,leaky,0.9,8,Neural network (MLP),0.707,0.7578037803780378,0.7333333333333333,0.47
+repeated_subjects,4,clean,0.0,8,Logistic regression,0.507,0.5200512770897833,,0.507
+repeated_subjects,4,clean,0.0,8,Shallow tree (depth 3),0.547,0.5196138899638802,,0.547
+repeated_subjects,4,clean,0.0,8,AdaBoost (stumps),0.473,0.47038869001547984,,0.473
+repeated_subjects,4,clean,0.0,8,AdaBoost (depth-5 trees),0.505,0.5101264189886481,,0.505
+repeated_subjects,4,clean,0.0,8,Deep tree (unlimited),0.514,0.5192530959752322,,0.514
+repeated_subjects,4,clean,0.0,8,Random forest,0.5,0.49525122549019607,,0.5
+repeated_subjects,4,clean,0.0,8,Neural network (MLP),0.518,0.510686758255934,,0.518
+repeated_subjects,5,leaky,0.955,8,Logistic regression,0.572,0.5973057435481866,0.5633507853403141,0.7555555555555555
+repeated_subjects,5,leaky,0.955,8,Shallow tree (depth 3),0.561,0.5798368041208164,0.5706806282722513,0.35555555555555557
+repeated_subjects,5,leaky,0.955,8,AdaBoost (stumps),0.594,0.6348050916472433,0.5926701570680628,0.6222222222222222
+repeated_subjects,5,leaky,0.955,8,AdaBoost (depth-5 trees),0.736,0.8147638513906551,0.7371727748691099,0.7111111111111111
+repeated_subjects,5,leaky,0.955,8,Deep tree (unlimited),0.613,0.6132221558063313,0.6136125654450262,0.6
+repeated_subjects,5,leaky,0.955,8,Random forest,0.764,0.8486105483590148,0.7654450261780105,0.7333333333333333
+repeated_subjects,5,leaky,0.955,8,Neural network (MLP),0.741,0.8240308740286676,0.7486910994764397,0.5777777777777777
+repeated_subjects,5,clean,0.0,8,Logistic regression,0.498,0.5095102368526696,,0.498
+repeated_subjects,5,clean,0.0,8,Shallow tree (depth 3),0.479,0.5013428342031313,,0.479
+repeated_subjects,5,clean,0.0,8,AdaBoost (stumps),0.513,0.4888659173022883,,0.513
+repeated_subjects,5,clean,0.0,8,AdaBoost (depth-5 trees),0.52,0.4900080289040546,,0.52
+repeated_subjects,5,clean,0.0,8,Deep tree (unlimited),0.47,0.472300281011642,,0.47
+repeated_subjects,5,clean,0.0,8,Random forest,0.499,0.4755660377358491,,0.499
+repeated_subjects,5,clean,0.0,8,Neural network (MLP),0.487,0.47765154556403044,,0.487
+repeated_subjects,10,leaky,1.0,8,Logistic regression,0.603,0.642743138752995,0.603,
+repeated_subjects,10,leaky,1.0,8,Shallow tree (depth 3),0.529,0.5579300854830774,0.529,
+repeated_subjects,10,leaky,1.0,8,AdaBoost (stumps),0.578,0.6193002948106132,0.578,
+repeated_subjects,10,leaky,1.0,8,AdaBoost (depth-5 trees),0.831,0.9182250561020197,0.831,
+repeated_subjects,10,leaky,1.0,8,Deep tree (unlimited),0.693,0.6930069482501371,0.693,
+repeated_subjects,10,leaky,1.0,8,Random forest,0.86,0.9356196823085631,0.86,
+repeated_subjects,10,leaky,1.0,8,Neural network (MLP),0.839,0.9181810545179626,0.839,
+repeated_subjects,10,clean,0.0,8,Logistic regression,0.455,0.4177724358974359,,0.455
+repeated_subjects,10,clean,0.0,8,Shallow tree (depth 3),0.465,0.469941907051282,,0.465
+repeated_subjects,10,clean,0.0,8,AdaBoost (stumps),0.476,0.45024439102564107,,0.476
+repeated_subjects,10,clean,0.0,8,AdaBoost (depth-5 trees),0.465,0.442636217948718,,0.465
+repeated_subjects,10,clean,0.0,8,Deep tree (unlimited),0.463,0.46330128205128207,,0.463
+repeated_subjects,10,clean,0.0,8,Random forest,0.461,0.4334455128205128,,0.461
+repeated_subjects,10,clean,0.0,8,Neural network (MLP),0.461,0.43132612179487184,,0.461
+repeated_subjects,20,leaky,1.0,8,Logistic regression,0.647,0.703632,0.647,
+repeated_subjects,20,leaky,1.0,8,Shallow tree (depth 3),0.603,0.6648200000000002,0.603,
+repeated_subjects,20,leaky,1.0,8,AdaBoost (stumps),0.715,0.798814,0.715,
+repeated_subjects,20,leaky,1.0,8,AdaBoost (depth-5 trees),0.961,0.9949399999999999,0.961,
+repeated_subjects,20,leaky,1.0,8,Deep tree (unlimited),0.766,0.766,0.766,
+repeated_subjects,20,leaky,1.0,8,Random forest,0.945,0.988278,0.945,
+repeated_subjects,20,leaky,1.0,8,Neural network (MLP),0.951,0.99132,0.951,
+repeated_subjects,20,clean,0.0,8,Logistic regression,0.554,0.5318469551282051,,0.554
+repeated_subjects,20,clean,0.0,8,Shallow tree (depth 3),0.536,0.5432011217948718,,0.536
+repeated_subjects,20,clean,0.0,8,AdaBoost (stumps),0.578,0.5769611378205128,,0.578
+repeated_subjects,20,clean,0.0,8,AdaBoost (depth-5 trees),0.549,0.5775320512820513,,0.549
+repeated_subjects,20,clean,0.0,8,Deep tree (unlimited),0.565,0.5649038461538461,,0.565
+repeated_subjects,20,clean,0.0,8,Random forest,0.547,0.5536538461538462,,0.547
+repeated_subjects,20,clean,0.0,8,Neural network (MLP),0.54,0.5606209935897435,,0.54
+repeated_subjects,1,leaky,0.0,9,Logistic regression,0.472,0.4817081708170817,,0.472
+repeated_subjects,1,leaky,0.0,9,Shallow tree (depth 3),0.509,0.5122512251225122,,0.509
+repeated_subjects,1,leaky,0.0,9,AdaBoost (stumps),0.493,0.4747174717471747,,0.493
+repeated_subjects,1,leaky,0.0,9,AdaBoost (depth-5 trees),0.494,0.49715771577157714,,0.494
+repeated_subjects,1,leaky,0.0,9,Deep tree (unlimited),0.509,0.5087408740874088,,0.509
+repeated_subjects,1,leaky,0.0,9,Random forest,0.464,0.47566956695669566,,0.464
+repeated_subjects,1,leaky,0.0,9,Neural network (MLP),0.495,0.5015021502150215,,0.495
+repeated_subjects,1,clean,0.0,9,Logistic regression,0.488,0.4872478279487272,,0.488
+repeated_subjects,1,clean,0.0,9,Shallow tree (depth 3),0.491,0.5014667098875856,,0.491
+repeated_subjects,1,clean,0.0,9,AdaBoost (stumps),0.497,0.5015967728380536,,0.497
+repeated_subjects,1,clean,0.0,9,AdaBoost (depth-5 trees),0.512,0.49056943560683375,,0.512
+repeated_subjects,1,clean,0.0,9,Deep tree (unlimited),0.51,0.5106431512852221,,0.51
+repeated_subjects,1,clean,0.0,9,Random forest,0.522,0.5098127493706954,,0.522
+repeated_subjects,1,clean,0.0,9,Neural network (MLP),0.491,0.4948595120038099,,0.491
+repeated_subjects,2,leaky,0.5,9,Logistic regression,0.515,0.5431089743589743,0.538,0.492
+repeated_subjects,2,leaky,0.5,9,Shallow tree (depth 3),0.504,0.520673076923077,0.5,0.508
+repeated_subjects,2,leaky,0.5,9,AdaBoost (stumps),0.527,0.5459895833333334,0.518,0.536
+repeated_subjects,2,leaky,0.5,9,AdaBoost (depth-5 trees),0.597,0.6371394230769231,0.688,0.506
+repeated_subjects,2,leaky,0.5,9,Deep tree (unlimited),0.554,0.5538461538461539,0.574,0.534
+repeated_subjects,2,leaky,0.5,9,Random forest,0.608,0.6410657051282052,0.694,0.522
+repeated_subjects,2,leaky,0.5,9,Neural network (MLP),0.571,0.5995032051282051,0.658,0.484
+repeated_subjects,2,clean,0.0,9,Logistic regression,0.495,0.5146780303030303,,0.495
+repeated_subjects,2,clean,0.0,9,Shallow tree (depth 3),0.512,0.5133418400102723,,0.512
+repeated_subjects,2,clean,0.0,9,AdaBoost (stumps),0.494,0.4983167212378017,,0.494
+repeated_subjects,2,clean,0.0,9,AdaBoost (depth-5 trees),0.496,0.5094777221366205,,0.496
+repeated_subjects,2,clean,0.0,9,Deep tree (unlimited),0.497,0.49906908063687727,,0.497
+repeated_subjects,2,clean,0.0,9,Random forest,0.499,0.5131050975860297,,0.499
+repeated_subjects,2,clean,0.0,9,Neural network (MLP),0.505,0.5075276065742167,,0.505
+repeated_subjects,4,leaky,0.84,9,Logistic regression,0.54,0.5756740735993848,0.5547619047619048,0.4625
+repeated_subjects,4,leaky,0.84,9,Shallow tree (depth 3),0.531,0.5617920825389705,0.5333333333333333,0.51875
+repeated_subjects,4,leaky,0.84,9,AdaBoost (stumps),0.552,0.5721314824011919,0.5761904761904761,0.425
+repeated_subjects,4,leaky,0.84,9,AdaBoost (depth-5 trees),0.667,0.7216192185071854,0.6976190476190476,0.50625
+repeated_subjects,4,leaky,0.84,9,Deep tree (unlimited),0.589,0.5886468863647287,0.6,0.53125
+repeated_subjects,4,leaky,0.84,9,Random forest,0.711,0.7817431391082844,0.7428571428571429,0.54375
+repeated_subjects,4,leaky,0.84,9,Neural network (MLP),0.682,0.7410123520082026,0.7095238095238096,0.5375
+repeated_subjects,4,clean,0.0,9,Logistic regression,0.51,0.5149759615384615,,0.51
+repeated_subjects,4,clean,0.0,9,Shallow tree (depth 3),0.484,0.4804346955128205,,0.484
+repeated_subjects,4,clean,0.0,9,AdaBoost (stumps),0.495,0.48465745192307697,,0.495
+repeated_subjects,4,clean,0.0,9,AdaBoost (depth-5 trees),0.465,0.46802083333333333,,0.465
+repeated_subjects,4,clean,0.0,9,Deep tree (unlimited),0.475,0.47524038461538465,,0.475
+repeated_subjects,4,clean,0.0,9,Random forest,0.483,0.4868329326923077,,0.483
+repeated_subjects,4,clean,0.0,9,Neural network (MLP),0.481,0.4688221153846153,,0.481
+repeated_subjects,5,leaky,0.965,9,Logistic regression,0.556,0.5767249103942652,0.5523316062176166,0.6571428571428571
+repeated_subjects,5,leaky,0.965,9,Shallow tree (depth 3),0.565,0.5871915802611367,0.5678756476683938,0.4857142857142857
+repeated_subjects,5,leaky,0.965,9,AdaBoost (stumps),0.572,0.5930319540450589,0.5616580310880829,0.8571428571428571
+repeated_subjects,5,leaky,0.965,9,AdaBoost (depth-5 trees),0.736,0.808831765232975,0.7378238341968912,0.6857142857142857
+repeated_subjects,5,leaky,0.965,9,Deep tree (unlimited),0.603,0.6029505888376856,0.6103626943005181,0.4
+repeated_subjects,5,leaky,0.965,9,Random forest,0.746,0.8345534114183307,0.7502590673575129,0.6285714285714286
+repeated_subjects,5,leaky,0.965,9,Neural network (MLP),0.759,0.8418978814644137,0.755440414507772,0.8571428571428571
+repeated_subjects,5,clean,0.0,9,Logistic regression,0.472,0.4653265326532653,,0.472
+repeated_subjects,5,clean,0.0,9,Shallow tree (depth 3),0.487,0.48460846084608455,,0.487
+repeated_subjects,5,clean,0.0,9,AdaBoost (stumps),0.477,0.47626162616261625,,0.477
+repeated_subjects,5,clean,0.0,9,AdaBoost (depth-5 trees),0.463,0.4662346234623463,,0.463
+repeated_subjects,5,clean,0.0,9,Deep tree (unlimited),0.474,0.4739073907390739,,0.474
+repeated_subjects,5,clean,0.0,9,Random forest,0.469,0.46240224022402243,,0.469
+repeated_subjects,5,clean,0.0,9,Neural network (MLP),0.469,0.45979397939793976,,0.469
+repeated_subjects,10,leaky,1.0,9,Logistic regression,0.586,0.6175373957994694,0.586,
+repeated_subjects,10,leaky,1.0,9,Shallow tree (depth 3),0.552,0.5848052849786682,0.552,
+repeated_subjects,10,leaky,1.0,9,AdaBoost (stumps),0.619,0.6636986823674841,0.619,
+repeated_subjects,10,leaky,1.0,9,AdaBoost (depth-5 trees),0.867,0.9313330042262171,0.867,
+repeated_subjects,10,leaky,1.0,9,Deep tree (unlimited),0.651,0.6497638054415051,0.651,
+repeated_subjects,10,leaky,1.0,9,Random forest,0.874,0.9471983753346256,0.874,
+repeated_subjects,10,leaky,1.0,9,Neural network (MLP),0.842,0.923366203909953,0.842,
+repeated_subjects,10,clean,0.0,9,Logistic regression,0.427,0.41827417380660953,,0.427
+repeated_subjects,10,clean,0.0,9,Shallow tree (depth 3),0.451,0.4929151366789065,,0.451
+repeated_subjects,10,clean,0.0,9,AdaBoost (stumps),0.441,0.44435332517339865,,0.441
+repeated_subjects,10,clean,0.0,9,AdaBoost (depth-5 trees),0.469,0.4768013055895553,,0.469
+repeated_subjects,10,clean,0.0,9,Deep tree (unlimited),0.482,0.48306813545491634,,0.482
+repeated_subjects,10,clean,0.0,9,Random forest,0.442,0.4428763769889841,,0.442
+repeated_subjects,10,clean,0.0,9,Neural network (MLP),0.442,0.4239657282741738,,0.442
+repeated_subjects,20,leaky,1.0,9,Logistic regression,0.623,0.7017471819645732,0.623,
+repeated_subjects,20,leaky,1.0,9,Shallow tree (depth 3),0.599,0.6218518518518519,0.599,
+repeated_subjects,20,leaky,1.0,9,AdaBoost (stumps),0.668,0.736574074074074,0.668,
+repeated_subjects,20,leaky,1.0,9,AdaBoost (depth-5 trees),0.935,0.9847584541062802,0.935,
+repeated_subjects,20,leaky,1.0,9,Deep tree (unlimited),0.739,0.7385265700483092,0.739,
+repeated_subjects,20,leaky,1.0,9,Random forest,0.939,0.9843780193236715,0.939,
+repeated_subjects,20,leaky,1.0,9,Neural network (MLP),0.952,0.9924798711755233,0.952,
+repeated_subjects,20,clean,0.0,9,Logistic regression,0.478,0.4938136288998358,,0.478
+repeated_subjects,20,clean,0.0,9,Shallow tree (depth 3),0.513,0.5230336617405583,,0.513
+repeated_subjects,20,clean,0.0,9,AdaBoost (stumps),0.467,0.4721018062397373,,0.467
+repeated_subjects,20,clean,0.0,9,AdaBoost (depth-5 trees),0.47,0.4813095238095238,,0.47
+repeated_subjects,20,clean,0.0,9,Deep tree (unlimited),0.508,0.5049261083743843,,0.508
+repeated_subjects,20,clean,0.0,9,Random forest,0.468,0.4802668308702791,,0.468
+repeated_subjects,20,clean,0.0,9,Neural network (MLP),0.499,0.5223275862068966,,0.499
+repeated_subjects,1,leaky,0.0,10,Logistic regression,0.494,0.46997631393636774,,0.494
+repeated_subjects,1,leaky,0.0,10,Shallow tree (depth 3),0.502,0.5168983259714487,,0.502
+repeated_subjects,1,leaky,0.0,10,AdaBoost (stumps),0.488,0.4874007745982972,,0.488
+repeated_subjects,1,leaky,0.0,10,AdaBoost (depth-5 trees),0.515,0.4972352922348121,,0.515
+repeated_subjects,1,leaky,0.0,10,Deep tree (unlimited),0.502,0.5021285449074964,,0.502
+repeated_subjects,1,leaky,0.0,10,Random forest,0.5,0.5073378784968953,,0.5
+repeated_subjects,1,leaky,0.0,10,Neural network (MLP),0.51,0.5086902246975226,,0.51
+repeated_subjects,1,clean,0.0,10,Logistic regression,0.497,0.5050923259088582,,0.497
+repeated_subjects,1,clean,0.0,10,Shallow tree (depth 3),0.49,0.4806707629288274,,0.49
+repeated_subjects,1,clean,0.0,10,AdaBoost (stumps),0.505,0.49712381592421917,,0.505
+repeated_subjects,1,clean,0.0,10,AdaBoost (depth-5 trees),0.488,0.48345094086021506,,0.488
+repeated_subjects,1,clean,0.0,10,Deep tree (unlimited),0.466,0.46610983102918585,,0.466
+repeated_subjects,1,clean,0.0,10,Random forest,0.491,0.49125944060419874,,0.491
+repeated_subjects,1,clean,0.0,10,Neural network (MLP),0.496,0.5053803443420379,,0.496
+repeated_subjects,2,leaky,0.492,10,Logistic regression,0.518,0.5024273306590534,0.5182926829268293,0.5177165354330708
+repeated_subjects,2,leaky,0.492,10,Shallow tree (depth 3),0.515,0.5087697107681929,0.5223577235772358,0.5078740157480315
+repeated_subjects,2,leaky,0.492,10,AdaBoost (stumps),0.535,0.535125020579106,0.5772357723577236,0.4940944881889764
+repeated_subjects,2,leaky,0.492,10,AdaBoost (depth-5 trees),0.604,0.6306602580318745,0.6686991869918699,0.5413385826771654
+repeated_subjects,2,leaky,0.492,10,Deep tree (unlimited),0.545,0.5408169001642313,0.5589430894308943,0.531496062992126
+repeated_subjects,2,leaky,0.492,10,Random forest,0.602,0.6588706989668285,0.676829268292683,0.5295275590551181
+repeated_subjects,2,leaky,0.492,10,Neural network (MLP),0.605,0.6335915258252723,0.709349593495935,0.5039370078740157
+repeated_subjects,2,clean,0.0,10,Logistic regression,0.459,0.4527868641131827,,0.459
+repeated_subjects,2,clean,0.0,10,Shallow tree (depth 3),0.486,0.4823393867126444,,0.486
+repeated_subjects,2,clean,0.0,10,AdaBoost (stumps),0.512,0.49960722860503715,,0.512
+repeated_subjects,2,clean,0.0,10,AdaBoost (depth-5 trees),0.493,0.500189335954495,,0.493
+repeated_subjects,2,clean,0.0,10,Deep tree (unlimited),0.482,0.4835640277800157,,0.482
+repeated_subjects,2,clean,0.0,10,Random forest,0.502,0.4883336824634622,,0.502
+repeated_subjects,2,clean,0.0,10,Neural network (MLP),0.49,0.48952206770976003,,0.49
+repeated_subjects,4,leaky,0.852,10,Logistic regression,0.545,0.5553110381567397,0.573943661971831,0.3783783783783784
+repeated_subjects,4,leaky,0.852,10,Shallow tree (depth 3),0.529,0.5242272648925126,0.5363849765258216,0.4864864864864865
+repeated_subjects,4,leaky,0.852,10,AdaBoost (stumps),0.533,0.545003226827968,0.5328638497652582,0.5337837837837838
+repeated_subjects,4,leaky,0.852,10,AdaBoost (depth-5 trees),0.669,0.7308424626509695,0.7007042253521126,0.4864864864864865
+repeated_subjects,4,leaky,0.852,10,Deep tree (unlimited),0.59,0.5884852347567453,0.5974178403755869,0.5472972972972973
+repeated_subjects,4,leaky,0.852,10,Random forest,0.736,0.8096412007808523,0.7769953051643192,0.5
+repeated_subjects,4,leaky,0.852,10,Neural network (MLP),0.687,0.7737452449382894,0.7194835680751174,0.5
+repeated_subjects,4,clean,0.0,10,Logistic regression,0.47,0.4710693437680416,,0.47
+repeated_subjects,4,clean,0.0,10,Shallow tree (depth 3),0.504,0.4980895984347937,,0.504
+repeated_subjects,4,clean,0.0,10,AdaBoost (stumps),0.453,0.4372774873308102,,0.453
+repeated_subjects,4,clean,0.0,10,AdaBoost (depth-5 trees),0.463,0.4500489126948489,,0.463
+repeated_subjects,4,clean,0.0,10,Deep tree (unlimited),0.506,0.5049554172814164,,0.506
+repeated_subjects,4,clean,0.0,10,Random forest,0.468,0.4510652543460132,,0.468
+repeated_subjects,4,clean,0.0,10,Neural network (MLP),0.514,0.5071524793123356,,0.514
+repeated_subjects,5,leaky,0.93,10,Logistic regression,0.611,0.6302387543806307,0.6010752688172043,0.7428571428571429
+repeated_subjects,5,leaky,0.93,10,Shallow tree (depth 3),0.549,0.5739406474532333,0.543010752688172,0.6285714285714286
+repeated_subjects,5,leaky,0.93,10,AdaBoost (stumps),0.604,0.6396841145124897,0.5956989247311828,0.7142857142857143
+repeated_subjects,5,leaky,0.93,10,AdaBoost (depth-5 trees),0.747,0.8308876478212863,0.7537634408602151,0.6571428571428571
+repeated_subjects,5,leaky,0.93,10,Deep tree (unlimited),0.62,0.6197292410107056,0.6204301075268818,0.6142857142857143
+repeated_subjects,5,leaky,0.93,10,Random forest,0.772,0.8332779920308524,0.7752688172043011,0.7285714285714285
+repeated_subjects,5,leaky,0.93,10,Neural network (MLP),0.761,0.8264270054887903,0.7720430107526882,0.6142857142857143
+repeated_subjects,5,clean,0.0,10,Logistic regression,0.53,0.5376238614753278,,0.53
+repeated_subjects,5,clean,0.0,10,Shallow tree (depth 3),0.549,0.5605785206686017,,0.549
+repeated_subjects,5,clean,0.0,10,AdaBoost (stumps),0.53,0.5209928936042437,,0.53
+repeated_subjects,5,clean,0.0,10,AdaBoost (depth-5 trees),0.513,0.5369352417175457,,0.513
+repeated_subjects,5,clean,0.0,10,Deep tree (unlimited),0.51,0.5097988189370433,,0.51
+repeated_subjects,5,clean,0.0,10,Random forest,0.538,0.5542228005204684,,0.538
+repeated_subjects,5,clean,0.0,10,Neural network (MLP),0.523,0.5149554599139226,,0.523
+repeated_subjects,10,leaky,1.0,10,Logistic regression,0.636,0.658440065681445,0.636,
+repeated_subjects,10,leaky,1.0,10,Shallow tree (depth 3),0.568,0.5947331691297209,0.568,
+repeated_subjects,10,leaky,1.0,10,AdaBoost (stumps),0.662,0.713425697865353,0.662,
+repeated_subjects,10,leaky,1.0,10,AdaBoost (depth-5 trees),0.845,0.9237438423645322,0.845,
+repeated_subjects,10,leaky,1.0,10,Deep tree (unlimited),0.672,0.6673234811165847,0.672,
+repeated_subjects,10,leaky,1.0,10,Random forest,0.855,0.9294109195402299,0.855,
+repeated_subjects,10,leaky,1.0,10,Neural network (MLP),0.86,0.9202093596059113,0.86,
+repeated_subjects,10,clean,0.0,10,Logistic regression,0.583,0.5787053571428572,,0.583
+repeated_subjects,10,clean,0.0,10,Shallow tree (depth 3),0.519,0.5282731331168832,,0.519
+repeated_subjects,10,clean,0.0,10,AdaBoost (stumps),0.547,0.5543668831168831,,0.547
+repeated_subjects,10,clean,0.0,10,AdaBoost (depth-5 trees),0.564,0.5667775974025974,,0.564
+repeated_subjects,10,clean,0.0,10,Deep tree (unlimited),0.498,0.4850649350649351,,0.498
+repeated_subjects,10,clean,0.0,10,Random forest,0.549,0.5217978896103895,,0.549
+repeated_subjects,10,clean,0.0,10,Neural network (MLP),0.534,0.5312297077922078,,0.534
+repeated_subjects,20,leaky,1.0,10,Logistic regression,0.598,0.6318132801777662,0.598,
+repeated_subjects,20,leaky,1.0,10,Shallow tree (depth 3),0.603,0.6460954349388929,0.603,
+repeated_subjects,20,leaky,1.0,10,AdaBoost (stumps),0.699,0.7413445199660152,0.699,
+repeated_subjects,20,leaky,1.0,10,AdaBoost (depth-5 trees),0.961,0.9904663093915431,0.961,
+repeated_subjects,20,leaky,1.0,10,Deep tree (unlimited),0.775,0.7736177374027842,0.775,
+repeated_subjects,20,leaky,1.0,10,Random forest,0.933,0.9817781517547872,0.933,
+repeated_subjects,20,leaky,1.0,10,Neural network (MLP),0.951,0.9914670609764068,0.951,
+repeated_subjects,20,clean,0.0,10,Logistic regression,0.451,0.4195392628205128,,0.451
+repeated_subjects,20,clean,0.0,10,Shallow tree (depth 3),0.443,0.46352363782051287,,0.443
+repeated_subjects,20,clean,0.0,10,AdaBoost (stumps),0.456,0.43404447115384615,,0.456
+repeated_subjects,20,clean,0.0,10,AdaBoost (depth-5 trees),0.446,0.4416266025641026,,0.446
+repeated_subjects,20,clean,0.0,10,Deep tree (unlimited),0.518,0.5092948717948718,,0.518
+repeated_subjects,20,clean,0.0,10,Random forest,0.457,0.4240484775641025,,0.457
+repeated_subjects,20,clean,0.0,10,Neural network (MLP),0.469,0.44118189102564104,,0.469
+repeated_subjects,1,leaky,0.0,11,Logistic regression,0.505,0.5066977146149414,,0.505
+repeated_subjects,1,leaky,0.0,11,Shallow tree (depth 3),0.519,0.5206132769989118,,0.519
+repeated_subjects,1,leaky,0.0,11,AdaBoost (stumps),0.513,0.5116089718968055,,0.513
+repeated_subjects,1,leaky,0.0,11,AdaBoost (depth-5 trees),0.505,0.49963590679213876,,0.505
+repeated_subjects,1,leaky,0.0,11,Deep tree (unlimited),0.532,0.5322322514563729,,0.532
+repeated_subjects,1,leaky,0.0,11,Random forest,0.48,0.4859684079124256,,0.48
+repeated_subjects,1,leaky,0.0,11,Neural network (MLP),0.496,0.486128448882914,,0.496
+repeated_subjects,1,clean,0.0,11,Logistic regression,0.522,0.5158882542120674,,0.522
+repeated_subjects,1,clean,0.0,11,Shallow tree (depth 3),0.486,0.47701963231411704,,0.486
+repeated_subjects,1,clean,0.0,11,AdaBoost (stumps),0.509,0.5170002720043521,,0.509
+repeated_subjects,1,clean,0.0,11,AdaBoost (depth-5 trees),0.485,0.48318773100369605,,0.485
+repeated_subjects,1,clean,0.0,11,Deep tree (unlimited),0.505,0.5050600809612954,,0.505
+repeated_subjects,1,clean,0.0,11,Random forest,0.499,0.49394990319845117,,0.499
+repeated_subjects,1,clean,0.0,11,Neural network (MLP),0.487,0.4873757980127682,,0.487
+repeated_subjects,2,leaky,0.534,11,Logistic regression,0.514,0.534637222460077,0.5205992509363296,0.5064377682403434
+repeated_subjects,2,leaky,0.534,11,Shallow tree (depth 3),0.544,0.5379382920066101,0.5393258426966292,0.5493562231759657
+repeated_subjects,2,leaky,0.534,11,AdaBoost (stumps),0.533,0.554193558713023,0.5393258426966292,0.5257510729613734
+repeated_subjects,2,leaky,0.534,11,AdaBoost (depth-5 trees),0.585,0.6175120739119475,0.6573033707865169,0.5021459227467812
+repeated_subjects,2,leaky,0.534,11,Deep tree (unlimited),0.518,0.5176997347140474,0.5636704119850188,0.4656652360515021
+repeated_subjects,2,leaky,0.534,11,Random forest,0.602,0.6473517419643965,0.6928838951310862,0.4978540772532189
+repeated_subjects,2,leaky,0.534,11,Neural network (MLP),0.584,0.6166117822174385,0.6760299625468165,0.47854077253218885
+repeated_subjects,2,clean,0.0,11,Logistic regression,0.489,0.4938336856941508,,0.489
+repeated_subjects,2,clean,0.0,11,Shallow tree (depth 3),0.504,0.49147326862707413,,0.504
+repeated_subjects,2,clean,0.0,11,AdaBoost (stumps),0.512,0.5136780062784292,,0.512
+repeated_subjects,2,clean,0.0,11,AdaBoost (depth-5 trees),0.468,0.483635242488308,,0.468
+repeated_subjects,2,clean,0.0,11,Deep tree (unlimited),0.511,0.511619898776347,,0.511
+repeated_subjects,2,clean,0.0,11,Random forest,0.522,0.507751937984496,,0.522
+repeated_subjects,2,clean,0.0,11,Neural network (MLP),0.521,0.5320328015888269,,0.521
+repeated_subjects,4,leaky,0.904,11,Logistic regression,0.567,0.5937575058846136,0.5641592920353983,0.59375
+repeated_subjects,4,leaky,0.904,11,Shallow tree (depth 3),0.565,0.5744984067508927,0.5608407079646017,0.6041666666666666
+repeated_subjects,4,leaky,0.904,11,AdaBoost (stumps),0.553,0.5844722262253608,0.5508849557522124,0.5729166666666666
+repeated_subjects,4,leaky,0.904,11,AdaBoost (depth-5 trees),0.68,0.7467654641238731,0.6935840707964602,0.5520833333333334
+repeated_subjects,4,leaky,0.904,11,Deep tree (unlimited),0.593,0.5916998927158892,0.5984513274336283,0.5416666666666666
+repeated_subjects,4,leaky,0.904,11,Random forest,0.715,0.7886763222366335,0.7311946902654868,0.5625
+repeated_subjects,4,leaky,0.904,11,Neural network (MLP),0.703,0.7661846887960161,0.7168141592920354,0.5729166666666666
+repeated_subjects,4,clean,0.0,11,Logistic regression,0.504,0.5161145351823317,,0.504
+repeated_subjects,4,clean,0.0,11,Shallow tree (depth 3),0.481,0.5116726052901901,,0.481
+repeated_subjects,4,clean,0.0,11,AdaBoost (stumps),0.509,0.5108119061376477,,0.509
+repeated_subjects,4,clean,0.0,11,AdaBoost (depth-5 trees),0.471,0.47711623651771956,,0.471
+repeated_subjects,4,clean,0.0,11,Deep tree (unlimited),0.505,0.5078807139188496,,0.505
+repeated_subjects,4,clean,0.0,11,Random forest,0.472,0.49909917501284023,,0.472
+repeated_subjects,4,clean,0.0,11,Neural network (MLP),0.486,0.48459569209039544,,0.486
+repeated_subjects,5,leaky,0.93,11,Logistic regression,0.579,0.612639375437894,0.5817204301075268,0.5428571428571428
+repeated_subjects,5,leaky,0.93,11,Shallow tree (depth 3),0.569,0.5901751576418777,0.5817204301075268,0.4
+repeated_subjects,5,leaky,0.93,11,AdaBoost (stumps),0.614,0.6432969672705434,0.624731182795699,0.4714285714285714
+repeated_subjects,5,leaky,0.93,11,AdaBoost (depth-5 trees),0.725,0.8072665398858974,0.7451612903225806,0.45714285714285713
+repeated_subjects,5,leaky,0.93,11,Deep tree (unlimited),0.625,0.6258933039735761,0.6311827956989248,0.5428571428571428
+repeated_subjects,5,leaky,0.93,11,Random forest,0.709,0.8058432589330398,0.7311827956989247,0.4142857142857143
+repeated_subjects,5,leaky,0.93,11,Neural network (MLP),0.723,0.8011170053047744,0.7408602150537634,0.4857142857142857
+repeated_subjects,5,clean,0.0,11,Logistic regression,0.524,0.5658827067669172,,0.524
+repeated_subjects,5,clean,0.0,11,Shallow tree (depth 3),0.492,0.5344000000000001,,0.492
+repeated_subjects,5,clean,0.0,11,AdaBoost (stumps),0.543,0.5611007518796991,,0.543
+repeated_subjects,5,clean,0.0,11,AdaBoost (depth-5 trees),0.513,0.5218085213032582,,0.513
+repeated_subjects,5,clean,0.0,11,Deep tree (unlimited),0.51,0.5076691729323308,,0.51
+repeated_subjects,5,clean,0.0,11,Random forest,0.511,0.5296721804511278,,0.511
+repeated_subjects,5,clean,0.0,11,Neural network (MLP),0.517,0.5455398496240602,,0.517
+repeated_subjects,10,leaky,0.99,11,Logistic regression,0.583,0.5902723344387499,0.5808080808080808,0.8
+repeated_subjects,10,leaky,0.99,11,Shallow tree (depth 3),0.596,0.6390614008642348,0.597979797979798,0.4
+repeated_subjects,10,leaky,0.99,11,AdaBoost (stumps),0.61,0.6583981509396042,0.6141414141414141,0.2
+repeated_subjects,10,leaky,0.99,11,AdaBoost (depth-5 trees),0.872,0.9459833182594715,0.8747474747474747,0.6
+repeated_subjects,10,leaky,0.99,11,Deep tree (unlimited),0.685,0.6863330318560948,0.6868686868686869,0.5
+repeated_subjects,10,leaky,0.99,11,Random forest,0.853,0.9319123706160186,0.8555555555555555,0.6
+repeated_subjects,10,leaky,0.99,11,Neural network (MLP),0.86,0.9355120088433323,0.8595959595959596,0.9
+repeated_subjects,10,clean,0.0,11,Logistic regression,0.437,0.4432085346215781,,0.437
+repeated_subjects,10,clean,0.0,11,Shallow tree (depth 3),0.45,0.47778985507246374,,0.45
+repeated_subjects,10,clean,0.0,11,AdaBoost (stumps),0.459,0.41978864734299515,,0.459
+repeated_subjects,10,clean,0.0,11,AdaBoost (depth-5 trees),0.444,0.44427938808373596,,0.444
+repeated_subjects,10,clean,0.0,11,Deep tree (unlimited),0.455,0.4544685990338164,,0.455
+repeated_subjects,10,clean,0.0,11,Random forest,0.434,0.42619967793880836,,0.434
+repeated_subjects,10,clean,0.0,11,Neural network (MLP),0.489,0.47840579710144926,,0.489
+repeated_subjects,20,leaky,1.0,11,Logistic regression,0.633,0.6878910563121089,0.633,
+repeated_subjects,20,leaky,1.0,11,Shallow tree (depth 3),0.622,0.6722007969147558,0.622,
+repeated_subjects,20,leaky,1.0,11,AdaBoost (stumps),0.7,0.7571030228352883,0.7,
+repeated_subjects,20,leaky,1.0,11,AdaBoost (depth-5 trees),0.948,0.9878622521643117,0.948,
+repeated_subjects,20,leaky,1.0,11,Deep tree (unlimited),0.762,0.7620617368901121,0.762,
+repeated_subjects,20,leaky,1.0,11,Random forest,0.92,0.9786209214126833,0.92,
+repeated_subjects,20,leaky,1.0,11,Neural network (MLP),0.931,0.9825774911587268,0.931,
+repeated_subjects,20,clean,0.0,11,Logistic regression,0.532,0.5507729468599034,,0.532
+repeated_subjects,20,clean,0.0,11,Shallow tree (depth 3),0.478,0.5015136876006442,,0.478
+repeated_subjects,20,clean,0.0,11,AdaBoost (stumps),0.526,0.5523027375201288,,0.526
+repeated_subjects,20,clean,0.0,11,AdaBoost (depth-5 trees),0.49,0.5113969404186796,,0.49
+repeated_subjects,20,clean,0.0,11,Deep tree (unlimited),0.508,0.5143317230273752,,0.508
+repeated_subjects,20,clean,0.0,11,Random forest,0.516,0.5228502415458938,,0.516
+repeated_subjects,20,clean,0.0,11,Neural network (MLP),0.541,0.591292270531401,,0.541
+repeated_subjects,1,leaky,0.0,12,Logistic regression,0.5,0.47825059385753027,,0.5
+repeated_subjects,1,leaky,0.0,12,Shallow tree (depth 3),0.511,0.49909669562848746,,0.511
+repeated_subjects,1,leaky,0.0,12,AdaBoost (stumps),0.487,0.48282920537255797,,0.487
+repeated_subjects,1,leaky,0.0,12,AdaBoost (depth-5 trees),0.485,0.48739980531888044,,0.485
+repeated_subjects,1,leaky,0.0,12,Deep tree (unlimited),0.505,0.504626680927259,,0.505
+repeated_subjects,1,leaky,0.0,12,Random forest,0.477,0.4721277524745733,,0.477
+repeated_subjects,1,leaky,0.0,12,Neural network (MLP),0.485,0.4749818738258044,,0.485
+repeated_subjects,1,clean,0.0,12,Logistic regression,0.478,0.49745971374236814,,0.478
+repeated_subjects,1,clean,0.0,12,Shallow tree (depth 3),0.5,0.5057071364227805,,0.5
+repeated_subjects,1,clean,0.0,12,AdaBoost (stumps),0.479,0.4913742368131318,,0.479
+repeated_subjects,1,clean,0.0,12,AdaBoost (depth-5 trees),0.495,0.49716745070563506,,0.495
+repeated_subjects,1,clean,0.0,12,Deep tree (unlimited),0.5,0.5010509458512662,,0.5
+repeated_subjects,1,clean,0.0,12,Random forest,0.515,0.5167871083975578,,0.515
+repeated_subjects,1,clean,0.0,12,Neural network (MLP),0.482,0.4924271844660194,,0.482
+repeated_subjects,2,leaky,0.526,12,Logistic regression,0.498,0.47794308952852127,0.5247148288973384,0.46835443037974683
+repeated_subjects,2,leaky,0.526,12,Shallow tree (depth 3),0.497,0.49177644087403083,0.49429657794676807,0.5
+repeated_subjects,2,leaky,0.526,12,AdaBoost (stumps),0.523,0.5247367220240883,0.5513307984790875,0.49156118143459915
+repeated_subjects,2,leaky,0.526,12,AdaBoost (depth-5 trees),0.559,0.5872810019573231,0.6254752851711026,0.48523206751054854
+repeated_subjects,2,leaky,0.526,12,Deep tree (unlimited),0.523,0.5229114881660002,0.5532319391634981,0.48945147679324896
+repeated_subjects,2,leaky,0.526,12,Random forest,0.582,0.6076027394518695,0.6939163498098859,0.4578059071729958
+repeated_subjects,2,leaky,0.526,12,Neural network (MLP),0.575,0.6073225500438296,0.6653992395437263,0.47468354430379744
+repeated_subjects,2,clean,0.0,12,Logistic regression,0.441,0.43338240706661757,,0.441
+repeated_subjects,2,clean,0.0,12,Shallow tree (depth 3),0.501,0.5084272135187466,,0.501
+repeated_subjects,2,clean,0.0,12,AdaBoost (stumps),0.483,0.48166135923572995,,0.483
+repeated_subjects,2,clean,0.0,12,AdaBoost (depth-5 trees),0.474,0.48613000272039175,,0.474
+repeated_subjects,2,clean,0.0,12,Deep tree (unlimited),0.503,0.5023643404650271,,0.503
+repeated_subjects,2,clean,0.0,12,Random forest,0.478,0.4601162567409707,,0.478
+repeated_subjects,2,clean,0.0,12,Neural network (MLP),0.482,0.47449632747115583,,0.482
+repeated_subjects,4,leaky,0.844,12,Logistic regression,0.531,0.5178571428571428,0.542654028436019,0.46794871794871795
+repeated_subjects,4,leaky,0.844,12,Shallow tree (depth 3),0.513,0.5110233979087818,0.5248815165876777,0.44871794871794873
+repeated_subjects,4,leaky,0.844,12,AdaBoost (stumps),0.534,0.5468940438770928,0.54739336492891,0.46153846153846156
+repeated_subjects,4,leaky,0.844,12,AdaBoost (depth-5 trees),0.678,0.7464077233947013,0.7144549763033176,0.4807692307692308
+repeated_subjects,4,leaky,0.844,12,Deep tree (unlimited),0.556,0.555551991789082,0.5746445497630331,0.4551282051282051
+repeated_subjects,4,leaky,0.844,12,Random forest,0.703,0.7659868336647636,0.7417061611374408,0.4935897435897436
+repeated_subjects,4,leaky,0.844,12,Neural network (MLP),0.702,0.7665100391301558,0.735781990521327,0.5192307692307693
+repeated_subjects,4,clean,0.0,12,Logistic regression,0.492,0.48880999099330935,,0.492
+repeated_subjects,4,clean,0.0,12,Shallow tree (depth 3),0.515,0.5348848430262481,,0.515
+repeated_subjects,4,clean,0.0,12,AdaBoost (stumps),0.499,0.4901147548893464,,0.499
+repeated_subjects,4,clean,0.0,12,AdaBoost (depth-5 trees),0.473,0.48529577328872875,,0.473
+repeated_subjects,4,clean,0.0,12,Deep tree (unlimited),0.533,0.5313625836335564,,0.533
+repeated_subjects,4,clean,0.0,12,Random forest,0.473,0.4629861200463201,,0.473
+repeated_subjects,4,clean,0.0,12,Neural network (MLP),0.485,0.4707483594956253,,0.485
+repeated_subjects,5,leaky,0.915,12,Logistic regression,0.597,0.6202127318488594,0.5978142076502733,0.5882352941176471
+repeated_subjects,5,leaky,0.915,12,Shallow tree (depth 3),0.556,0.570925311402876,0.5606557377049181,0.5058823529411764
+repeated_subjects,5,leaky,0.915,12,AdaBoost (stumps),0.572,0.6023962391189343,0.5890710382513661,0.38823529411764707
+repeated_subjects,5,leaky,0.915,12,AdaBoost (depth-5 trees),0.718,0.7862541881081775,0.746448087431694,0.4117647058823529
+repeated_subjects,5,leaky,0.915,12,Deep tree (unlimited),0.637,0.637133490437487,0.6459016393442623,0.5411764705882353
+repeated_subjects,5,leaky,0.915,12,Random forest,0.728,0.8028683531316629,0.7475409836065574,0.5176470588235295
+repeated_subjects,5,leaky,0.915,12,Neural network (MLP),0.742,0.8112465733660366,0.7650273224043715,0.49411764705882355
+repeated_subjects,5,clean,0.0,12,Logistic regression,0.539,0.5545975278866446,,0.539
+repeated_subjects,5,clean,0.0,12,Shallow tree (depth 3),0.554,0.5360205004522158,,0.554
+repeated_subjects,5,clean,0.0,12,AdaBoost (stumps),0.552,0.5747341975680835,,0.552
+repeated_subjects,5,clean,0.0,12,AdaBoost (depth-5 trees),0.512,0.518512712290222,,0.512
+repeated_subjects,5,clean,0.0,12,Deep tree (unlimited),0.534,0.533252939403075,,0.534
+repeated_subjects,5,clean,0.0,12,Random forest,0.518,0.5257340970756708,,0.518
+repeated_subjects,5,clean,0.0,12,Neural network (MLP),0.491,0.4886986232539443,,0.491
+repeated_subjects,10,leaky,1.0,12,Logistic regression,0.62,0.6728659874226101,0.62,
+repeated_subjects,10,leaky,1.0,12,Shallow tree (depth 3),0.584,0.5945762037082175,0.584,
+repeated_subjects,10,leaky,1.0,12,AdaBoost (stumps),0.642,0.7076934951819172,0.642,
+repeated_subjects,10,leaky,1.0,12,AdaBoost (depth-5 trees),0.854,0.9247103462844701,0.854,
+repeated_subjects,10,leaky,1.0,12,Deep tree (unlimited),0.688,0.6856465005931198,0.688,
+repeated_subjects,10,leaky,1.0,12,Random forest,0.844,0.9260143973740229,0.844,
+repeated_subjects,10,leaky,1.0,12,Neural network (MLP),0.832,0.9182550902679602,0.832,
+repeated_subjects,10,clean,0.0,12,Logistic regression,0.541,0.585072463768116,,0.541
+repeated_subjects,10,clean,0.0,12,Shallow tree (depth 3),0.536,0.5511594202898551,,0.536
+repeated_subjects,10,clean,0.0,12,AdaBoost (stumps),0.557,0.5377435587761674,,0.557
+repeated_subjects,10,clean,0.0,12,AdaBoost (depth-5 trees),0.499,0.4690056360708535,,0.499
+repeated_subjects,10,clean,0.0,12,Deep tree (unlimited),0.504,0.4972624798711755,,0.504
+repeated_subjects,10,clean,0.0,12,Random forest,0.509,0.49768317230273745,,0.509
+repeated_subjects,10,clean,0.0,12,Neural network (MLP),0.49,0.4402737520128825,,0.49
+repeated_subjects,20,leaky,1.0,12,Logistic regression,0.632,0.68472005137339,0.632,
+repeated_subjects,20,leaky,1.0,12,Shallow tree (depth 3),0.652,0.6689283882406633,0.652,
+repeated_subjects,20,leaky,1.0,12,AdaBoost (stumps),0.719,0.787472889632026,0.719,
+repeated_subjects,20,leaky,1.0,12,AdaBoost (depth-5 trees),0.957,0.9923707284762863,0.957,
+repeated_subjects,20,leaky,1.0,12,Deep tree (unlimited),0.791,0.7926344613669684,0.791,
+repeated_subjects,20,leaky,1.0,12,Random forest,0.914,0.9807571920726659,0.914,
+repeated_subjects,20,leaky,1.0,12,Neural network (MLP),0.954,0.9928028788484606,0.954,
+repeated_subjects,20,clean,0.0,12,Logistic regression,0.411,0.398675,,0.411
+repeated_subjects,20,clean,0.0,12,Shallow tree (depth 3),0.397,0.39941041666666666,,0.397
+repeated_subjects,20,clean,0.0,12,AdaBoost (stumps),0.448,0.4042354166666666,,0.448
+repeated_subjects,20,clean,0.0,12,AdaBoost (depth-5 trees),0.432,0.36815416666666667,,0.432
+repeated_subjects,20,clean,0.0,12,Deep tree (unlimited),0.435,0.42541666666666667,,0.435
+repeated_subjects,20,clean,0.0,12,Random forest,0.449,0.3757770833333334,,0.449
+repeated_subjects,20,clean,0.0,12,Neural network (MLP),0.395,0.3445708333333333,,0.395
+repeated_subjects,1,leaky,0.0,13,Logistic regression,0.512,0.5127945965891771,,0.512
+repeated_subjects,1,leaky,0.0,13,Shallow tree (depth 3),0.478,0.5027333910895061,,0.478
+repeated_subjects,1,leaky,0.0,13,AdaBoost (stumps),0.523,0.5233150438786478,,0.523
+repeated_subjects,1,leaky,0.0,13,AdaBoost (depth-5 trees),0.49,0.5038263464407757,,0.49
+repeated_subjects,1,leaky,0.0,13,Deep tree (unlimited),0.526,0.5265919045097944,,0.526
+repeated_subjects,1,leaky,0.0,13,Random forest,0.494,0.5014699748118914,,0.494
+repeated_subjects,1,leaky,0.0,13,Neural network (MLP),0.498,0.5156783943783991,,0.498
+repeated_subjects,1,clean,0.0,13,Logistic regression,0.501,0.5206003791530107,,0.501
+repeated_subjects,1,clean,0.0,13,Shallow tree (depth 3),0.489,0.5102359263543474,,0.489
+repeated_subjects,1,clean,0.0,13,AdaBoost (stumps),0.511,0.5241448975001606,,0.511
+repeated_subjects,1,clean,0.0,13,AdaBoost (depth-5 trees),0.511,0.5364412634149476,,0.511
+repeated_subjects,1,clean,0.0,13,Deep tree (unlimited),0.511,0.5117521367521367,,0.511
+repeated_subjects,1,clean,0.0,13,Random forest,0.498,0.5207208726945569,,0.498
+repeated_subjects,1,clean,0.0,13,Neural network (MLP),0.501,0.49867457104299207,,0.501
+repeated_subjects,2,leaky,0.46,13,Logistic regression,0.526,0.5389112781954887,0.5478260869565217,0.5074074074074074
+repeated_subjects,2,leaky,0.46,13,Shallow tree (depth 3),0.513,0.5238075187969925,0.558695652173913,0.4740740740740741
+repeated_subjects,2,leaky,0.46,13,AdaBoost (stumps),0.545,0.5508711779448622,0.5978260869565217,0.5
+repeated_subjects,2,leaky,0.46,13,AdaBoost (depth-5 trees),0.552,0.5731528822055137,0.6391304347826087,0.4777777777777778
+repeated_subjects,2,leaky,0.46,13,Deep tree (unlimited),0.523,0.5224561403508772,0.5673913043478261,0.48518518518518516
+repeated_subjects,2,leaky,0.46,13,Random forest,0.577,0.6210746867167919,0.6760869565217391,0.4925925925925926
+repeated_subjects,2,leaky,0.46,13,Neural network (MLP),0.576,0.62054335839599,0.6673913043478261,0.4981481481481482
+repeated_subjects,2,clean,0.0,13,Logistic regression,0.529,0.5255862002690755,,0.529
+repeated_subjects,2,clean,0.0,13,Shallow tree (depth 3),0.522,0.5289116054840156,,0.522
+repeated_subjects,2,clean,0.0,13,AdaBoost (stumps),0.511,0.5096759081299251,,0.511
+repeated_subjects,2,clean,0.0,13,AdaBoost (depth-5 trees),0.502,0.5180785123966943,,0.502
+repeated_subjects,2,clean,0.0,13,Deep tree (unlimited),0.497,0.4967726952399256,,0.497
+repeated_subjects,2,clean,0.0,13,Random forest,0.518,0.5356304856172721,,0.518
+repeated_subjects,2,clean,0.0,13,Neural network (MLP),0.528,0.5113956691652253,,0.528
+repeated_subjects,4,leaky,0.888,13,Logistic regression,0.574,0.6114831349206349,0.581081081081081,0.5178571428571429
+repeated_subjects,4,leaky,0.888,13,Shallow tree (depth 3),0.512,0.519345238095238,0.5101351351351351,0.5267857142857143
+repeated_subjects,4,leaky,0.888,13,AdaBoost (stumps),0.552,0.5739467325908858,0.5574324324324325,0.5089285714285714
+repeated_subjects,4,leaky,0.888,13,AdaBoost (depth-5 trees),0.668,0.7261464733742959,0.6846846846846847,0.5357142857142857
+repeated_subjects,4,leaky,0.888,13,Deep tree (unlimited),0.601,0.6009504608294931,0.6114864864864865,0.5178571428571429
+repeated_subjects,4,leaky,0.888,13,Random forest,0.732,0.804313476062468,0.7657657657657657,0.4642857142857143
+repeated_subjects,4,leaky,0.888,13,Neural network (MLP),0.698,0.7540762608806965,0.7342342342342343,0.4107142857142857
+repeated_subjects,4,clean,0.0,13,Logistic regression,0.491,0.5014485426296867,,0.491
+repeated_subjects,4,clean,0.0,13,Shallow tree (depth 3),0.493,0.5003511010529019,,0.493
+repeated_subjects,4,clean,0.0,13,AdaBoost (stumps),0.499,0.5136387711864407,,0.499
+repeated_subjects,4,clean,0.0,13,AdaBoost (depth-5 trees),0.446,0.4285439137134053,,0.446
+repeated_subjects,4,clean,0.0,13,Deep tree (unlimited),0.47,0.47024268104776584,,0.47
+repeated_subjects,4,clean,0.0,13,Random forest,0.448,0.43760833975346686,,0.448
+repeated_subjects,4,clean,0.0,13,Neural network (MLP),0.454,0.42257318952234213,,0.454
+repeated_subjects,5,leaky,0.975,13,Logistic regression,0.557,0.5693084357398873,0.563076923076923,0.32
+repeated_subjects,5,leaky,0.975,13,Shallow tree (depth 3),0.551,0.5495191692268305,0.5579487179487179,0.28
+repeated_subjects,5,leaky,0.975,13,AdaBoost (stumps),0.56,0.5823532706093191,0.5641025641025641,0.4
+repeated_subjects,5,leaky,0.975,13,AdaBoost (depth-5 trees),0.705,0.7816740271377368,0.7148717948717949,0.32
+repeated_subjects,5,leaky,0.975,13,Deep tree (unlimited),0.566,0.5659562211981567,0.5733333333333334,0.28
+repeated_subjects,5,leaky,0.975,13,Random forest,0.735,0.8178663434459805,0.7466666666666667,0.28
+repeated_subjects,5,leaky,0.975,13,Neural network (MLP),0.749,0.8251168074756785,0.7538461538461538,0.56
+repeated_subjects,5,clean,0.0,13,Logistic regression,0.505,0.492408671216379,,0.505
+repeated_subjects,5,clean,0.0,13,Shallow tree (depth 3),0.506,0.48090525893215574,,0.506
+repeated_subjects,5,clean,0.0,13,AdaBoost (stumps),0.511,0.5134022480931353,,0.511
+repeated_subjects,5,clean,0.0,13,AdaBoost (depth-5 trees),0.513,0.5233560818948213,,0.513
+repeated_subjects,5,clean,0.0,13,Deep tree (unlimited),0.53,0.5291449217181854,,0.53
+repeated_subjects,5,clean,0.0,13,Random forest,0.527,0.549708952228021,,0.527
+repeated_subjects,5,clean,0.0,13,Neural network (MLP),0.54,0.5550381372942593,,0.54
+repeated_subjects,10,leaky,1.0,13,Logistic regression,0.607,0.6458426459513771,0.607,
+repeated_subjects,10,leaky,1.0,13,Shallow tree (depth 3),0.555,0.6041402389668129,0.555,
+repeated_subjects,10,leaky,1.0,13,AdaBoost (stumps),0.624,0.6834917988555044,0.624,
+repeated_subjects,10,leaky,1.0,13,AdaBoost (depth-5 trees),0.86,0.9369158219870409,0.86,
+repeated_subjects,10,leaky,1.0,13,Deep tree (unlimited),0.685,0.6849314792665885,0.685,
+repeated_subjects,10,leaky,1.0,13,Random forest,0.874,0.945668676178625,0.874,
+repeated_subjects,10,leaky,1.0,13,Neural network (MLP),0.861,0.9326189296831897,0.861,
+repeated_subjects,10,clean,0.0,13,Logistic regression,0.514,0.5264391810517864,,0.514
+repeated_subjects,10,clean,0.0,13,Shallow tree (depth 3),0.52,0.498661180248896,,0.52
+repeated_subjects,10,clean,0.0,13,AdaBoost (stumps),0.537,0.5528562826174227,,0.537
+repeated_subjects,10,clean,0.0,13,AdaBoost (depth-5 trees),0.514,0.535154556403051,,0.514
+repeated_subjects,10,clean,0.0,13,Deep tree (unlimited),0.512,0.5083099156965074,,0.512
+repeated_subjects,10,clean,0.0,13,Random forest,0.562,0.5618165395423524,,0.562
+repeated_subjects,10,clean,0.0,13,Neural network (MLP),0.516,0.5109795262946608,,0.516
+repeated_subjects,20,leaky,1.0,13,Logistic regression,0.605,0.654792152657461,0.605,
+repeated_subjects,20,leaky,1.0,13,Shallow tree (depth 3),0.58,0.5985879424933679,0.58,
+repeated_subjects,20,leaky,1.0,13,AdaBoost (stumps),0.686,0.777543924231451,0.686,
+repeated_subjects,20,leaky,1.0,13,AdaBoost (depth-5 trees),0.965,0.9938300009202982,0.965,
+repeated_subjects,20,leaky,1.0,13,Deep tree (unlimited),0.76,0.7607144714887623,0.76,
+repeated_subjects,20,leaky,1.0,13,Random forest,0.952,0.9875919798014557,0.952,
+repeated_subjects,20,leaky,1.0,13,Neural network (MLP),0.952,0.9906649754520465,0.952,
+repeated_subjects,20,clean,0.0,13,Logistic regression,0.465,0.46864942528735626,,0.465
+repeated_subjects,20,clean,0.0,13,Shallow tree (depth 3),0.577,0.5837212643678161,,0.577
+repeated_subjects,20,clean,0.0,13,AdaBoost (stumps),0.491,0.5279166666666667,,0.491
+repeated_subjects,20,clean,0.0,13,AdaBoost (depth-5 trees),0.508,0.5541174055829229,,0.508
+repeated_subjects,20,clean,0.0,13,Deep tree (unlimited),0.511,0.532471264367816,,0.511
+repeated_subjects,20,clean,0.0,13,Random forest,0.464,0.5036884236453202,,0.464
+repeated_subjects,20,clean,0.0,13,Neural network (MLP),0.502,0.5334031198686371,,0.502
+repeated_subjects,1,leaky,0.0,14,Logistic regression,0.518,0.5212973630312341,,0.518
+repeated_subjects,1,leaky,0.0,14,Shallow tree (depth 3),0.503,0.4991939484126985,,0.503
+repeated_subjects,1,leaky,0.0,14,AdaBoost (stumps),0.503,0.527737775217614,,0.503
+repeated_subjects,1,leaky,0.0,14,AdaBoost (depth-5 trees),0.483,0.4853750640040963,,0.483
+repeated_subjects,1,leaky,0.0,14,Deep tree (unlimited),0.489,0.4889912954429083,,0.489
+repeated_subjects,1,leaky,0.0,14,Random forest,0.523,0.5319740463389656,,0.523
+repeated_subjects,1,leaky,0.0,14,Neural network (MLP),0.517,0.5126448092677931,,0.517
+repeated_subjects,1,clean,0.0,14,Logistic regression,0.491,0.4984089196684782,,0.491
+repeated_subjects,1,clean,0.0,14,Shallow tree (depth 3),0.484,0.4899585597717181,,0.484
+repeated_subjects,1,clean,0.0,14,AdaBoost (stumps),0.488,0.5001322560477084,,0.488
+repeated_subjects,1,clean,0.0,14,AdaBoost (depth-5 trees),0.517,0.5150170730534314,,0.517
+repeated_subjects,1,clean,0.0,14,Deep tree (unlimited),0.507,0.5077630292245787,,0.507
+repeated_subjects,1,clean,0.0,14,Random forest,0.489,0.48664614694047675,,0.489
+repeated_subjects,1,clean,0.0,14,Neural network (MLP),0.507,0.513506147902339,,0.507
+repeated_subjects,2,leaky,0.52,14,Logistic regression,0.546,0.5612079481253209,0.5615384615384615,0.5291666666666667
+repeated_subjects,2,leaky,0.52,14,Shallow tree (depth 3),0.547,0.5379008570878274,0.5461538461538461,0.5479166666666667
+repeated_subjects,2,leaky,0.52,14,AdaBoost (stumps),0.542,0.5495674435028248,0.5538461538461539,0.5291666666666667
+repeated_subjects,2,leaky,0.52,14,AdaBoost (depth-5 trees),0.554,0.5821977722136621,0.6153846153846154,0.4875
+repeated_subjects,2,leaky,0.52,14,Deep tree (unlimited),0.528,0.524942218798151,0.5346153846153846,0.5208333333333334
+repeated_subjects,2,leaky,0.52,14,Random forest,0.609,0.6387069851052902,0.6711538461538461,0.5416666666666666
+repeated_subjects,2,leaky,0.52,14,Neural network (MLP),0.588,0.6321102978941961,0.6519230769230769,0.51875
+repeated_subjects,2,clean,0.0,14,Logistic regression,0.526,0.5402160864345738,,0.526
+repeated_subjects,2,clean,0.0,14,Shallow tree (depth 3),0.531,0.5282292917166866,,0.531
+repeated_subjects,2,clean,0.0,14,AdaBoost (stumps),0.502,0.5001260504201681,,0.502
+repeated_subjects,2,clean,0.0,14,AdaBoost (depth-5 trees),0.491,0.4892196878751501,,0.491
+repeated_subjects,2,clean,0.0,14,Deep tree (unlimited),0.508,0.5067226890756302,,0.508
+repeated_subjects,2,clean,0.0,14,Random forest,0.522,0.5268567426970788,,0.522
+repeated_subjects,2,clean,0.0,14,Neural network (MLP),0.509,0.5141496598639456,,0.509
+repeated_subjects,4,leaky,0.876,14,Logistic regression,0.542,0.5670573230013958,0.541095890410959,0.5483870967741935
+repeated_subjects,4,leaky,0.876,14,Shallow tree (depth 3),0.527,0.5536951917986235,0.5331050228310502,0.4838709677419355
+repeated_subjects,4,leaky,0.876,14,AdaBoost (stumps),0.544,0.5589112961447754,0.5490867579908676,0.5080645161290323
+repeated_subjects,4,leaky,0.876,14,AdaBoost (depth-5 trees),0.673,0.7325167252250084,0.7009132420091324,0.47580645161290325
+repeated_subjects,4,leaky,0.876,14,Deep tree (unlimited),0.576,0.5770403170172145,0.589041095890411,0.4838709677419355
+repeated_subjects,4,leaky,0.876,14,Random forest,0.707,0.7725369398854504,0.7408675799086758,0.46774193548387094
+repeated_subjects,4,leaky,0.876,14,Neural network (MLP),0.671,0.7472044408079447,0.7077625570776256,0.4112903225806452
+repeated_subjects,4,clean,0.0,14,Logistic regression,0.522,0.5378405448717949,,0.522
+repeated_subjects,4,clean,0.0,14,Shallow tree (depth 3),0.492,0.4953826121794872,,0.492
+repeated_subjects,4,clean,0.0,14,AdaBoost (stumps),0.527,0.5295192307692307,,0.527
+repeated_subjects,4,clean,0.0,14,AdaBoost (depth-5 trees),0.48,0.47485176282051283,,0.48
+repeated_subjects,4,clean,0.0,14,Deep tree (unlimited),0.525,0.5251602564102564,,0.525
+repeated_subjects,4,clean,0.0,14,Random forest,0.526,0.5316887019230769,,0.526
+repeated_subjects,4,clean,0.0,14,Neural network (MLP),0.487,0.4845472756410256,,0.487
+repeated_subjects,5,leaky,0.935,14,Logistic regression,0.589,0.6246499945921912,0.5721925133689839,0.8307692307692308
+repeated_subjects,5,leaky,0.935,14,Shallow tree (depth 3),0.523,0.5524156882538386,0.5379679144385027,0.3076923076923077
+repeated_subjects,5,leaky,0.935,14,AdaBoost (stumps),0.56,0.5990410152259864,0.558288770053476,0.5846153846153846
+repeated_subjects,5,leaky,0.935,14,AdaBoost (depth-5 trees),0.723,0.80078433257624,0.7454545454545455,0.4
+repeated_subjects,5,leaky,0.935,14,Deep tree (unlimited),0.581,0.5830198807077419,0.5850267379679145,0.5230769230769231
+repeated_subjects,5,leaky,0.935,14,Random forest,0.773,0.8596873885891227,0.7871657754010695,0.5692307692307692
+repeated_subjects,5,leaky,0.935,14,Neural network (MLP),0.734,0.8132423219128421,0.7486631016042781,0.5230769230769231
+repeated_subjects,5,clean,0.0,14,Logistic regression,0.505,0.503464,,0.505
+repeated_subjects,5,clean,0.0,14,Shallow tree (depth 3),0.494,0.49251,,0.494
+repeated_subjects,5,clean,0.0,14,AdaBoost (stumps),0.484,0.49984799999999996,,0.484
+repeated_subjects,5,clean,0.0,14,AdaBoost (depth-5 trees),0.528,0.517656,,0.528
+repeated_subjects,5,clean,0.0,14,Deep tree (unlimited),0.502,0.502,,0.502
+repeated_subjects,5,clean,0.0,14,Random forest,0.511,0.515244,,0.511
+repeated_subjects,5,clean,0.0,14,Neural network (MLP),0.544,0.55414,,0.544
+repeated_subjects,10,leaky,1.0,14,Logistic regression,0.585,0.6326553495841192,0.585,
+repeated_subjects,10,leaky,1.0,14,Shallow tree (depth 3),0.586,0.5984818450128347,0.586,
+repeated_subjects,10,leaky,1.0,14,AdaBoost (stumps),0.611,0.6710897797854319,0.611,
+repeated_subjects,10,leaky,1.0,14,AdaBoost (depth-5 trees),0.889,0.9532419476915315,0.889,
+repeated_subjects,10,leaky,1.0,14,Deep tree (unlimited),0.703,0.7037795691819744,0.703,
+repeated_subjects,10,leaky,1.0,14,Random forest,0.881,0.9532679777823163,0.881,
+repeated_subjects,10,leaky,1.0,14,Neural network (MLP),0.859,0.9434866705912034,0.859,
+repeated_subjects,10,clean,0.0,14,Logistic regression,0.504,0.5077791116446579,,0.504
+repeated_subjects,10,clean,0.0,14,Shallow tree (depth 3),0.494,0.4736194477791116,,0.494
+repeated_subjects,10,clean,0.0,14,AdaBoost (stumps),0.464,0.4781752701080432,,0.464
+repeated_subjects,10,clean,0.0,14,AdaBoost (depth-5 trees),0.515,0.5092757102841137,,0.515
+repeated_subjects,10,clean,0.0,14,Deep tree (unlimited),0.505,0.5064625850340136,,0.505
+repeated_subjects,10,clean,0.0,14,Random forest,0.501,0.5158383353341336,,0.501
+repeated_subjects,10,clean,0.0,14,Neural network (MLP),0.479,0.48759503801520604,,0.479
+repeated_subjects,20,leaky,1.0,14,Logistic regression,0.661,0.7036806836143309,0.661,
+repeated_subjects,20,leaky,1.0,14,Shallow tree (depth 3),0.567,0.6217832092992625,0.567,
+repeated_subjects,20,leaky,1.0,14,AdaBoost (stumps),0.712,0.7674669882771338,0.712,
+repeated_subjects,20,leaky,1.0,14,AdaBoost (depth-5 trees),0.935,0.9876761722866174,0.935,
+repeated_subjects,20,leaky,1.0,14,Deep tree (unlimited),0.77,0.76643177028451,0.77,
+repeated_subjects,20,leaky,1.0,14,Random forest,0.928,0.9848709990779768,0.928,
+repeated_subjects,20,leaky,1.0,14,Neural network (MLP),0.945,0.9890592070600633,0.945,
+repeated_subjects,20,clean,0.0,14,Logistic regression,0.529,0.5304144385026738,,0.529
+repeated_subjects,20,clean,0.0,14,Shallow tree (depth 3),0.498,0.5158088235294118,,0.498
+repeated_subjects,20,clean,0.0,14,AdaBoost (stumps),0.477,0.42629010695187164,,0.477
+repeated_subjects,20,clean,0.0,14,AdaBoost (depth-5 trees),0.487,0.5059893048128342,,0.487
+repeated_subjects,20,clean,0.0,14,Deep tree (unlimited),0.532,0.5385026737967914,,0.532
+repeated_subjects,20,clean,0.0,14,Random forest,0.494,0.519264705882353,,0.494
+repeated_subjects,20,clean,0.0,14,Neural network (MLP),0.481,0.5208778966131907,,0.481
+repeated_subjects,1,leaky,0.0,15,Logistic regression,0.496,0.4928555700130117,,0.496
+repeated_subjects,1,leaky,0.0,15,Shallow tree (depth 3),0.512,0.5172255029526573,,0.512
+repeated_subjects,1,leaky,0.0,15,AdaBoost (stumps),0.513,0.5169952957661895,,0.513
+repeated_subjects,1,leaky,0.0,15,AdaBoost (depth-5 trees),0.485,0.48720648583725357,,0.485
+repeated_subjects,1,leaky,0.0,15,Deep tree (unlimited),0.499,0.498278450605545,,0.499
+repeated_subjects,1,leaky,0.0,15,Random forest,0.493,0.5073926533880493,,0.493
+repeated_subjects,1,leaky,0.0,15,Neural network (MLP),0.483,0.4787628865979382,,0.483
+repeated_subjects,1,clean,0.0,15,Logistic regression,0.467,0.4767570813732359,,0.467
+repeated_subjects,1,clean,0.0,15,Shallow tree (depth 3),0.47,0.48767290561505355,,0.47
+repeated_subjects,1,clean,0.0,15,AdaBoost (stumps),0.493,0.48828946051446304,,0.493
+repeated_subjects,1,clean,0.0,15,AdaBoost (depth-5 trees),0.495,0.483787408667801,,0.495
+repeated_subjects,1,clean,0.0,15,Deep tree (unlimited),0.515,0.5147132419177259,,0.515
+repeated_subjects,1,clean,0.0,15,Random forest,0.486,0.4775537984185767,,0.486
+repeated_subjects,1,clean,0.0,15,Neural network (MLP),0.505,0.5050985887298569,,0.505
+repeated_subjects,2,leaky,0.484,15,Logistic regression,0.524,0.5383944397984948,0.5392561983471075,0.5096899224806202
+repeated_subjects,2,leaky,0.484,15,Shallow tree (depth 3),0.492,0.4910731076868906,0.5041322314049587,0.4806201550387597
+repeated_subjects,2,leaky,0.484,15,AdaBoost (stumps),0.529,0.5465730896810567,0.5413223140495868,0.5174418604651163
+repeated_subjects,2,leaky,0.484,15,AdaBoost (depth-5 trees),0.568,0.5992221479759442,0.6301652892561983,0.5096899224806202
+repeated_subjects,2,leaky,0.484,15,Deep tree (unlimited),0.512,0.5122379651006926,0.5371900826446281,0.4883720930232558
+repeated_subjects,2,leaky,0.484,15,Random forest,0.603,0.641417819373477,0.6590909090909091,0.5503875968992248
+repeated_subjects,2,leaky,0.484,15,Neural network (MLP),0.565,0.6065405191281975,0.6301652892561983,0.5038759689922481
+repeated_subjects,2,clean,0.0,15,Logistic regression,0.503,0.4968394538833005,,0.503
+repeated_subjects,2,clean,0.0,15,Shallow tree (depth 3),0.476,0.4830040429320883,,0.476
+repeated_subjects,2,clean,0.0,15,AdaBoost (stumps),0.468,0.4774289679292808,,0.468
+repeated_subjects,2,clean,0.0,15,AdaBoost (depth-5 trees),0.487,0.48307022187996346,,0.487
+repeated_subjects,2,clean,0.0,15,Deep tree (unlimited),0.493,0.4921989058413951,,0.493
+repeated_subjects,2,clean,0.0,15,Random forest,0.524,0.5250417127913879,,0.524
+repeated_subjects,2,clean,0.0,15,Neural network (MLP),0.53,0.5235276186809132,,0.53
+repeated_subjects,4,leaky,0.892,15,Logistic regression,0.567,0.6004064260112647,0.5807174887892377,0.4537037037037037
+repeated_subjects,4,leaky,0.892,15,Shallow tree (depth 3),0.564,0.5609278993855606,0.5605381165919282,0.5925925925925926
+repeated_subjects,4,leaky,0.892,15,AdaBoost (stumps),0.576,0.6060747887864824,0.5964125560538116,0.4074074074074074
+repeated_subjects,4,leaky,0.892,15,AdaBoost (depth-5 trees),0.708,0.7626088069636457,0.7320627802690582,0.5092592592592593
+repeated_subjects,4,leaky,0.892,15,Deep tree (unlimited),0.58,0.5800851254480286,0.602017937219731,0.39814814814814814
+repeated_subjects,4,leaky,0.892,15,Random forest,0.728,0.8175443228366616,0.7589686098654709,0.4722222222222222
+repeated_subjects,4,leaky,0.892,15,Neural network (MLP),0.686,0.7636328725038404,0.7107623318385651,0.48148148148148145
+repeated_subjects,4,clean,0.0,15,Logistic regression,0.499,0.509180790960452,,0.499
+repeated_subjects,4,clean,0.0,15,Shallow tree (depth 3),0.481,0.489892302259887,,0.481
+repeated_subjects,4,clean,0.0,15,AdaBoost (stumps),0.49,0.4827258281972264,,0.49
+repeated_subjects,4,clean,0.0,15,AdaBoost (depth-5 trees),0.522,0.5233692860811505,,0.522
+repeated_subjects,4,clean,0.0,15,Deep tree (unlimited),0.514,0.5168528505392912,,0.514
+repeated_subjects,4,clean,0.0,15,Random forest,0.482,0.47545101438109916,,0.482
+repeated_subjects,4,clean,0.0,15,Neural network (MLP),0.463,0.4547220082177709,,0.463
+repeated_subjects,5,leaky,0.91,15,Logistic regression,0.546,0.550511232718894,0.5560439560439561,0.4444444444444444
+repeated_subjects,5,leaky,0.91,15,Shallow tree (depth 3),0.514,0.523343493983615,0.5230769230769231,0.4222222222222222
+repeated_subjects,5,leaky,0.91,15,AdaBoost (stumps),0.566,0.5879616295442909,0.5802197802197803,0.4222222222222222
+repeated_subjects,5,leaky,0.91,15,AdaBoost (depth-5 trees),0.727,0.8048075076804917,0.7538461538461538,0.45555555555555555
+repeated_subjects,5,leaky,0.91,15,Deep tree (unlimited),0.592,0.5917498719918075,0.6010989010989011,0.5
+repeated_subjects,5,leaky,0.91,15,Random forest,0.756,0.8281710029441884,0.7835164835164835,0.4777777777777778
+repeated_subjects,5,leaky,0.91,15,Neural network (MLP),0.754,0.8235407066052227,0.7725274725274726,0.5666666666666667
+repeated_subjects,5,clean,0.0,15,Logistic regression,0.497,0.5112640901771336,,0.497
+repeated_subjects,5,clean,0.0,15,Shallow tree (depth 3),0.487,0.5069685990338164,,0.487
+repeated_subjects,5,clean,0.0,15,AdaBoost (stumps),0.487,0.4932749597423511,,0.487
+repeated_subjects,5,clean,0.0,15,AdaBoost (depth-5 trees),0.544,0.5554388083735909,,0.544
+repeated_subjects,5,clean,0.0,15,Deep tree (unlimited),0.527,0.5301529790660225,,0.527
+repeated_subjects,5,clean,0.0,15,Random forest,0.527,0.5415841384863124,,0.527
+repeated_subjects,5,clean,0.0,15,Neural network (MLP),0.513,0.5252818035426731,,0.513
+repeated_subjects,10,leaky,1.0,15,Logistic regression,0.603,0.6534755251189042,0.603,
+repeated_subjects,10,leaky,1.0,15,Shallow tree (depth 3),0.6,0.6167222019992721,0.6,
+repeated_subjects,10,leaky,1.0,15,AdaBoost (stumps),0.62,0.6731262325443716,0.62,
+repeated_subjects,10,leaky,1.0,15,AdaBoost (depth-5 trees),0.843,0.9207451468252857,0.843,
+repeated_subjects,10,leaky,1.0,15,Deep tree (unlimited),0.666,0.6661319807513071,0.666,
+repeated_subjects,10,leaky,1.0,15,Random forest,0.841,0.9244232792380526,0.841,
+repeated_subjects,10,leaky,1.0,15,Neural network (MLP),0.864,0.9384897856322827,0.864,
+repeated_subjects,10,clean,0.0,15,Logistic regression,0.546,0.5672321428571429,,0.546
+repeated_subjects,10,clean,0.0,15,Shallow tree (depth 3),0.525,0.5496712662337662,,0.525
+repeated_subjects,10,clean,0.0,15,AdaBoost (stumps),0.534,0.5479565746753247,,0.534
+repeated_subjects,10,clean,0.0,15,AdaBoost (depth-5 trees),0.541,0.5570129870129871,,0.541
+repeated_subjects,10,clean,0.0,15,Deep tree (unlimited),0.521,0.5206980519480519,,0.521
+repeated_subjects,10,clean,0.0,15,Random forest,0.544,0.5559537337662338,,0.544
+repeated_subjects,10,clean,0.0,15,Neural network (MLP),0.522,0.5311891233766234,,0.522
+repeated_subjects,20,leaky,1.0,15,Logistic regression,0.684,0.7509525486680326,0.684,
+repeated_subjects,20,leaky,1.0,15,Shallow tree (depth 3),0.67,0.7274970382940574,0.67,
+repeated_subjects,20,leaky,1.0,15,AdaBoost (stumps),0.715,0.7924744652920082,0.715,
+repeated_subjects,20,leaky,1.0,15,AdaBoost (depth-5 trees),0.952,0.9898661629098361,0.952,
+repeated_subjects,20,leaky,1.0,15,Deep tree (unlimited),0.789,0.788758324795082,0.789,
+repeated_subjects,20,leaky,1.0,15,Random forest,0.931,0.9826460040983607,0.931,
+repeated_subjects,20,leaky,1.0,15,Neural network (MLP),0.943,0.9912149398053278,0.943,
+repeated_subjects,20,clean,0.0,15,Logistic regression,0.552,0.5605929487179487,,0.552
+repeated_subjects,20,clean,0.0,15,Shallow tree (depth 3),0.547,0.5306850961538462,,0.547
+repeated_subjects,20,clean,0.0,15,AdaBoost (stumps),0.526,0.5513441506410256,,0.526
+repeated_subjects,20,clean,0.0,15,AdaBoost (depth-5 trees),0.51,0.5672035256410256,,0.51
+repeated_subjects,20,clean,0.0,15,Deep tree (unlimited),0.515,0.5179487179487179,,0.515
+repeated_subjects,20,clean,0.0,15,Random forest,0.507,0.5450701121794872,,0.507
+repeated_subjects,20,clean,0.0,15,Neural network (MLP),0.529,0.5614823717948718,,0.529
+repeated_subjects,1,leaky,0.0,16,Logistic regression,0.47,0.4560693896003617,,0.47
+repeated_subjects,1,leaky,0.0,16,Shallow tree (depth 3),0.491,0.4913923128933271,,0.491
+repeated_subjects,1,leaky,0.0,16,AdaBoost (stumps),0.473,0.46459306023980695,,0.473
+repeated_subjects,1,leaky,0.0,16,AdaBoost (depth-5 trees),0.464,0.45489315905917554,,0.464
+repeated_subjects,1,leaky,0.0,16,Deep tree (unlimited),0.481,0.4811363027153322,,0.481
+repeated_subjects,1,leaky,0.0,16,Random forest,0.479,0.450768350596717,,0.479
+repeated_subjects,1,leaky,0.0,16,Neural network (MLP),0.484,0.475449188040856,,0.484
+repeated_subjects,1,clean,0.0,16,Logistic regression,0.5,0.5162087373003192,,0.5
+repeated_subjects,1,clean,0.0,16,Shallow tree (depth 3),0.481,0.5067918513801956,,0.481
+repeated_subjects,1,clean,0.0,16,AdaBoost (stumps),0.489,0.5066917356464072,,0.489
+repeated_subjects,1,clean,0.0,16,AdaBoost (depth-5 trees),0.483,0.48236561465053607,,0.483
+repeated_subjects,1,clean,0.0,16,Deep tree (unlimited),0.5,0.50017019674744,,0.5
+repeated_subjects,1,clean,0.0,16,Random forest,0.483,0.4893937391624718,,0.483
+repeated_subjects,1,clean,0.0,16,Neural network (MLP),0.519,0.5269491532211237,,0.519
+repeated_subjects,2,leaky,0.528,16,Logistic regression,0.488,0.4744069662696427,0.5321969696969697,0.4385593220338983
+repeated_subjects,2,leaky,0.528,16,Shallow tree (depth 3),0.515,0.4947953157842058,0.5397727272727273,0.4872881355932203
+repeated_subjects,2,leaky,0.528,16,AdaBoost (stumps),0.504,0.5115483935541987,0.5378787878787878,0.4661016949152542
+repeated_subjects,2,leaky,0.528,16,AdaBoost (depth-5 trees),0.562,0.569244319887899,0.6496212121212122,0.4639830508474576
+repeated_subjects,2,leaky,0.528,16,Deep tree (unlimited),0.511,0.5089680712641377,0.5492424242424242,0.4682203389830508
+repeated_subjects,2,leaky,0.528,16,Random forest,0.562,0.6089440496446803,0.6363636363636364,0.4788135593220339
+repeated_subjects,2,leaky,0.528,16,Neural network (MLP),0.573,0.5956921229106195,0.6401515151515151,0.4978813559322034
+repeated_subjects,2,clean,0.0,16,Logistic regression,0.475,0.44468973074010215,,0.475
+repeated_subjects,2,clean,0.0,16,Shallow tree (depth 3),0.532,0.5024533105593064,,0.532
+repeated_subjects,2,clean,0.0,16,AdaBoost (stumps),0.508,0.4938143540824055,,0.508
+repeated_subjects,2,clean,0.0,16,AdaBoost (depth-5 trees),0.522,0.5101314877777599,,0.522
+repeated_subjects,2,clean,0.0,16,Deep tree (unlimited),0.522,0.5214795597737637,,0.522
+repeated_subjects,2,clean,0.0,16,Random forest,0.513,0.49731505502827955,,0.513
+repeated_subjects,2,clean,0.0,16,Neural network (MLP),0.497,0.4820171127475467,,0.497
+repeated_subjects,4,leaky,0.892,16,Logistic regression,0.547,0.5772481135551675,0.5336322869955157,0.6574074074074074
+repeated_subjects,4,leaky,0.892,16,Shallow tree (depth 3),0.528,0.5499367179865107,0.5280269058295964,0.5277777777777778
+repeated_subjects,4,leaky,0.892,16,AdaBoost (stumps),0.549,0.5948769605408609,0.5482062780269058,0.5555555555555556
+repeated_subjects,4,leaky,0.892,16,AdaBoost (depth-5 trees),0.662,0.733138147038562,0.6748878923766816,0.5555555555555556
+repeated_subjects,4,leaky,0.892,16,Deep tree (unlimited),0.603,0.6022324933113316,0.6065022421524664,0.5740740740740741
+repeated_subjects,4,leaky,0.892,16,Random forest,0.707,0.786359121421362,0.7197309417040358,0.6018518518518519
+repeated_subjects,4,leaky,0.892,16,Neural network (MLP),0.674,0.7314199202166007,0.6917040358744395,0.5277777777777778
+repeated_subjects,4,clean,0.0,16,Logistic regression,0.52,0.5068159259733607,,0.52
+repeated_subjects,4,clean,0.0,16,Shallow tree (depth 3),0.494,0.5106721471567623,,0.494
+repeated_subjects,4,clean,0.0,16,AdaBoost (stumps),0.494,0.47868972528176235,,0.494
+repeated_subjects,4,clean,0.0,16,AdaBoost (depth-5 trees),0.499,0.49635389984631145,,0.499
+repeated_subjects,4,clean,0.0,16,Deep tree (unlimited),0.508,0.5071881403688525,,0.508
+repeated_subjects,4,clean,0.0,16,Random forest,0.529,0.5286505026895492,,0.529
+repeated_subjects,4,clean,0.0,16,Neural network (MLP),0.493,0.47559394211065575,,0.493
+repeated_subjects,5,leaky,0.955,16,Logistic regression,0.582,0.6024266806646925,0.574869109947644,0.7333333333333333
+repeated_subjects,5,leaky,0.955,16,Shallow tree (depth 3),0.543,0.5651649509735174,0.5476439790575917,0.4444444444444444
+repeated_subjects,5,leaky,0.955,16,AdaBoost (stumps),0.583,0.5905116625727784,0.5801047120418849,0.6444444444444445
+repeated_subjects,5,leaky,0.955,16,AdaBoost (depth-5 trees),0.729,0.7995223574385215,0.7298429319371728,0.7111111111111111
+repeated_subjects,5,leaky,0.955,16,Deep tree (unlimited),0.617,0.6172909011496279,0.6167539267015707,0.6222222222222222
+repeated_subjects,5,leaky,0.955,16,Random forest,0.757,0.8372248646612624,0.7612565445026178,0.6666666666666666
+repeated_subjects,5,leaky,0.955,16,Neural network (MLP),0.73,0.8052925360335632,0.7403141361256544,0.5111111111111111
+repeated_subjects,5,clean,0.0,16,Logistic regression,0.473,0.46783078307830783,,0.473
+repeated_subjects,5,clean,0.0,16,Shallow tree (depth 3),0.504,0.506068606860686,,0.504
+repeated_subjects,5,clean,0.0,16,AdaBoost (stumps),0.486,0.4837543754375437,,0.486
+repeated_subjects,5,clean,0.0,16,AdaBoost (depth-5 trees),0.508,0.5022102210221022,,0.508
+repeated_subjects,5,clean,0.0,16,Deep tree (unlimited),0.525,0.5247824782478248,,0.525
+repeated_subjects,5,clean,0.0,16,Random forest,0.521,0.5106050605060506,,0.521
+repeated_subjects,5,clean,0.0,16,Neural network (MLP),0.497,0.47813581358135815,,0.497
+repeated_subjects,10,leaky,1.0,16,Logistic regression,0.583,0.6311226389038991,0.583,
+repeated_subjects,10,leaky,1.0,16,Shallow tree (depth 3),0.544,0.571578386989605,0.544,
+repeated_subjects,10,leaky,1.0,16,AdaBoost (stumps),0.629,0.6934167497228125,0.629,
+repeated_subjects,10,leaky,1.0,16,AdaBoost (depth-5 trees),0.864,0.9439180886279125,0.864,
+repeated_subjects,10,leaky,1.0,16,Deep tree (unlimited),0.65,0.6493989937197546,0.65,
+repeated_subjects,10,leaky,1.0,16,Random forest,0.871,0.9452710031981619,0.871,
+repeated_subjects,10,leaky,1.0,16,Neural network (MLP),0.845,0.9234962834876376,0.845,
+repeated_subjects,10,clean,0.0,16,Logistic regression,0.546,0.5604767628205128,,0.546
+repeated_subjects,10,clean,0.0,16,Shallow tree (depth 3),0.482,0.48436498397435895,,0.482
+repeated_subjects,10,clean,0.0,16,AdaBoost (stumps),0.509,0.5139863782051282,,0.509
+repeated_subjects,10,clean,0.0,16,AdaBoost (depth-5 trees),0.534,0.5305649038461538,,0.534
+repeated_subjects,10,clean,0.0,16,Deep tree (unlimited),0.514,0.5120192307692307,,0.514
+repeated_subjects,10,clean,0.0,16,Random forest,0.518,0.5171013621794872,,0.518
+repeated_subjects,10,clean,0.0,16,Neural network (MLP),0.489,0.47785256410256405,,0.489
+repeated_subjects,20,leaky,1.0,16,Logistic regression,0.824,0.9084834208503052,0.824,
+repeated_subjects,20,leaky,1.0,16,Shallow tree (depth 3),0.747,0.7938096056010862,0.747,
+repeated_subjects,20,leaky,1.0,16,AdaBoost (stumps),0.84,0.9228521535718376,0.84,
+repeated_subjects,20,leaky,1.0,16,AdaBoost (depth-5 trees),0.968,0.9960044821776186,0.968,
+repeated_subjects,20,leaky,1.0,16,Deep tree (unlimited),0.806,0.8040764914691401,0.806,
+repeated_subjects,20,leaky,1.0,16,Random forest,0.953,0.990246356185896,0.953,
+repeated_subjects,20,leaky,1.0,16,Neural network (MLP),0.957,0.9936611539153621,0.957,
+repeated_subjects,20,clean,0.0,16,Logistic regression,0.714,0.7630166666666666,,0.714
+repeated_subjects,20,clean,0.0,16,Shallow tree (depth 3),0.629,0.6351416666666667,,0.629
+repeated_subjects,20,clean,0.0,16,AdaBoost (stumps),0.676,0.7087833333333333,,0.676
+repeated_subjects,20,clean,0.0,16,AdaBoost (depth-5 trees),0.673,0.7302250000000001,,0.673
+repeated_subjects,20,clean,0.0,16,Deep tree (unlimited),0.597,0.57375,,0.597
+repeated_subjects,20,clean,0.0,16,Random forest,0.661,0.7232999999999999,,0.661
+repeated_subjects,20,clean,0.0,16,Neural network (MLP),0.674,0.7138083333333334,,0.674
+repeated_subjects,1,leaky,0.0,17,Logistic regression,0.479,0.4743195891134258,,0.479
+repeated_subjects,1,leaky,0.0,17,Shallow tree (depth 3),0.473,0.4660774572393158,,0.473
+repeated_subjects,1,leaky,0.0,17,AdaBoost (stumps),0.498,0.48512376198019164,,0.498
+repeated_subjects,1,leaky,0.0,17,AdaBoost (depth-5 trees),0.5,0.5051800828813261,,0.5
+repeated_subjects,1,leaky,0.0,17,Deep tree (unlimited),0.503,0.5028280452487239,,0.503
+repeated_subjects,1,leaky,0.0,17,Random forest,0.488,0.47403558456935313,,0.488
+repeated_subjects,1,leaky,0.0,17,Neural network (MLP),0.496,0.48949183186930995,,0.496
+repeated_subjects,1,clean,0.0,17,Logistic regression,0.48,0.4747283608839673,,0.48
+repeated_subjects,1,clean,0.0,17,Shallow tree (depth 3),0.489,0.49033660847162,,0.489
+repeated_subjects,1,clean,0.0,17,AdaBoost (stumps),0.516,0.5100874525931733,,0.516
+repeated_subjects,1,clean,0.0,17,AdaBoost (depth-5 trees),0.504,0.5040405818437855,,0.504
+repeated_subjects,1,clean,0.0,17,Deep tree (unlimited),0.487,0.4872501640236193,,0.487
+repeated_subjects,1,clean,0.0,17,Random forest,0.516,0.5135799555135939,,0.516
+repeated_subjects,1,clean,0.0,17,Neural network (MLP),0.528,0.5274959594181563,,0.528
+repeated_subjects,2,leaky,0.48,17,Logistic regression,0.559,0.5660998222606524,0.5854166666666667,0.5346153846153846
+repeated_subjects,2,leaky,0.48,17,Shallow tree (depth 3),0.521,0.531470673007638,0.5354166666666667,0.5076923076923077
+repeated_subjects,2,leaky,0.48,17,AdaBoost (stumps),0.523,0.525810235224416,0.5458333333333333,0.5019230769230769
+repeated_subjects,2,leaky,0.48,17,AdaBoost (depth-5 trees),0.578,0.5946381963459353,0.6291666666666667,0.5307692307692308
+repeated_subjects,2,leaky,0.48,17,Deep tree (unlimited),0.517,0.5154160862115899,0.5479166666666667,0.48846153846153845
+repeated_subjects,2,leaky,0.48,17,Random forest,0.607,0.6311408143984883,0.6895833333333333,0.5307692307692308
+repeated_subjects,2,leaky,0.48,17,Neural network (MLP),0.577,0.6171158188019407,0.6520833333333333,0.5076923076923077
+repeated_subjects,2,clean,0.0,17,Logistic regression,0.52,0.5243924948638932,,0.52
+repeated_subjects,2,clean,0.0,17,Shallow tree (depth 3),0.466,0.48772149460708786,,0.466
+repeated_subjects,2,clean,0.0,17,AdaBoost (stumps),0.495,0.48598404596815614,,0.495
+repeated_subjects,2,clean,0.0,17,AdaBoost (depth-5 trees),0.492,0.5000561761684643,,0.492
+repeated_subjects,2,clean,0.0,17,Deep tree (unlimited),0.508,0.5063398818695428,,0.508
+repeated_subjects,2,clean,0.0,17,Random forest,0.52,0.5092690677966102,,0.52
+repeated_subjects,2,clean,0.0,17,Neural network (MLP),0.487,0.48266162686183867,,0.487
+repeated_subjects,4,leaky,0.852,17,Logistic regression,0.5,0.5176734639989438,0.5105633802816901,0.4391891891891892
+repeated_subjects,4,leaky,0.852,17,Shallow tree (depth 3),0.485,0.4891658765117963,0.4964788732394366,0.4189189189189189
+repeated_subjects,4,leaky,0.852,17,AdaBoost (stumps),0.52,0.5333385343527332,0.5234741784037559,0.5
+repeated_subjects,4,leaky,0.852,17,AdaBoost (depth-5 trees),0.669,0.7065184776216138,0.7018779342723005,0.4797297297297297
+repeated_subjects,4,leaky,0.852,17,Deep tree (unlimited),0.531,0.5311461046365087,0.5539906103286385,0.39864864864864863
+repeated_subjects,4,leaky,0.852,17,Random forest,0.692,0.7550859968553836,0.7335680751173709,0.4527027027027027
+repeated_subjects,4,leaky,0.852,17,Neural network (MLP),0.67,0.7493668759076778,0.7077464788732394,0.4527027027027027
+repeated_subjects,4,clean,0.0,17,Logistic regression,0.478,0.46233758960573484,,0.478
+repeated_subjects,4,clean,0.0,17,Shallow tree (depth 3),0.488,0.48361695148489503,,0.488
+repeated_subjects,4,clean,0.0,17,AdaBoost (stumps),0.458,0.46228558627752175,,0.458
+repeated_subjects,4,clean,0.0,17,AdaBoost (depth-5 trees),0.491,0.48659114183307733,,0.491
+repeated_subjects,4,clean,0.0,17,Deep tree (unlimited),0.505,0.5049443164362519,,0.505
+repeated_subjects,4,clean,0.0,17,Random forest,0.486,0.48035674283154123,,0.486
+repeated_subjects,4,clean,0.0,17,Neural network (MLP),0.493,0.4893033154121864,,0.493
+repeated_subjects,5,leaky,0.94,17,Logistic regression,0.541,0.55415276797742,0.5382978723404256,0.5833333333333334
+repeated_subjects,5,leaky,0.94,17,Shallow tree (depth 3),0.508,0.5167525979857591,0.5053191489361702,0.55
+repeated_subjects,5,leaky,0.94,17,AdaBoost (stumps),0.571,0.5889068413624992,0.5702127659574469,0.5833333333333334
+repeated_subjects,5,leaky,0.94,17,AdaBoost (depth-5 trees),0.711,0.7899119571492719,0.7170212765957447,0.6166666666666667
+repeated_subjects,5,leaky,0.94,17,Deep tree (unlimited),0.608,0.6073834113798191,0.6138297872340426,0.5166666666666667
+repeated_subjects,5,leaky,0.94,17,Random forest,0.73,0.8025631053948297,0.7404255319148936,0.5666666666666667
+repeated_subjects,5,leaky,0.94,17,Neural network (MLP),0.727,0.806393931618449,0.7404255319148936,0.5166666666666667
+repeated_subjects,5,clean,0.0,17,Logistic regression,0.502,0.5299437976716178,,0.502
+repeated_subjects,5,clean,0.0,17,Shallow tree (depth 3),0.481,0.4985989562424728,,0.481
+repeated_subjects,5,clean,0.0,17,AdaBoost (stumps),0.519,0.5509012444801284,,0.519
+repeated_subjects,5,clean,0.0,17,AdaBoost (depth-5 trees),0.52,0.5517543155359294,,0.52
+repeated_subjects,5,clean,0.0,17,Deep tree (unlimited),0.493,0.4974909674829386,,0.493
+repeated_subjects,5,clean,0.0,17,Random forest,0.507,0.5283600963468488,,0.507
+repeated_subjects,5,clean,0.0,17,Neural network (MLP),0.507,0.5241509433962265,,0.507
+repeated_subjects,10,leaky,1.0,17,Logistic regression,0.625,0.6757069641242086,0.625,
+repeated_subjects,10,leaky,1.0,17,Shallow tree (depth 3),0.585,0.5963179579941714,0.585,
+repeated_subjects,10,leaky,1.0,17,AdaBoost (stumps),0.619,0.6625585368304694,0.619,
+repeated_subjects,10,leaky,1.0,17,AdaBoost (depth-5 trees),0.862,0.9337594211637023,0.862,
+repeated_subjects,10,leaky,1.0,17,Deep tree (unlimited),0.66,0.6602954476936991,0.66,
+repeated_subjects,10,leaky,1.0,17,Random forest,0.861,0.9397306803336348,0.861,
+repeated_subjects,10,leaky,1.0,17,Neural network (MLP),0.849,0.9272113355441665,0.849,
+repeated_subjects,10,clean,0.0,17,Logistic regression,0.537,0.5634895833333333,,0.537
+repeated_subjects,10,clean,0.0,17,Shallow tree (depth 3),0.534,0.5273778044871795,,0.534
+repeated_subjects,10,clean,0.0,17,AdaBoost (stumps),0.523,0.5185556891025641,,0.523
+repeated_subjects,10,clean,0.0,17,AdaBoost (depth-5 trees),0.518,0.5129086538461538,,0.518
+repeated_subjects,10,clean,0.0,17,Deep tree (unlimited),0.476,0.47892628205128196,,0.476
+repeated_subjects,10,clean,0.0,17,Random forest,0.494,0.5036959134615385,,0.494
+repeated_subjects,10,clean,0.0,17,Neural network (MLP),0.497,0.46979166666666666,,0.497
+repeated_subjects,20,leaky,1.0,17,Logistic regression,0.728,0.7754928130130205,0.728,
+repeated_subjects,20,leaky,1.0,17,Shallow tree (depth 3),0.705,0.6799733490398553,0.705,
+repeated_subjects,20,leaky,1.0,17,AdaBoost (stumps),0.74,0.809510382595837,0.74,
+repeated_subjects,20,leaky,1.0,17,AdaBoost (depth-5 trees),0.969,0.9950248756218906,0.969,
+repeated_subjects,20,leaky,1.0,17,Deep tree (unlimited),0.781,0.7697887556340882,0.781,
+repeated_subjects,20,leaky,1.0,17,Random forest,0.943,0.9916412897727985,0.943,
+repeated_subjects,20,leaky,1.0,17,Neural network (MLP),0.957,0.9914992627124661,0.957,
+repeated_subjects,20,clean,0.0,17,Logistic regression,0.573,0.5761375212224109,,0.573
+repeated_subjects,20,clean,0.0,17,Shallow tree (depth 3),0.479,0.46188667232597624,,0.479
+repeated_subjects,20,clean,0.0,17,AdaBoost (stumps),0.594,0.5587521222410865,,0.594
+repeated_subjects,20,clean,0.0,17,AdaBoost (depth-5 trees),0.543,0.49181239388794573,,0.543
+repeated_subjects,20,clean,0.0,17,Deep tree (unlimited),0.554,0.5374363327674023,,0.554
+repeated_subjects,20,clean,0.0,17,Random forest,0.614,0.5683913412563668,,0.614
+repeated_subjects,20,clean,0.0,17,Neural network (MLP),0.515,0.4621010186757215,,0.515
+repeated_subjects,1,leaky,0.0,18,Logistic regression,0.5,0.5189300757203028,,0.5
+repeated_subjects,1,leaky,0.0,18,Shallow tree (depth 3),0.503,0.49991999967999873,,0.503
+repeated_subjects,1,leaky,0.0,18,AdaBoost (stumps),0.51,0.5129680518722075,,0.51
+repeated_subjects,1,leaky,0.0,18,AdaBoost (depth-5 trees),0.502,0.5000900003600014,,0.502
+repeated_subjects,1,leaky,0.0,18,Deep tree (unlimited),0.484,0.48397793591174365,,0.484
+repeated_subjects,1,leaky,0.0,18,Random forest,0.508,0.500002000008,,0.508
+repeated_subjects,1,leaky,0.0,18,Neural network (MLP),0.494,0.4968819875279501,,0.494
+repeated_subjects,1,clean,0.0,18,Logistic regression,0.509,0.5194932475678443,,0.509
+repeated_subjects,1,clean,0.0,18,Shallow tree (depth 3),0.5,0.49682579685099854,,0.5
+repeated_subjects,1,clean,0.0,18,AdaBoost (stumps),0.523,0.5394145225294419,,0.523
+repeated_subjects,1,clean,0.0,18,AdaBoost (depth-5 trees),0.517,0.5163450460829493,,0.517
+repeated_subjects,1,clean,0.0,18,Deep tree (unlimited),0.489,0.4888952892985151,,0.489
+repeated_subjects,1,clean,0.0,18,Random forest,0.52,0.5277977790578596,,0.52
+repeated_subjects,1,clean,0.0,18,Neural network (MLP),0.502,0.5000600038402457,,0.502
+repeated_subjects,2,leaky,0.496,18,Logistic regression,0.537,0.5444816214139344,0.5866935483870968,0.4880952380952381
+repeated_subjects,2,leaky,0.496,18,Shallow tree (depth 3),0.501,0.5007264184170082,0.5403225806451613,0.4623015873015873
+repeated_subjects,2,leaky,0.496,18,AdaBoost (stumps),0.527,0.5354544217469263,0.5665322580645161,0.4880952380952381
+repeated_subjects,2,leaky,0.496,18,AdaBoost (depth-5 trees),0.596,0.6270811987704917,0.6673387096774194,0.5257936507936508
+repeated_subjects,2,leaky,0.496,18,Deep tree (unlimited),0.533,0.5338114754098361,0.5725806451612904,0.49404761904761907
+repeated_subjects,2,leaky,0.496,18,Random forest,0.598,0.630553198642418,0.7116935483870968,0.4861111111111111
+repeated_subjects,2,leaky,0.496,18,Neural network (MLP),0.58,0.6069976306352459,0.6532258064516129,0.5079365079365079
+repeated_subjects,2,clean,0.0,18,Logistic regression,0.513,0.5244049630666732,,0.513
+repeated_subjects,2,clean,0.0,18,Shallow tree (depth 3),0.528,0.5441852137948792,,0.528
+repeated_subjects,2,clean,0.0,18,AdaBoost (stumps),0.511,0.5182353272501972,,0.511
+repeated_subjects,2,clean,0.0,18,AdaBoost (depth-5 trees),0.536,0.5450401519174753,,0.536
+repeated_subjects,2,clean,0.0,18,Deep tree (unlimited),0.499,0.502434059125509,,0.499
+repeated_subjects,2,clean,0.0,18,Random forest,0.498,0.5154452115418658,,0.498
+repeated_subjects,2,clean,0.0,18,Neural network (MLP),0.521,0.5196655884388226,,0.521
+repeated_subjects,4,leaky,0.86,18,Logistic regression,0.545,0.5566932986796298,0.5604651162790698,0.45
+repeated_subjects,4,leaky,0.86,18,Shallow tree (depth 3),0.552,0.5416285636360719,0.536046511627907,0.65
+repeated_subjects,4,leaky,0.86,18,AdaBoost (stumps),0.542,0.5499350243057226,0.55,0.4928571428571429
+repeated_subjects,4,leaky,0.86,18,AdaBoost (depth-5 trees),0.673,0.7290353114822479,0.6965116279069767,0.5285714285714286
+repeated_subjects,4,leaky,0.86,18,Deep tree (unlimited),0.569,0.5687178129662608,0.5755813953488372,0.5285714285714286
+repeated_subjects,4,leaky,0.86,18,Random forest,0.695,0.7709446342911231,0.7220930232558139,0.5285714285714286
+repeated_subjects,4,leaky,0.86,18,Neural network (MLP),0.688,0.7500721952158637,0.7209302325581395,0.4857142857142857
+repeated_subjects,4,clean,0.0,18,Logistic regression,0.464,0.45247049201359935,,0.464
+repeated_subjects,4,clean,0.0,18,Shallow tree (depth 3),0.458,0.4576504265828469,,0.458
+repeated_subjects,4,clean,0.0,18,AdaBoost (stumps),0.475,0.4800600583744949,,0.475
+repeated_subjects,4,clean,0.0,18,AdaBoost (depth-5 trees),0.461,0.45556161395856054,,0.461
+repeated_subjects,4,clean,0.0,18,Deep tree (unlimited),0.491,0.49256687407787547,,0.491
+repeated_subjects,4,clean,0.0,18,Random forest,0.454,0.4410702258002438,,0.454
+repeated_subjects,4,clean,0.0,18,Neural network (MLP),0.497,0.49424674449932643,,0.497
+repeated_subjects,5,leaky,0.94,18,Logistic regression,0.564,0.5911578341013826,0.5670212765957446,0.5166666666666667
+repeated_subjects,5,leaky,0.94,18,Shallow tree (depth 3),0.57,0.5926899321556581,0.5595744680851064,0.7333333333333333
+repeated_subjects,5,leaky,0.94,18,AdaBoost (stumps),0.601,0.6285582277265744,0.6031914893617021,0.5666666666666667
+repeated_subjects,5,leaky,0.94,18,AdaBoost (depth-5 trees),0.748,0.8253488223246288,0.7595744680851064,0.5666666666666667
+repeated_subjects,5,leaky,0.94,18,Deep tree (unlimited),0.602,0.6016385048643113,0.6106382978723405,0.4666666666666667
+repeated_subjects,5,leaky,0.94,18,Random forest,0.773,0.8540166570660522,0.776595744680851,0.7166666666666667
+repeated_subjects,5,leaky,0.94,18,Neural network (MLP),0.756,0.8311251920122887,0.7712765957446809,0.5166666666666667
+repeated_subjects,5,clean,0.0,18,Logistic regression,0.479,0.4854435969490164,,0.479
+repeated_subjects,5,clean,0.0,18,Shallow tree (depth 3),0.58,0.5724227217984745,,0.58
+repeated_subjects,5,clean,0.0,18,AdaBoost (stumps),0.497,0.5082657567242072,,0.497
+repeated_subjects,5,clean,0.0,18,AdaBoost (depth-5 trees),0.52,0.5313689281413086,,0.52
+repeated_subjects,5,clean,0.0,18,Deep tree (unlimited),0.521,0.5235447611401044,,0.521
+repeated_subjects,5,clean,0.0,18,Random forest,0.52,0.5575311120032116,,0.52
+repeated_subjects,5,clean,0.0,18,Neural network (MLP),0.526,0.5538338016860699,,0.526
+repeated_subjects,10,leaky,0.99,18,Logistic regression,0.584,0.5842956027204974,0.5797979797979798,1.0
+repeated_subjects,10,leaky,0.99,18,Shallow tree (depth 3),0.549,0.5713386504498634,0.5525252525252525,0.2
+repeated_subjects,10,leaky,0.99,18,AdaBoost (stumps),0.585,0.6435259480917505,0.5808080808080808,1.0
+repeated_subjects,10,leaky,0.99,18,AdaBoost (depth-5 trees),0.881,0.9478423848997107,0.8797979797979798,1.0
+repeated_subjects,10,leaky,0.99,18,Deep tree (unlimited),0.677,0.6776769590276354,0.6797979797979798,0.4
+repeated_subjects,10,leaky,0.99,18,Random forest,0.866,0.9397118621571726,0.8646464646464647,1.0
+repeated_subjects,10,leaky,0.99,18,Neural network (MLP),0.857,0.933652682087109,0.8606060606060606,0.5
+repeated_subjects,10,clean,0.0,18,Logistic regression,0.448,0.45172621437173827,,0.448
+repeated_subjects,10,clean,0.0,18,Shallow tree (depth 3),0.518,0.513861902850261,,0.518
+repeated_subjects,10,clean,0.0,18,AdaBoost (stumps),0.472,0.4414251304696909,,0.472
+repeated_subjects,10,clean,0.0,18,AdaBoost (depth-5 trees),0.505,0.46832195905258933,,0.505
+repeated_subjects,10,clean,0.0,18,Deep tree (unlimited),0.514,0.5114010437575272,,0.514
+repeated_subjects,10,clean,0.0,18,Random forest,0.511,0.48550582095543954,,0.511
+repeated_subjects,10,clean,0.0,18,Neural network (MLP),0.482,0.4499437976716178,,0.482
+repeated_subjects,20,leaky,1.0,18,Logistic regression,0.639,0.6890761008704557,0.639,
+repeated_subjects,20,leaky,1.0,18,Shallow tree (depth 3),0.658,0.6755692364311316,0.658,
+repeated_subjects,20,leaky,1.0,18,AdaBoost (stumps),0.685,0.7587865623399899,0.685,
+repeated_subjects,20,leaky,1.0,18,AdaBoost (depth-5 trees),0.962,0.9932235663082436,0.962,
+repeated_subjects,20,leaky,1.0,18,Deep tree (unlimited),0.763,0.7630248335893497,0.763,
+repeated_subjects,20,leaky,1.0,18,Random forest,0.958,0.9919254832309269,0.958,
+repeated_subjects,20,leaky,1.0,18,Neural network (MLP),0.953,0.9907514080901177,0.953,
+repeated_subjects,20,clean,0.0,18,Logistic regression,0.511,0.5150563607085347,,0.511
+repeated_subjects,20,clean,0.0,18,Shallow tree (depth 3),0.478,0.4725583735909823,,0.478
+repeated_subjects,20,clean,0.0,18,AdaBoost (stumps),0.508,0.4909561191626408,,0.508
+repeated_subjects,20,clean,0.0,18,AdaBoost (depth-5 trees),0.491,0.5032004830917874,,0.491
+repeated_subjects,20,clean,0.0,18,Deep tree (unlimited),0.549,0.5461755233494364,,0.549
+repeated_subjects,20,clean,0.0,18,Random forest,0.531,0.541952495974235,,0.531
+repeated_subjects,20,clean,0.0,18,Neural network (MLP),0.481,0.4592270531400966,,0.481
+repeated_subjects,1,leaky,0.0,19,Logistic regression,0.464,0.45344561403508776,,0.464
+repeated_subjects,1,leaky,0.0,19,Shallow tree (depth 3),0.497,0.4849844611528822,,0.497
+repeated_subjects,1,leaky,0.0,19,AdaBoost (stumps),0.491,0.49409323308270675,,0.491
+repeated_subjects,1,leaky,0.0,19,AdaBoost (depth-5 trees),0.502,0.4902135338345865,,0.502
+repeated_subjects,1,leaky,0.0,19,Deep tree (unlimited),0.484,0.4849122807017544,,0.484
+repeated_subjects,1,leaky,0.0,19,Random forest,0.456,0.46061152882205514,,0.456
+repeated_subjects,1,leaky,0.0,19,Neural network (MLP),0.48,0.46776140350877193,,0.48
+repeated_subjects,1,clean,0.0,19,Logistic regression,0.506,0.5038160610569768,,0.506
+repeated_subjects,1,clean,0.0,19,Shallow tree (depth 3),0.507,0.49314589033424533,,0.507
+repeated_subjects,1,clean,0.0,19,AdaBoost (stumps),0.499,0.4965599449591193,,0.499
+repeated_subjects,1,clean,0.0,19,AdaBoost (depth-5 trees),0.5,0.5064001024016385,,0.5
+repeated_subjects,1,clean,0.0,19,Deep tree (unlimited),0.507,0.5069561112977807,,0.507
+repeated_subjects,1,clean,0.0,19,Random forest,0.493,0.5053000848013567,,0.493
+repeated_subjects,1,clean,0.0,19,Neural network (MLP),0.504,0.4988199811196979,,0.504
+repeated_subjects,2,leaky,0.488,19,Logistic regression,0.509,0.5151049605722722,0.5307377049180327,0.48828125
+repeated_subjects,2,leaky,0.488,19,Shallow tree (depth 3),0.498,0.49481898452096623,0.5020491803278688,0.494140625
+repeated_subjects,2,leaky,0.488,19,AdaBoost (stumps),0.49,0.5070313781501175,0.5266393442622951,0.455078125
+repeated_subjects,2,leaky,0.488,19,AdaBoost (depth-5 trees),0.561,0.5953566899112226,0.6680327868852459,0.458984375
+repeated_subjects,2,leaky,0.488,19,Deep tree (unlimited),0.542,0.5421902692927814,0.5942622950819673,0.4921875
+repeated_subjects,2,leaky,0.488,19,Random forest,0.562,0.5999135830622803,0.6659836065573771,0.462890625
+repeated_subjects,2,leaky,0.488,19,Neural network (MLP),0.595,0.6198214850110622,0.7151639344262295,0.48046875
+repeated_subjects,2,clean,0.0,19,Logistic regression,0.506,0.5074601193619097,,0.506
+repeated_subjects,2,clean,0.0,19,Shallow tree (depth 3),0.462,0.4728835661370582,,0.462
+repeated_subjects,2,clean,0.0,19,AdaBoost (stumps),0.506,0.5037720603529656,,0.506
+repeated_subjects,2,clean,0.0,19,AdaBoost (depth-5 trees),0.489,0.49463591417462677,,0.489
+repeated_subjects,2,clean,0.0,19,Deep tree (unlimited),0.528,0.5282164514632235,,0.528
+repeated_subjects,2,clean,0.0,19,Random forest,0.493,0.5079901278420454,,0.493
+repeated_subjects,2,clean,0.0,19,Neural network (MLP),0.502,0.501828029248468,,0.502
+repeated_subjects,4,leaky,0.9,19,Logistic regression,0.581,0.6095407071243503,0.5766666666666667,0.62
+repeated_subjects,4,leaky,0.9,19,Shallow tree (depth 3),0.558,0.5718469882038656,0.5644444444444444,0.5
+repeated_subjects,4,leaky,0.9,19,AdaBoost (stumps),0.581,0.5985814062022241,0.5855555555555556,0.54
+repeated_subjects,4,leaky,0.9,19,AdaBoost (depth-5 trees),0.707,0.7777482740308019,0.7333333333333333,0.47
+repeated_subjects,4,leaky,0.9,19,Deep tree (unlimited),0.605,0.6026287838555496,0.62,0.47
+repeated_subjects,4,leaky,0.9,19,Random forest,0.714,0.7679718051465264,0.7355555555555555,0.52
+repeated_subjects,4,leaky,0.9,19,Neural network (MLP),0.708,0.7678430615233589,0.7277777777777777,0.53
+repeated_subjects,4,clean,0.0,19,Logistic regression,0.517,0.5216037493579866,,0.517
+repeated_subjects,4,clean,0.0,19,Shallow tree (depth 3),0.528,0.5230302227786339,,0.528
+repeated_subjects,4,clean,0.0,19,AdaBoost (stumps),0.503,0.5072487320236261,,0.503
+repeated_subjects,4,clean,0.0,19,AdaBoost (depth-5 trees),0.506,0.5066849640472522,,0.506
+repeated_subjects,4,clean,0.0,19,Deep tree (unlimited),0.522,0.521507447354905,,0.522
+repeated_subjects,4,clean,0.0,19,Random forest,0.521,0.5206507607858244,,0.521
+repeated_subjects,4,clean,0.0,19,Neural network (MLP),0.512,0.5129726823317925,,0.512
+repeated_subjects,5,leaky,0.91,19,Logistic regression,0.562,0.597542759429901,0.5659340659340659,0.5222222222222223
+repeated_subjects,5,leaky,0.91,19,Shallow tree (depth 3),0.561,0.5602336300763683,0.5593406593406594,0.5777777777777777
+repeated_subjects,5,leaky,0.91,19,AdaBoost (stumps),0.576,0.6056100852585589,0.5736263736263736,0.6
+repeated_subjects,5,leaky,0.91,19,AdaBoost (depth-5 trees),0.717,0.8004533240425933,0.7428571428571429,0.45555555555555555
+repeated_subjects,5,leaky,0.91,19,Deep tree (unlimited),0.619,0.6194100380039326,0.6208791208791209,0.6
+repeated_subjects,5,leaky,0.91,19,Random forest,0.725,0.8160213206466675,0.7461538461538462,0.5111111111111111
+repeated_subjects,5,leaky,0.91,19,Neural network (MLP),0.712,0.7779833487511563,0.7395604395604396,0.43333333333333335
+repeated_subjects,5,clean,0.0,19,Logistic regression,0.495,0.5109214743589744,,0.495
+repeated_subjects,5,clean,0.0,19,Shallow tree (depth 3),0.515,0.47572315705128204,,0.515
+repeated_subjects,5,clean,0.0,19,AdaBoost (stumps),0.494,0.48828125,,0.494
+repeated_subjects,5,clean,0.0,19,AdaBoost (depth-5 trees),0.49,0.4804927884615385,,0.49
+repeated_subjects,5,clean,0.0,19,Deep tree (unlimited),0.501,0.500801282051282,,0.501
+repeated_subjects,5,clean,0.0,19,Random forest,0.469,0.4734314903846153,,0.469
+repeated_subjects,5,clean,0.0,19,Neural network (MLP),0.442,0.4255048076923077,,0.442
+repeated_subjects,10,leaky,0.99,19,Logistic regression,0.607,0.6351674257489255,0.6060606060606061,0.7
+repeated_subjects,10,leaky,0.99,19,Shallow tree (depth 3),0.571,0.5825983064981718,0.5686868686868687,0.8
+repeated_subjects,10,leaky,0.99,19,AdaBoost (stumps),0.601,0.6655694720636346,0.601010101010101,0.6
+repeated_subjects,10,leaky,0.99,19,AdaBoost (depth-5 trees),0.841,0.9100407338507922,0.8464646464646465,0.3
+repeated_subjects,10,leaky,0.99,19,Deep tree (unlimited),0.635,0.6333392135480147,0.6373737373737374,0.4
+repeated_subjects,10,leaky,0.99,19,Random forest,0.834,0.920306385913144,0.8393939393939394,0.3
+repeated_subjects,10,leaky,0.99,19,Neural network (MLP),0.85,0.9279179228943486,0.8505050505050505,0.8
+repeated_subjects,10,clean,0.0,19,Logistic regression,0.529,0.5154799999999999,,0.529
+repeated_subjects,10,clean,0.0,19,Shallow tree (depth 3),0.481,0.43835999999999997,,0.481
+repeated_subjects,10,clean,0.0,19,AdaBoost (stumps),0.491,0.469208,,0.491
+repeated_subjects,10,clean,0.0,19,AdaBoost (depth-5 trees),0.478,0.473844,,0.478
+repeated_subjects,10,clean,0.0,19,Deep tree (unlimited),0.475,0.475,,0.475
+repeated_subjects,10,clean,0.0,19,Random forest,0.477,0.447136,,0.477
+repeated_subjects,10,clean,0.0,19,Neural network (MLP),0.496,0.479744,,0.496
+repeated_subjects,20,leaky,1.0,19,Logistic regression,0.665,0.7166764732959481,0.665,
+repeated_subjects,20,leaky,1.0,19,Shallow tree (depth 3),0.559,0.599026942212936,0.559,
+repeated_subjects,20,leaky,1.0,19,AdaBoost (stumps),0.682,0.7515400410677617,0.682,
+repeated_subjects,20,leaky,1.0,19,AdaBoost (depth-5 trees),0.936,0.985526215721828,0.936,
+repeated_subjects,20,leaky,1.0,19,Deep tree (unlimited),0.754,0.7543539432656475,0.754,
+repeated_subjects,20,leaky,1.0,19,Random forest,0.931,0.9862507054769023,0.931,
+repeated_subjects,20,leaky,1.0,19,Neural network (MLP),0.943,0.9857343564249432,0.943,
+repeated_subjects,20,clean,0.0,19,Logistic regression,0.542,0.53596,,0.542
+repeated_subjects,20,clean,0.0,19,Shallow tree (depth 3),0.488,0.515488,,0.488
+repeated_subjects,20,clean,0.0,19,AdaBoost (stumps),0.524,0.5323939999999999,,0.524
+repeated_subjects,20,clean,0.0,19,AdaBoost (depth-5 trees),0.47,0.46211599999999997,,0.47
+repeated_subjects,20,clean,0.0,19,Deep tree (unlimited),0.516,0.516,,0.516
+repeated_subjects,20,clean,0.0,19,Random forest,0.475,0.458824,,0.475
+repeated_subjects,20,clean,0.0,19,Neural network (MLP),0.488,0.48239600000000005,,0.488

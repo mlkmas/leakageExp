@@ -36,3 +36,23 @@ python plot_results.py .
 ```
 
 The full run takes a few minutes on a laptop. To add or rerun a single model and merge it into the existing results, set the `ONLY` environment variable to the model's name, for example `ONLY="AdaBoost (depth-5 trees)"`.
+
+## Extension: four more leakage types
+
+The same idea (random labels, so the true accuracy is 50%) applied to four more types from the Kapoor & Narayanan taxonomy, on the same 7 models with 20 repetitions each. The features are continuous (standard normal) here, so that preprocessing and feature selection behave as on real measurements.
+
+| Type | Leaky pipeline | Clean pipeline | Varied |
+|---|---|---|---|
+| L1.3 Feature selection | The 20 features most associated with the label are chosen on train + test | Chosen on the training set only | Number of candidate features (20 to 2,000) |
+| L1.2 Preprocessing | Standardization, mean imputation (20% missing) or PCA fitted on train + test | Fitted on the training set only | The preprocessing step |
+| L3.2 Repeated subjects | 2,000 records split at random, so a subject can be on both sides | Split by subject | Records per subject (1 to 20) |
+| L2 Label-encoding feature | One extra feature agrees with the label in a share of the rows | No clean version: without the feature the score is 50% | Agreement (50% to 100%) |
+
+![Four leakage types](leakage_types.png)
+
+```bash
+python leakage_types_experiment.py .          # all four; or name some, e.g. ... . preprocessing
+python plot_leakage_types.py .
+```
+
+Outputs: `types_raw_<experiment>.csv` (one row per repetition, setting and model), `types_summary.csv` (means and standard deviations) and `leakage_types.png`. The feature selection experiment is the slowest, about half an hour on a laptop.

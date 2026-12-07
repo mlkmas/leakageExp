@@ -1,0 +1,1961 @@
+experiment,level,condition,seed,model,accuracy,auc
+feature_selection,20,leaky,0,Logistic regression,0.508,0.5204726970474505
+feature_selection,20,leaky,0,Shallow tree (depth 3),0.512,0.5205710752131193
+feature_selection,20,leaky,0,AdaBoost (stumps),0.526,0.5318845642650348
+feature_selection,20,leaky,0,AdaBoost (depth-5 trees),0.472,0.4918426431201539
+feature_selection,20,leaky,0,Deep tree (unlimited),0.477,0.47616437586080895
+feature_selection,20,leaky,0,Random forest,0.502,0.5173808118407157
+feature_selection,20,leaky,0,Neural network (MLP),0.508,0.494167580178205
+feature_selection,20,clean,0,Logistic regression,0.508,0.5204726970474505
+feature_selection,20,clean,0,Shallow tree (depth 3),0.512,0.5205710752131193
+feature_selection,20,clean,0,AdaBoost (stumps),0.526,0.5318845642650348
+feature_selection,20,clean,0,AdaBoost (depth-5 trees),0.472,0.4918426431201539
+feature_selection,20,clean,0,Deep tree (unlimited),0.477,0.47616437586080895
+feature_selection,20,clean,0,Random forest,0.502,0.5173808118407157
+feature_selection,20,clean,0,Neural network (MLP),0.508,0.494167580178205
+feature_selection,50,leaky,0,Logistic regression,0.513,0.5313253447051602
+feature_selection,50,leaky,0,Shallow tree (depth 3),0.488,0.4942151313229377
+feature_selection,50,leaky,0,AdaBoost (stumps),0.507,0.5065190094315023
+feature_selection,50,leaky,0,AdaBoost (depth-5 trees),0.484,0.48305659302526166
+feature_selection,50,leaky,0,Deep tree (unlimited),0.506,0.5057467575450012
+feature_selection,50,leaky,0,Random forest,0.509,0.5116218894295765
+feature_selection,50,leaky,0,Neural network (MLP),0.51,0.5264711899900109
+feature_selection,50,clean,0,Logistic regression,0.49,0.5064648515069944
+feature_selection,50,clean,0,Shallow tree (depth 3),0.488,0.4942151313229377
+feature_selection,50,clean,0,AdaBoost (stumps),0.486,0.48258923019524935
+feature_selection,50,clean,0,AdaBoost (depth-5 trees),0.486,0.48980828094724216
+feature_selection,50,clean,0,Deep tree (unlimited),0.497,0.4969912264162297
+feature_selection,50,clean,0,Random forest,0.486,0.4767321509521766
+feature_selection,50,clean,0,Neural network (MLP),0.497,0.5033959024515486
+feature_selection,100,leaky,0,Logistic regression,0.533,0.5494507694032121
+feature_selection,100,leaky,0,Shallow tree (depth 3),0.487,0.49156138412515415
+feature_selection,100,leaky,0,AdaBoost (stumps),0.516,0.5254319386398937
+feature_selection,100,leaky,0,AdaBoost (depth-5 trees),0.489,0.4858489055419449
+feature_selection,100,leaky,0,Deep tree (unlimited),0.519,0.5190989735952987
+feature_selection,100,leaky,0,Random forest,0.509,0.5146935197194601
+feature_selection,100,leaky,0,Neural network (MLP),0.49,0.4921338329250132
+feature_selection,100,clean,0,Logistic regression,0.502,0.48385534258858953
+feature_selection,100,clean,0,Shallow tree (depth 3),0.482,0.486125122095723
+feature_selection,100,clean,0,AdaBoost (stumps),0.469,0.4814894877584026
+feature_selection,100,clean,0,AdaBoost (depth-5 trees),0.483,0.46225841059390566
+feature_selection,100,clean,0,Deep tree (unlimited),0.492,0.49188163520199835
+feature_selection,100,clean,0,Random forest,0.502,0.4855106403420282
+feature_selection,100,clean,0,Neural network (MLP),0.458,0.459872540071416
+feature_selection,200,leaky,0,Logistic regression,0.547,0.5619703389830508
+feature_selection,200,leaky,0,Shallow tree (depth 3),0.533,0.5280539772727273
+feature_selection,200,leaky,0,AdaBoost (stumps),0.533,0.5623996854134565
+feature_selection,200,leaky,0,AdaBoost (depth-5 trees),0.515,0.5199505649717514
+feature_selection,200,leaky,0,Deep tree (unlimited),0.502,0.500882768361582
+feature_selection,200,leaky,0,Random forest,0.52,0.5490297573189522
+feature_selection,200,leaky,0,Neural network (MLP),0.499,0.5074794555726759
+feature_selection,200,clean,0,Logistic regression,0.492,0.5103966037493579
+feature_selection,200,clean,0,Shallow tree (depth 3),0.53,0.5222156683359014
+feature_selection,200,clean,0,AdaBoost (stumps),0.504,0.4966936312275295
+feature_selection,200,clean,0,AdaBoost (depth-5 trees),0.503,0.517647342064715
+feature_selection,200,clean,0,Deep tree (unlimited),0.501,0.5026322547508989
+feature_selection,200,clean,0,Random forest,0.507,0.5128643425783256
+feature_selection,200,clean,0,Neural network (MLP),0.523,0.5310092449922958
+feature_selection,500,leaky,0,Logistic regression,0.55,0.5922483226849851
+feature_selection,500,leaky,0,Shallow tree (depth 3),0.525,0.5310283262077469
+feature_selection,500,leaky,0,AdaBoost (stumps),0.533,0.5457558726041216
+feature_selection,500,leaky,0,AdaBoost (depth-5 trees),0.511,0.5399713375286224
+feature_selection,500,leaky,0,Deep tree (unlimited),0.558,0.5574290243550944
+feature_selection,500,leaky,0,Random forest,0.546,0.5771685001040816
+feature_selection,500,leaky,0,Neural network (MLP),0.51,0.5248755023938768
+feature_selection,500,clean,0,Logistic regression,0.509,0.5085667163055836
+feature_selection,500,clean,0,Shallow tree (depth 3),0.487,0.481695649389121
+feature_selection,500,clean,0,AdaBoost (stumps),0.479,0.4666958895774287
+feature_selection,500,clean,0,AdaBoost (depth-5 trees),0.486,0.4826023602504363
+feature_selection,500,clean,0,Deep tree (unlimited),0.486,0.4871659380954668
+feature_selection,500,clean,0,Random forest,0.488,0.48936566267954074
+feature_selection,500,clean,0,Neural network (MLP),0.491,0.4931546332324543
+feature_selection,1000,leaky,0,Logistic regression,0.59,0.6228794379083397
+feature_selection,1000,leaky,0,Shallow tree (depth 3),0.525,0.5345679160708062
+feature_selection,1000,leaky,0,AdaBoost (stumps),0.554,0.5836828380180981
+feature_selection,1000,leaky,0,AdaBoost (depth-5 trees),0.554,0.571965918786728
+feature_selection,1000,leaky,0,Deep tree (unlimited),0.521,0.5201931589214827
+feature_selection,1000,leaky,0,Random forest,0.561,0.5904365904365905
+feature_selection,1000,leaky,0,Neural network (MLP),0.572,0.5885578775752186
+feature_selection,1000,clean,0,Logistic regression,0.494,0.49844375277901287
+feature_selection,1000,clean,0,Shallow tree (depth 3),0.509,0.5200409391160836
+feature_selection,1000,clean,0,AdaBoost (stumps),0.477,0.4956316921634841
+feature_selection,1000,clean,0,AdaBoost (depth-5 trees),0.506,0.5145349885234278
+feature_selection,1000,clean,0,Deep tree (unlimited),0.501,0.5011536658935503
+feature_selection,1000,clean,0,Random forest,0.486,0.500370535052616
+feature_selection,1000,clean,0,Neural network (MLP),0.493,0.5051614531383318
+feature_selection,2000,leaky,0,Logistic regression,0.591,0.6377363782051282
+feature_selection,2000,leaky,0,Shallow tree (depth 3),0.515,0.518104967948718
+feature_selection,2000,leaky,0,AdaBoost (stumps),0.568,0.5951241987179487
+feature_selection,2000,leaky,0,AdaBoost (depth-5 trees),0.551,0.5598958333333334
+feature_selection,2000,leaky,0,Deep tree (unlimited),0.539,0.537900641025641
+feature_selection,2000,leaky,0,Random forest,0.58,0.594737580128205
+feature_selection,2000,leaky,0,Neural network (MLP),0.536,0.5432772435897436
+feature_selection,2000,clean,0,Logistic regression,0.502,0.4940905448717949
+feature_selection,2000,clean,0,Shallow tree (depth 3),0.489,0.5063221153846154
+feature_selection,2000,clean,0,AdaBoost (stumps),0.507,0.4904807692307692
+feature_selection,2000,clean,0,AdaBoost (depth-5 trees),0.519,0.51046875
+feature_selection,2000,clean,0,Deep tree (unlimited),0.501,0.49935897435897436
+feature_selection,2000,clean,0,Random forest,0.5,0.49070913461538457
+feature_selection,2000,clean,0,Neural network (MLP),0.494,0.49731971153846155
+feature_selection,20,leaky,1,Logistic regression,0.535,0.5401799999999999
+feature_selection,20,leaky,1,Shallow tree (depth 3),0.485,0.4894140000000001
+feature_selection,20,leaky,1,AdaBoost (stumps),0.507,0.501978
+feature_selection,20,leaky,1,AdaBoost (depth-5 trees),0.503,0.513452
+feature_selection,20,leaky,1,Deep tree (unlimited),0.501,0.501
+feature_selection,20,leaky,1,Random forest,0.498,0.505248
+feature_selection,20,leaky,1,Neural network (MLP),0.527,0.546412
+feature_selection,20,clean,1,Logistic regression,0.535,0.5401799999999999
+feature_selection,20,clean,1,Shallow tree (depth 3),0.485,0.4894140000000001
+feature_selection,20,clean,1,AdaBoost (stumps),0.507,0.501978
+feature_selection,20,clean,1,AdaBoost (depth-5 trees),0.503,0.513452
+feature_selection,20,clean,1,Deep tree (unlimited),0.501,0.501
+feature_selection,20,clean,1,Random forest,0.498,0.505248
+feature_selection,20,clean,1,Neural network (MLP),0.527,0.546412
+feature_selection,50,leaky,1,Logistic regression,0.517,0.5152755275527553
+feature_selection,50,leaky,1,Shallow tree (depth 3),0.532,0.5447044704470447
+feature_selection,50,leaky,1,AdaBoost (stumps),0.522,0.5315851585158515
+feature_selection,50,leaky,1,AdaBoost (depth-5 trees),0.501,0.5157515751575157
+feature_selection,50,leaky,1,Deep tree (unlimited),0.511,0.5110611061106111
+feature_selection,50,leaky,1,Random forest,0.527,0.5382118211821183
+feature_selection,50,leaky,1,Neural network (MLP),0.526,0.5126912691269128
+feature_selection,50,clean,1,Logistic regression,0.488,0.484040404040404
+feature_selection,50,clean,1,Shallow tree (depth 3),0.534,0.5341534153415342
+feature_selection,50,clean,1,AdaBoost (stumps),0.511,0.4998819881988199
+feature_selection,50,clean,1,AdaBoost (depth-5 trees),0.52,0.5161636163616362
+feature_selection,50,clean,1,Deep tree (unlimited),0.553,0.5527852785278528
+feature_selection,50,clean,1,Random forest,0.515,0.5114511451145115
+feature_selection,50,clean,1,Neural network (MLP),0.496,0.5035183518351835
+feature_selection,100,leaky,1,Logistic regression,0.528,0.5493844454405739
+feature_selection,100,leaky,1,Shallow tree (depth 3),0.509,0.5220527023565573
+feature_selection,100,leaky,1,AdaBoost (stumps),0.508,0.5238277247694673
+feature_selection,100,leaky,1,AdaBoost (depth-5 trees),0.511,0.522432921362705
+feature_selection,100,leaky,1,Deep tree (unlimited),0.511,0.5108382428278688
+feature_selection,100,leaky,1,Random forest,0.522,0.5308617763831966
+feature_selection,100,leaky,1,Neural network (MLP),0.5,0.4983350409836065
+feature_selection,100,clean,1,Logistic regression,0.497,0.4913590227971312
+feature_selection,100,clean,1,Shallow tree (depth 3),0.505,0.5241218942110655
+feature_selection,100,clean,1,AdaBoost (stumps),0.513,0.5059734407018442
+feature_selection,100,clean,1,AdaBoost (depth-5 trees),0.48,0.4958456070696721
+feature_selection,100,clean,1,Deep tree (unlimited),0.495,0.49468493852459017
+feature_selection,100,clean,1,Random forest,0.501,0.4955294249487705
+feature_selection,100,clean,1,Neural network (MLP),0.499,0.4939285028176229
+feature_selection,200,leaky,1,Logistic regression,0.571,0.6006710198780619
+feature_selection,200,leaky,1,Shallow tree (depth 3),0.495,0.5040946643096793
+feature_selection,200,leaky,1,AdaBoost (stumps),0.546,0.5802277619442742
+feature_selection,200,leaky,1,AdaBoost (depth-5 trees),0.538,0.5617807280204914
+feature_selection,200,leaky,1,Deep tree (unlimited),0.501,0.49980358438455774
+feature_selection,200,leaky,1,Random forest,0.567,0.5891787021337149
+feature_selection,200,leaky,1,Neural network (MLP),0.535,0.5500038080578504
+feature_selection,200,clean,1,Logistic regression,0.497,0.49489920672142257
+feature_selection,200,clean,1,Shallow tree (depth 3),0.506,0.5194832265072894
+feature_selection,200,clean,1,AdaBoost (stumps),0.507,0.49846875989593986
+feature_selection,200,clean,1,AdaBoost (depth-5 trees),0.502,0.49172048053681594
+feature_selection,200,clean,1,Deep tree (unlimited),0.49,0.49186879436888453
+feature_selection,200,clean,1,Random forest,0.484,0.4908987417375165
+feature_selection,200,clean,1,Neural network (MLP),0.493,0.48256109928608937
+feature_selection,500,leaky,1,Logistic regression,0.558,0.586218386190285
+feature_selection,500,leaky,1,Shallow tree (depth 3),0.536,0.5083661180248896
+feature_selection,500,leaky,1,AdaBoost (stumps),0.538,0.5704435969490165
+feature_selection,500,leaky,1,AdaBoost (depth-5 trees),0.552,0.572111601766359
+feature_selection,500,leaky,1,Deep tree (unlimited),0.513,0.5114211160176636
+feature_selection,500,leaky,1,Random forest,0.539,0.5725070252910478
+feature_selection,500,leaky,1,Neural network (MLP),0.541,0.5514773183460457
+feature_selection,500,clean,1,Logistic regression,0.482,0.46740666399036535
+feature_selection,500,clean,1,Shallow tree (depth 3),0.504,0.5094319550381373
+feature_selection,500,clean,1,AdaBoost (stumps),0.483,0.48237254114813327
+feature_selection,500,clean,1,AdaBoost (depth-5 trees),0.493,0.4874187073464472
+feature_selection,500,clean,1,Deep tree (unlimited),0.484,0.4816539542352468
+feature_selection,500,clean,1,Random forest,0.488,0.4782697711762345
+feature_selection,500,clean,1,Neural network (MLP),0.497,0.4870453633079085
+feature_selection,1000,leaky,1,Logistic regression,0.614,0.6405204684215795
+feature_selection,1000,leaky,1,Shallow tree (depth 3),0.527,0.5348013211890702
+feature_selection,1000,leaky,1,AdaBoost (stumps),0.543,0.5848383545190672
+feature_selection,1000,leaky,1,AdaBoost (depth-5 trees),0.566,0.5903873486137524
+feature_selection,1000,leaky,1,Deep tree (unlimited),0.518,0.5176258632769493
+feature_selection,1000,leaky,1,Random forest,0.602,0.6296066459813833
+feature_selection,1000,leaky,1,Neural network (MLP),0.546,0.5556240616554899
+feature_selection,1000,clean,1,Logistic regression,0.5,0.4990571514362927
+feature_selection,1000,clean,1,Shallow tree (depth 3),0.494,0.50427985186668
+feature_selection,1000,clean,1,AdaBoost (stumps),0.507,0.5022039835852267
+feature_selection,1000,clean,1,AdaBoost (depth-5 trees),0.484,0.4942528275447903
+feature_selection,1000,clean,1,Deep tree (unlimited),0.504,0.5043939545591032
+feature_selection,1000,clean,1,Random forest,0.504,0.5080992893604244
+feature_selection,1000,clean,1,Neural network (MLP),0.496,0.4985767190471424
+feature_selection,2000,leaky,1,Logistic regression,0.591,0.6167928914067158
+feature_selection,2000,leaky,1,Shallow tree (depth 3),0.515,0.5253989781997273
+feature_selection,2000,leaky,1,AdaBoost (stumps),0.574,0.5889874415385415
+feature_selection,2000,leaky,1,AdaBoost (depth-5 trees),0.516,0.5399018207568683
+feature_selection,2000,leaky,1,Deep tree (unlimited),0.513,0.51378670219363
+feature_selection,2000,leaky,1,Random forest,0.577,0.5951366467827696
+feature_selection,2000,leaky,1,Neural network (MLP),0.537,0.5711639481338342
+feature_selection,2000,clean,1,Logistic regression,0.487,0.49380078495385094
+feature_selection,2000,clean,1,Shallow tree (depth 3),0.482,0.480524182739817
+feature_selection,2000,clean,1,AdaBoost (stumps),0.497,0.5099519505823141
+feature_selection,2000,clean,1,AdaBoost (depth-5 trees),0.505,0.508919748270661
+feature_selection,2000,clean,1,Deep tree (unlimited),0.502,0.5022384387339919
+feature_selection,2000,clean,1,Random forest,0.494,0.49464495041028045
+feature_selection,2000,clean,1,Neural network (MLP),0.496,0.5008021572228156
+feature_selection,20,leaky,2,Logistic regression,0.501,0.4926396152353363
+feature_selection,20,leaky,2,Shallow tree (depth 3),0.494,0.5012384012420025
+feature_selection,20,leaky,2,AdaBoost (stumps),0.486,0.4691740123800111
+feature_selection,20,leaky,2,AdaBoost (depth-5 trees),0.505,0.5025068122071551
+feature_selection,20,leaky,2,Deep tree (unlimited),0.511,0.5112196351617925
+feature_selection,20,leaky,2,Random forest,0.485,0.48314453883058106
+feature_selection,20,leaky,2,Neural network (MLP),0.482,0.48547729464346445
+feature_selection,20,clean,2,Logistic regression,0.501,0.4926396152353363
+feature_selection,20,clean,2,Shallow tree (depth 3),0.494,0.5012384012420025
+feature_selection,20,clean,2,AdaBoost (stumps),0.486,0.4691740123800111
+feature_selection,20,clean,2,AdaBoost (depth-5 trees),0.505,0.5025068122071551
+feature_selection,20,clean,2,Deep tree (unlimited),0.511,0.5112196351617925
+feature_selection,20,clean,2,Random forest,0.485,0.48314453883058106
+feature_selection,20,clean,2,Neural network (MLP),0.482,0.48547729464346445
+feature_selection,50,leaky,2,Logistic regression,0.534,0.538515406162465
+feature_selection,50,leaky,2,Shallow tree (depth 3),0.514,0.5128211284513806
+feature_selection,50,leaky,2,AdaBoost (stumps),0.486,0.49406762705082036
+feature_selection,50,leaky,2,AdaBoost (depth-5 trees),0.489,0.48835934373749496
+feature_selection,50,leaky,2,Deep tree (unlimited),0.51,0.5092036814725891
+feature_selection,50,leaky,2,Random forest,0.495,0.5014465786314526
+feature_selection,50,leaky,2,Neural network (MLP),0.511,0.512905162064826
+feature_selection,50,clean,2,Logistic regression,0.514,0.5268067226890756
+feature_selection,50,clean,2,Shallow tree (depth 3),0.502,0.5007823129251701
+feature_selection,50,clean,2,AdaBoost (stumps),0.474,0.48770708283313324
+feature_selection,50,clean,2,AdaBoost (depth-5 trees),0.493,0.4896478591436575
+feature_selection,50,clean,2,Deep tree (unlimited),0.473,0.47304921968787517
+feature_selection,50,clean,2,Random forest,0.503,0.5070008003201281
+feature_selection,50,clean,2,Neural network (MLP),0.492,0.497859143657463
+feature_selection,100,leaky,2,Logistic regression,0.555,0.56896
+feature_selection,100,leaky,2,Shallow tree (depth 3),0.526,0.5242479999999999
+feature_selection,100,leaky,2,AdaBoost (stumps),0.541,0.55718
+feature_selection,100,leaky,2,AdaBoost (depth-5 trees),0.549,0.563016
+feature_selection,100,leaky,2,Deep tree (unlimited),0.548,0.548
+feature_selection,100,leaky,2,Random forest,0.541,0.5659540000000001
+feature_selection,100,leaky,2,Neural network (MLP),0.497,0.515392
+feature_selection,100,clean,2,Logistic regression,0.5,0.497396
+feature_selection,100,clean,2,Shallow tree (depth 3),0.526,0.5242479999999999
+feature_selection,100,clean,2,AdaBoost (stumps),0.507,0.52185
+feature_selection,100,clean,2,AdaBoost (depth-5 trees),0.521,0.5192039999999999
+feature_selection,100,clean,2,Deep tree (unlimited),0.491,0.491
+feature_selection,100,clean,2,Random forest,0.528,0.5269179999999999
+feature_selection,100,clean,2,Neural network (MLP),0.501,0.49861599999999995
+feature_selection,200,leaky,2,Logistic regression,0.536,0.5628022512090048
+feature_selection,200,leaky,2,Shallow tree (depth 3),0.492,0.4924619698478794
+feature_selection,200,leaky,2,AdaBoost (stumps),0.531,0.5492061968247872
+feature_selection,200,leaky,2,AdaBoost (depth-5 trees),0.502,0.5165620662482651
+feature_selection,200,leaky,2,Deep tree (unlimited),0.523,0.5229600918403674
+feature_selection,200,leaky,2,Random forest,0.524,0.5262121048484194
+feature_selection,200,leaky,2,Neural network (MLP),0.524,0.5344621378485515
+feature_selection,200,clean,2,Logistic regression,0.482,0.4820779283117132
+feature_selection,200,clean,2,Shallow tree (depth 3),0.495,0.48038592154368615
+feature_selection,200,clean,2,AdaBoost (stumps),0.491,0.4928279713118853
+feature_selection,200,clean,2,AdaBoost (depth-5 trees),0.508,0.5030220120880484
+feature_selection,200,clean,2,Deep tree (unlimited),0.492,0.4920099680398722
+feature_selection,200,clean,2,Random forest,0.505,0.4976939907759631
+feature_selection,200,clean,2,Neural network (MLP),0.486,0.4883059532238129
+feature_selection,500,leaky,2,Logistic regression,0.572,0.5910724289715887
+feature_selection,500,leaky,2,Shallow tree (depth 3),0.509,0.5038375350140055
+feature_selection,500,leaky,2,AdaBoost (stumps),0.529,0.5501420568227291
+feature_selection,500,leaky,2,AdaBoost (depth-5 trees),0.526,0.5359823929571829
+feature_selection,500,leaky,2,Deep tree (unlimited),0.509,0.510344137655062
+feature_selection,500,leaky,2,Random forest,0.522,0.5380292116846739
+feature_selection,500,leaky,2,Neural network (MLP),0.499,0.5153821528611444
+feature_selection,500,clean,2,Logistic regression,0.494,0.47616246498599435
+feature_selection,500,clean,2,Shallow tree (depth 3),0.469,0.4613385354141657
+feature_selection,500,clean,2,AdaBoost (stumps),0.473,0.48853741496598635
+feature_selection,500,clean,2,AdaBoost (depth-5 trees),0.449,0.44421368547418966
+feature_selection,500,clean,2,Deep tree (unlimited),0.491,0.4908963585434174
+feature_selection,500,clean,2,Random forest,0.462,0.4602541016406563
+feature_selection,500,clean,2,Neural network (MLP),0.483,0.47584633853541414
+feature_selection,1000,leaky,2,Logistic regression,0.585,0.6202983307399066
+feature_selection,1000,leaky,2,Shallow tree (depth 3),0.498,0.5020460736586516
+feature_selection,1000,leaky,2,AdaBoost (stumps),0.566,0.5816169382097756
+feature_selection,1000,leaky,2,AdaBoost (depth-5 trees),0.52,0.5421035157265661
+feature_selection,1000,leaky,2,Deep tree (unlimited),0.477,0.47707117456228426
+feature_selection,1000,leaky,2,Random forest,0.56,0.5779208051489854
+feature_selection,1000,leaky,2,Neural network (MLP),0.526,0.5413274877895604
+feature_selection,1000,clean,2,Logistic regression,0.532,0.5198107131856746
+feature_selection,1000,clean,2,Shallow tree (depth 3),0.51,0.5045301630858711
+feature_selection,1000,clean,2,AdaBoost (stumps),0.517,0.5103383721813985
+feature_selection,1000,clean,2,AdaBoost (depth-5 trees),0.488,0.5109663947902123
+feature_selection,1000,clean,2,Deep tree (unlimited),0.503,0.5029521062758259
+feature_selection,1000,clean,2,Random forest,0.505,0.5203347320503539
+feature_selection,1000,clean,2,Neural network (MLP),0.519,0.5143185154665568
+feature_selection,2000,leaky,2,Logistic regression,0.58,0.601769628314053
+feature_selection,2000,leaky,2,Shallow tree (depth 3),0.511,0.5073061168978704
+feature_selection,2000,leaky,2,AdaBoost (stumps),0.547,0.5792232675722812
+feature_selection,2000,leaky,2,AdaBoost (depth-5 trees),0.565,0.5722331557304917
+feature_selection,2000,leaky,2,Deep tree (unlimited),0.52,0.5198803180850893
+feature_selection,2000,leaky,2,Random forest,0.545,0.5887594201507224
+feature_selection,2000,leaky,2,Neural network (MLP),0.542,0.5587809404950479
+feature_selection,2000,clean,2,Logistic regression,0.502,0.49298788780620484
+feature_selection,2000,clean,2,Shallow tree (depth 3),0.478,0.4772116353861662
+feature_selection,2000,clean,2,AdaBoost (stumps),0.478,0.48378774060384966
+feature_selection,2000,clean,2,AdaBoost (depth-5 trees),0.498,0.4866517864285828
+feature_selection,2000,clean,2,Deep tree (unlimited),0.487,0.48703579257268115
+feature_selection,2000,clean,2,Random forest,0.488,0.4857257716123457
+feature_selection,2000,clean,2,Neural network (MLP),0.5,0.49665994655914497
+feature_selection,20,leaky,3,Logistic regression,0.505,0.49626478979189254
+feature_selection,20,leaky,3,Shallow tree (depth 3),0.494,0.495906673762299
+feature_selection,20,leaky,3,AdaBoost (stumps),0.484,0.47514394663871096
+feature_selection,20,leaky,3,AdaBoost (depth-5 trees),0.506,0.5261784818281123
+feature_selection,20,leaky,3,Deep tree (unlimited),0.493,0.4926736262549065
+feature_selection,20,leaky,3,Random forest,0.484,0.4940680780572906
+feature_selection,20,leaky,3,Neural network (MLP),0.495,0.4857893957642276
+feature_selection,20,clean,3,Logistic regression,0.505,0.49626478979189254
+feature_selection,20,clean,3,Shallow tree (depth 3),0.494,0.495906673762299
+feature_selection,20,clean,3,AdaBoost (stumps),0.484,0.47514394663871096
+feature_selection,20,clean,3,AdaBoost (depth-5 trees),0.506,0.5261784818281123
+feature_selection,20,clean,3,Deep tree (unlimited),0.493,0.4926736262549065
+feature_selection,20,clean,3,Random forest,0.484,0.4940680780572906
+feature_selection,20,clean,3,Neural network (MLP),0.495,0.4857893957642276
+feature_selection,50,leaky,3,Logistic regression,0.53,0.5542272348872951
+feature_selection,50,leaky,3,Shallow tree (depth 3),0.504,0.5002481429303278
+feature_selection,50,leaky,3,AdaBoost (stumps),0.502,0.5061535444415984
+feature_selection,50,leaky,3,AdaBoost (depth-5 trees),0.535,0.5514896580430328
+feature_selection,50,leaky,3,Deep tree (unlimited),0.509,0.5085489241803278
+feature_selection,50,leaky,3,Random forest,0.542,0.5453581262807377
+feature_selection,50,leaky,3,Neural network (MLP),0.517,0.5290087090163934
+feature_selection,50,clean,3,Logistic regression,0.5,0.4922835553278688
+feature_selection,50,clean,3,Shallow tree (depth 3),0.498,0.4925116867315573
+feature_selection,50,clean,3,AdaBoost (stumps),0.484,0.47708079853995905
+feature_selection,50,clean,3,AdaBoost (depth-5 trees),0.485,0.5045626280737705
+feature_selection,50,clean,3,Deep tree (unlimited),0.503,0.5023533555327868
+feature_selection,50,clean,3,Random forest,0.516,0.5251084624743851
+feature_selection,50,clean,3,Neural network (MLP),0.52,0.508268762807377
+feature_selection,100,leaky,3,Logistic regression,0.557,0.5706242496998799
+feature_selection,100,leaky,3,Shallow tree (depth 3),0.522,0.517843137254902
+feature_selection,100,leaky,3,AdaBoost (stumps),0.514,0.5374889955982394
+feature_selection,100,leaky,3,AdaBoost (depth-5 trees),0.509,0.49692677070828334
+feature_selection,100,leaky,3,Deep tree (unlimited),0.497,0.4965386154461784
+feature_selection,100,leaky,3,Random forest,0.535,0.5343217286914765
+feature_selection,100,leaky,3,Neural network (MLP),0.511,0.5234013605442176
+feature_selection,100,clean,3,Logistic regression,0.51,0.5217006802721088
+feature_selection,100,clean,3,Shallow tree (depth 3),0.492,0.496626650660264
+feature_selection,100,clean,3,AdaBoost (stumps),0.487,0.5047879151660664
+feature_selection,100,clean,3,AdaBoost (depth-5 trees),0.508,0.5035414165666267
+feature_selection,100,clean,3,Deep tree (unlimited),0.511,0.5104241696678672
+feature_selection,100,clean,3,Random forest,0.505,0.49758703481392563
+feature_selection,100,clean,3,Neural network (MLP),0.514,0.5245538215286114
+feature_selection,200,leaky,3,Logistic regression,0.558,0.5884669569672132
+feature_selection,200,leaky,3,Shallow tree (depth 3),0.518,0.5068619524846311
+feature_selection,200,leaky,3,AdaBoost (stumps),0.542,0.5680331871157787
+feature_selection,200,leaky,3,AdaBoost (depth-5 trees),0.516,0.5211922067110656
+feature_selection,200,leaky,3,Deep tree (unlimited),0.516,0.5165375256147541
+feature_selection,200,leaky,3,Random forest,0.539,0.5597344070184427
+feature_selection,200,leaky,3,Neural network (MLP),0.513,0.504454565829918
+feature_selection,200,clean,3,Logistic regression,0.517,0.5123871349897541
+feature_selection,200,clean,3,Shallow tree (depth 3),0.524,0.5072581807120902
+feature_selection,200,clean,3,AdaBoost (stumps),0.522,0.515685034579918
+feature_selection,200,clean,3,AdaBoost (depth-5 trees),0.53,0.5255267033811475
+feature_selection,200,clean,3,Deep tree (unlimited),0.527,0.5271836577868853
+feature_selection,200,clean,3,Random forest,0.537,0.533209128457992
+feature_selection,200,clean,3,Neural network (MLP),0.514,0.5129634669569672
+feature_selection,500,leaky,3,Logistic regression,0.584,0.617433878942063
+feature_selection,500,leaky,3,Shallow tree (depth 3),0.523,0.5216063457015312
+feature_selection,500,leaky,3,AdaBoost (stumps),0.56,0.5527748443975103
+feature_selection,500,leaky,3,AdaBoost (depth-5 trees),0.52,0.550628810060961
+feature_selection,500,leaky,3,Deep tree (unlimited),0.56,0.5599129586073377
+feature_selection,500,leaky,3,Random forest,0.581,0.5935274964399432
+feature_selection,500,leaky,3,Neural network (MLP),0.528,0.5412806604905679
+feature_selection,500,clean,3,Logistic regression,0.496,0.5102561640986256
+feature_selection,500,clean,3,Shallow tree (depth 3),0.463,0.4667794684714956
+feature_selection,500,clean,3,AdaBoost (stumps),0.532,0.5150562408998545
+feature_selection,500,clean,3,AdaBoost (depth-5 trees),0.507,0.5205683290932654
+feature_selection,500,clean,3,Deep tree (unlimited),0.498,0.4979519672314757
+feature_selection,500,clean,3,Random forest,0.502,0.5024740395846333
+feature_selection,500,clean,3,Neural network (MLP),0.509,0.5189723035568569
+feature_selection,1000,leaky,3,Logistic regression,0.589,0.6253505350535054
+feature_selection,1000,leaky,3,Shallow tree (depth 3),0.512,0.5130313031303131
+feature_selection,1000,leaky,3,AdaBoost (stumps),0.547,0.5824882488248825
+feature_selection,1000,leaky,3,AdaBoost (depth-5 trees),0.519,0.5313091309130913
+feature_selection,1000,leaky,3,Deep tree (unlimited),0.487,0.4867186718671867
+feature_selection,1000,leaky,3,Random forest,0.543,0.5748234823482348
+feature_selection,1000,leaky,3,Neural network (MLP),0.528,0.5495989598959896
+feature_selection,1000,clean,3,Logistic regression,0.498,0.4943734373437344
+feature_selection,1000,clean,3,Shallow tree (depth 3),0.509,0.49939593959395945
+feature_selection,1000,clean,3,AdaBoost (stumps),0.484,0.4836643664366437
+feature_selection,1000,clean,3,AdaBoost (depth-5 trees),0.511,0.48026002600260026
+feature_selection,1000,clean,3,Deep tree (unlimited),0.488,0.48774877487748775
+feature_selection,1000,clean,3,Random forest,0.489,0.4846924692469247
+feature_selection,1000,clean,3,Neural network (MLP),0.486,0.47750375037503756
+feature_selection,2000,leaky,3,Logistic regression,0.587,0.6278891001901712
+feature_selection,2000,leaky,3,Shallow tree (depth 3),0.53,0.5192012811530378
+feature_selection,2000,leaky,3,AdaBoost (stumps),0.541,0.5552096887198479
+feature_selection,2000,leaky,3,AdaBoost (depth-5 trees),0.539,0.5512481233109798
+feature_selection,2000,leaky,3,Deep tree (unlimited),0.516,0.5161645480932839
+feature_selection,2000,leaky,3,Random forest,0.561,0.5828125312781505
+feature_selection,2000,leaky,3,Neural network (MLP),0.546,0.5672865579021119
+feature_selection,2000,clean,3,Logistic regression,0.481,0.49848063256931235
+feature_selection,2000,clean,3,Shallow tree (depth 3),0.522,0.5226223601241117
+feature_selection,2000,clean,3,AdaBoost (stumps),0.503,0.5005745170653588
+feature_selection,2000,clean,3,AdaBoost (depth-5 trees),0.493,0.4993934541086978
+feature_selection,2000,clean,3,Deep tree (unlimited),0.519,0.5190171154038634
+feature_selection,2000,clean,3,Random forest,0.485,0.4944269842858573
+feature_selection,2000,clean,3,Neural network (MLP),0.503,0.5113922530277251
+feature_selection,20,leaky,4,Logistic regression,0.495,0.5127647124833679
+feature_selection,20,leaky,4,Shallow tree (depth 3),0.485,0.5154759614613893
+feature_selection,20,leaky,4,AdaBoost (stumps),0.511,0.5260985267477838
+feature_selection,20,leaky,4,AdaBoost (depth-5 trees),0.489,0.5053583738116995
+feature_selection,20,leaky,4,Deep tree (unlimited),0.504,0.5049776367046602
+feature_selection,20,leaky,4,Random forest,0.494,0.5163356257714937
+feature_selection,20,leaky,4,Neural network (MLP),0.527,0.539857163468475
+feature_selection,20,clean,4,Logistic regression,0.495,0.5127647124833679
+feature_selection,20,clean,4,Shallow tree (depth 3),0.485,0.5154759614613893
+feature_selection,20,clean,4,AdaBoost (stumps),0.511,0.5260985267477838
+feature_selection,20,clean,4,AdaBoost (depth-5 trees),0.489,0.5053583738116995
+feature_selection,20,clean,4,Deep tree (unlimited),0.504,0.5049776367046602
+feature_selection,20,clean,4,Random forest,0.494,0.5163356257714937
+feature_selection,20,clean,4,Neural network (MLP),0.527,0.539857163468475
+feature_selection,50,leaky,4,Logistic regression,0.519,0.5192386925929333
+feature_selection,50,leaky,4,Shallow tree (depth 3),0.531,0.5096683480605302
+feature_selection,50,leaky,4,AdaBoost (stumps),0.513,0.49995799848794553
+feature_selection,50,leaky,4,AdaBoost (depth-5 trees),0.494,0.49104967778840036
+feature_selection,50,leaky,4,Deep tree (unlimited),0.509,0.5090123244436799
+feature_selection,50,leaky,4,Random forest,0.517,0.5177526390950072
+feature_selection,50,leaky,4,Neural network (MLP),0.478,0.4680888511986432
+feature_selection,50,clean,4,Logistic regression,0.508,0.48843758375301516
+feature_selection,50,clean,4,Shallow tree (depth 3),0.486,0.4773871859386938
+feature_selection,50,clean,4,AdaBoost (stumps),0.488,0.48396342268321657
+feature_selection,50,clean,4,AdaBoost (depth-5 trees),0.486,0.4871615378153613
+feature_selection,50,clean,4,Deep tree (unlimited),0.497,0.49695189026804965
+feature_selection,50,clean,4,Random forest,0.511,0.5072342604333756
+feature_selection,50,clean,4,Neural network (MLP),0.466,0.45621242364725134
+feature_selection,100,leaky,4,Logistic regression,0.552,0.5610911741617136
+feature_selection,100,leaky,4,Shallow tree (depth 3),0.51,0.5214958586327881
+feature_selection,100,leaky,4,AdaBoost (stumps),0.502,0.5167817491468943
+feature_selection,100,leaky,4,AdaBoost (depth-5 trees),0.527,0.5398676684983739
+feature_selection,100,leaky,4,Deep tree (unlimited),0.516,0.517606818436694
+feature_selection,100,leaky,4,Random forest,0.515,0.5362129319598199
+feature_selection,100,leaky,4,Neural network (MLP),0.49,0.4999439273298194
+feature_selection,100,clean,4,Logistic regression,0.488,0.4883489001746264
+feature_selection,100,clean,4,Shallow tree (depth 3),0.463,0.45557442445409246
+feature_selection,100,clean,4,AdaBoost (stumps),0.496,0.49461902625803045
+feature_selection,100,clean,4,AdaBoost (depth-5 trees),0.475,0.47585671029654436
+feature_selection,100,clean,4,Deep tree (unlimited),0.468,0.46810266104871917
+feature_selection,100,clean,4,Random forest,0.492,0.4850285970617921
+feature_selection,100,clean,4,Neural network (MLP),0.472,0.47613707364744706
+feature_selection,200,leaky,4,Logistic regression,0.588,0.6185974437824332
+feature_selection,200,leaky,4,Shallow tree (depth 3),0.522,0.5417027035684541
+feature_selection,200,leaky,4,AdaBoost (stumps),0.565,0.5809589019155615
+feature_selection,200,leaky,4,AdaBoost (depth-5 trees),0.531,0.5321088794926004
+feature_selection,200,leaky,4,Deep tree (unlimited),0.519,0.5189874431417771
+feature_selection,200,leaky,4,Random forest,0.525,0.5553186462938048
+feature_selection,200,leaky,4,Neural network (MLP),0.499,0.5143667115125888
+feature_selection,200,clean,4,Logistic regression,0.485,0.5002562624127107
+feature_selection,200,clean,4,Shallow tree (depth 3),0.497,0.5016897302838106
+feature_selection,200,clean,4,AdaBoost (stumps),0.512,0.4999819815491063
+feature_selection,200,clean,4,AdaBoost (depth-5 trees),0.49,0.4786821705426357
+feature_selection,200,clean,4,Deep tree (unlimited),0.501,0.5017377794861939
+feature_selection,200,clean,4,Random forest,0.531,0.5072294029085784
+feature_selection,200,clean,4,Neural network (MLP),0.471,0.4678430713050163
+feature_selection,500,leaky,4,Logistic regression,0.567,0.5972424180516664
+feature_selection,500,leaky,4,Shallow tree (depth 3),0.504,0.5250161232820193
+feature_selection,500,leaky,4,AdaBoost (stumps),0.525,0.5609480089248876
+feature_selection,500,leaky,4,AdaBoost (depth-5 trees),0.556,0.5671509659948966
+feature_selection,500,leaky,4,Deep tree (unlimited),0.515,0.5141844823925749
+feature_selection,500,leaky,4,Random forest,0.551,0.5891507336594042
+feature_selection,500,leaky,4,Neural network (MLP),0.542,0.546248783243003
+feature_selection,500,clean,4,Logistic regression,0.491,0.4823965806624766
+feature_selection,500,clean,4,Shallow tree (depth 3),0.502,0.49737621124904363
+feature_selection,500,clean,4,AdaBoost (stumps),0.493,0.4998057194588986
+feature_selection,500,clean,4,AdaBoost (depth-5 trees),0.504,0.4859617287362952
+feature_selection,500,clean,4,Deep tree (unlimited),0.518,0.5182924142461715
+feature_selection,500,clean,4,Random forest,0.507,0.5075028340924294
+feature_selection,500,clean,4,Neural network (MLP),0.503,0.5020970281085888
+feature_selection,1000,leaky,4,Logistic regression,0.594,0.6265327132379155
+feature_selection,1000,leaky,4,Shallow tree (depth 3),0.54,0.5478831432588658
+feature_selection,1000,leaky,4,AdaBoost (stumps),0.59,0.6043026129731331
+feature_selection,1000,leaky,4,AdaBoost (depth-5 trees),0.566,0.5807906617155172
+feature_selection,1000,leaky,4,Deep tree (unlimited),0.54,0.5412375470178938
+feature_selection,1000,leaky,4,Random forest,0.571,0.5998361634199785
+feature_selection,1000,leaky,4,Neural network (MLP),0.545,0.5613145381931508
+feature_selection,1000,clean,4,Logistic regression,0.507,0.5090430581760061
+feature_selection,1000,clean,4,Shallow tree (depth 3),0.513,0.5117709973201303
+feature_selection,1000,clean,4,AdaBoost (stumps),0.512,0.5144668901894336
+feature_selection,1000,clean,4,AdaBoost (depth-5 trees),0.52,0.507532877475074
+feature_selection,1000,clean,4,Deep tree (unlimited),0.503,0.5029282283617544
+feature_selection,1000,clean,4,Random forest,0.496,0.5098802671057006
+feature_selection,1000,clean,4,Neural network (MLP),0.501,0.4929197761567703
+feature_selection,2000,leaky,4,Logistic regression,0.6,0.6315265261061045
+feature_selection,2000,leaky,4,Shallow tree (depth 3),0.528,0.5342061368245472
+feature_selection,2000,leaky,4,AdaBoost (stumps),0.571,0.5829623318493274
+feature_selection,2000,leaky,4,AdaBoost (depth-5 trees),0.543,0.5617182468729875
+feature_selection,2000,leaky,4,Deep tree (unlimited),0.495,0.4949039796159185
+feature_selection,2000,leaky,4,Random forest,0.563,0.5866743466973868
+feature_selection,2000,leaky,4,Neural network (MLP),0.538,0.5451781807127228
+feature_selection,2000,clean,4,Logistic regression,0.496,0.5036340145360582
+feature_selection,2000,clean,4,Shallow tree (depth 3),0.505,0.5108620434481738
+feature_selection,2000,clean,4,AdaBoost (stumps),0.491,0.49523798095192373
+feature_selection,2000,clean,4,AdaBoost (depth-5 trees),0.508,0.4905219620878484
+feature_selection,2000,clean,4,Deep tree (unlimited),0.477,0.4769039076156304
+feature_selection,2000,clean,4,Random forest,0.517,0.5106260425041701
+feature_selection,2000,clean,4,Neural network (MLP),0.475,0.48526994107976434
+feature_selection,20,leaky,5,Logistic regression,0.517,0.5139483080288214
+feature_selection,20,leaky,5,Shallow tree (depth 3),0.515,0.5054904625579001
+feature_selection,20,leaky,5,AdaBoost (stumps),0.512,0.5072596339423572
+feature_selection,20,leaky,5,AdaBoost (depth-5 trees),0.487,0.48337380983015954
+feature_selection,20,leaky,5,Deep tree (unlimited),0.497,0.49864899639732374
+feature_selection,20,leaky,5,Random forest,0.501,0.49252324047864127
+feature_selection,20,leaky,5,Neural network (MLP),0.512,0.49880178847143597
+feature_selection,20,clean,5,Logistic regression,0.517,0.5139483080288214
+feature_selection,20,clean,5,Shallow tree (depth 3),0.515,0.5054904625579001
+feature_selection,20,clean,5,AdaBoost (stumps),0.512,0.5072596339423572
+feature_selection,20,clean,5,AdaBoost (depth-5 trees),0.487,0.48337380983015954
+feature_selection,20,clean,5,Deep tree (unlimited),0.497,0.49864899639732374
+feature_selection,20,clean,5,Random forest,0.501,0.49252324047864127
+feature_selection,20,clean,5,Neural network (MLP),0.512,0.49880178847143597
+feature_selection,50,leaky,5,Logistic regression,0.543,0.5510951095109511
+feature_selection,50,leaky,5,Shallow tree (depth 3),0.513,0.5156135613561356
+feature_selection,50,leaky,5,AdaBoost (stumps),0.518,0.5255645564556455
+feature_selection,50,leaky,5,AdaBoost (depth-5 trees),0.52,0.5111271127112712
+feature_selection,50,leaky,5,Deep tree (unlimited),0.495,0.49483948394839483
+feature_selection,50,leaky,5,Random forest,0.5,0.5232583258325832
+feature_selection,50,leaky,5,Neural network (MLP),0.499,0.49760176017601754
+feature_selection,50,clean,5,Logistic regression,0.492,0.4745194519451945
+feature_selection,50,clean,5,Shallow tree (depth 3),0.476,0.47254925492549255
+feature_selection,50,clean,5,AdaBoost (stumps),0.488,0.47704770477047703
+feature_selection,50,clean,5,AdaBoost (depth-5 trees),0.493,0.4865486548654865
+feature_selection,50,clean,5,Deep tree (unlimited),0.483,0.48287828782878284
+feature_selection,50,clean,5,Random forest,0.474,0.47413941394139414
+feature_selection,50,clean,5,Neural network (MLP),0.468,0.464058405840584
+feature_selection,100,leaky,5,Logistic regression,0.525,0.5345727762641477
+feature_selection,100,leaky,5,Shallow tree (depth 3),0.522,0.5225704238030655
+feature_selection,100,leaky,5,AdaBoost (stumps),0.524,0.5308640493536733
+feature_selection,100,leaky,5,AdaBoost (depth-5 trees),0.502,0.5147368884301322
+feature_selection,100,leaky,5,Deep tree (unlimited),0.508,0.5083236314317606
+feature_selection,100,leaky,5,Random forest,0.524,0.5191997631535781
+feature_selection,100,leaky,5,Neural network (MLP),0.496,0.4850470692255683
+feature_selection,100,clean,5,Logistic regression,0.487,0.5069273577621214
+feature_selection,100,clean,5,Shallow tree (depth 3),0.502,0.49731747422494804
+feature_selection,100,clean,5,AdaBoost (stumps),0.506,0.5009581878048097
+feature_selection,100,clean,5,AdaBoost (depth-5 trees),0.506,0.5115602658120991
+feature_selection,100,clean,5,Deep tree (unlimited),0.546,0.5462470644246272
+feature_selection,100,clean,5,Random forest,0.519,0.5082196110437646
+feature_selection,100,clean,5,Neural network (MLP),0.498,0.4894279278738633
+feature_selection,200,leaky,5,Logistic regression,0.558,0.5878298274563836
+feature_selection,200,leaky,5,Shallow tree (depth 3),0.507,0.5117492269981896
+feature_selection,200,leaky,5,AdaBoost (stumps),0.532,0.5378110030599658
+feature_selection,200,leaky,5,AdaBoost (depth-5 trees),0.505,0.5322778320703632
+feature_selection,200,leaky,5,Deep tree (unlimited),0.504,0.5055191528220574
+feature_selection,200,leaky,5,Random forest,0.543,0.5773302199650747
+feature_selection,200,leaky,5,Neural network (MLP),0.535,0.5459034909242378
+feature_selection,200,clean,5,Logistic regression,0.497,0.49196959259199924
+feature_selection,200,clean,5,Shallow tree (depth 3),0.488,0.49937719284192306
+feature_selection,200,clean,5,AdaBoost (stumps),0.477,0.4807610663419792
+feature_selection,200,clean,5,AdaBoost (depth-5 trees),0.484,0.47566045595091233
+feature_selection,200,clean,5,Deep tree (unlimited),0.489,0.49104038834329294
+feature_selection,200,clean,5,Random forest,0.488,0.4934314872074208
+feature_selection,200,clean,5,Neural network (MLP),0.504,0.5005567215110783
+feature_selection,500,leaky,5,Logistic regression,0.562,0.6140574057405741
+feature_selection,500,leaky,5,Shallow tree (depth 3),0.513,0.5229762976297629
+feature_selection,500,leaky,5,AdaBoost (stumps),0.525,0.543014301430143
+feature_selection,500,leaky,5,AdaBoost (depth-5 trees),0.551,0.5487108710871087
+feature_selection,500,leaky,5,Deep tree (unlimited),0.537,0.5364636463646365
+feature_selection,500,leaky,5,Random forest,0.562,0.5809800980098009
+feature_selection,500,leaky,5,Neural network (MLP),0.553,0.5549034903490349
+feature_selection,500,clean,5,Logistic regression,0.503,0.5063386338633864
+feature_selection,500,clean,5,Shallow tree (depth 3),0.508,0.4961936193619362
+feature_selection,500,clean,5,AdaBoost (stumps),0.482,0.48025802580258026
+feature_selection,500,clean,5,AdaBoost (depth-5 trees),0.516,0.5038943894389439
+feature_selection,500,clean,5,Deep tree (unlimited),0.508,0.5077907790779078
+feature_selection,500,clean,5,Random forest,0.492,0.48994099409940994
+feature_selection,500,clean,5,Neural network (MLP),0.487,0.4838563856385639
+feature_selection,1000,leaky,5,Logistic regression,0.6,0.6263471520215784
+feature_selection,1000,leaky,5,Shallow tree (depth 3),0.536,0.5448136898258757
+feature_selection,1000,leaky,5,AdaBoost (stumps),0.572,0.5860736596512712
+feature_selection,1000,leaky,5,AdaBoost (depth-5 trees),0.534,0.5446956326862201
+feature_selection,1000,leaky,5,Deep tree (unlimited),0.509,0.5079918680641431
+feature_selection,1000,leaky,5,Random forest,0.549,0.5608454491974115
+feature_selection,1000,leaky,5,Neural network (MLP),0.506,0.510659159032972
+feature_selection,1000,clean,5,Logistic regression,0.505,0.4913137958772046
+feature_selection,1000,clean,5,Shallow tree (depth 3),0.492,0.4805005622721398
+feature_selection,1000,clean,5,AdaBoost (stumps),0.49,0.4853349020926129
+feature_selection,1000,clean,5,AdaBoost (depth-5 trees),0.499,0.4910616738501435
+feature_selection,1000,clean,5,Deep tree (unlimited),0.525,0.5246599354087378
+feature_selection,1000,clean,5,Random forest,0.504,0.49696252986445444
+feature_selection,1000,clean,5,Neural network (MLP),0.52,0.509126417185918
+feature_selection,2000,leaky,5,Logistic regression,0.572,0.6063252433401639
+feature_selection,2000,leaky,5,Shallow tree (depth 3),0.533,0.5368732389856558
+feature_selection,2000,leaky,5,AdaBoost (stumps),0.523,0.5667404424948771
+feature_selection,2000,leaky,5,AdaBoost (depth-5 trees),0.551,0.5422203189036886
+feature_selection,2000,leaky,5,Deep tree (unlimited),0.545,0.5463947233606558
+feature_selection,2000,leaky,5,Random forest,0.543,0.568025182505123
+feature_selection,2000,leaky,5,Neural network (MLP),0.54,0.5536428983094263
+feature_selection,2000,clean,5,Logistic regression,0.489,0.4862280673668033
+feature_selection,2000,clean,5,Shallow tree (depth 3),0.484,0.4898661629098361
+feature_selection,2000,clean,5,AdaBoost (stumps),0.491,0.4821617251536885
+feature_selection,2000,clean,5,AdaBoost (depth-5 trees),0.492,0.4848872950819672
+feature_selection,2000,clean,5,Deep tree (unlimited),0.479,0.4794921875
+feature_selection,2000,clean,5,Random forest,0.47,0.4866583151895491
+feature_selection,2000,clean,5,Neural network (MLP),0.497,0.48694848232581966
+feature_selection,20,leaky,6,Logistic regression,0.503,0.49398882180907455
+feature_selection,20,leaky,6,Shallow tree (depth 3),0.495,0.5005841144864394
+feature_selection,20,leaky,6,AdaBoost (stumps),0.501,0.503308648495105
+feature_selection,20,leaky,6,AdaBoost (depth-5 trees),0.509,0.5193697964801102
+feature_selection,20,leaky,6,Deep tree (unlimited),0.496,0.4954531088093267
+feature_selection,20,leaky,6,Random forest,0.501,0.4920804477677625
+feature_selection,20,leaky,6,Neural network (MLP),0.494,0.5022424395181455
+feature_selection,20,clean,6,Logistic regression,0.503,0.49398882180907455
+feature_selection,20,clean,6,Shallow tree (depth 3),0.495,0.5005841144864394
+feature_selection,20,clean,6,AdaBoost (stumps),0.501,0.503308648495105
+feature_selection,20,clean,6,AdaBoost (depth-5 trees),0.509,0.5193697964801102
+feature_selection,20,clean,6,Deep tree (unlimited),0.496,0.4954531088093267
+feature_selection,20,clean,6,Random forest,0.501,0.4920804477677625
+feature_selection,20,clean,6,Neural network (MLP),0.494,0.5022424395181455
+feature_selection,50,leaky,6,Logistic regression,0.531,0.5410474678978503
+feature_selection,50,leaky,6,Shallow tree (depth 3),0.508,0.509576540181792
+feature_selection,50,leaky,6,AdaBoost (stumps),0.493,0.4934392984818609
+feature_selection,50,leaky,6,AdaBoost (depth-5 trees),0.494,0.49545119351063655
+feature_selection,50,leaky,6,Deep tree (unlimited),0.497,0.49562753490758105
+feature_selection,50,leaky,6,Random forest,0.528,0.5188665255935492
+feature_selection,50,leaky,6,Neural network (MLP),0.516,0.5144680100674907
+feature_selection,50,clean,6,Logistic regression,0.526,0.5146243126693278
+feature_selection,50,clean,6,Shallow tree (depth 3),0.491,0.46229099536703055
+feature_selection,50,clean,6,AdaBoost (stumps),0.492,0.4789632728963273
+feature_selection,50,clean,6,AdaBoost (depth-5 trees),0.462,0.4673527950111416
+feature_selection,50,clean,6,Deep tree (unlimited),0.494,0.49054970422738425
+feature_selection,50,clean,6,Random forest,0.502,0.48861195274050556
+feature_selection,50,clean,6,Neural network (MLP),0.499,0.49603231856874913
+feature_selection,100,leaky,6,Logistic regression,0.557,0.586893561187916
+feature_selection,100,leaky,6,Shallow tree (depth 3),0.51,0.5079585093445981
+feature_selection,100,leaky,6,AdaBoost (stumps),0.532,0.5484851030465949
+feature_selection,100,leaky,6,AdaBoost (depth-5 trees),0.524,0.5321700588837686
+feature_selection,100,leaky,6,Deep tree (unlimited),0.503,0.5027681771633384
+feature_selection,100,leaky,6,Random forest,0.54,0.5589397721454173
+feature_selection,100,leaky,6,Neural network (MLP),0.522,0.5301979326676907
+feature_selection,100,clean,6,Logistic regression,0.51,0.5176251280081925
+feature_selection,100,clean,6,Shallow tree (depth 3),0.508,0.5040742607526881
+feature_selection,100,clean,6,AdaBoost (stumps),0.508,0.5155589957757296
+feature_selection,100,clean,6,AdaBoost (depth-5 trees),0.51,0.5197132616487455
+feature_selection,100,clean,6,Deep tree (unlimited),0.497,0.49708781362007165
+feature_selection,100,clean,6,Random forest,0.5,0.5123747919866871
+feature_selection,100,clean,6,Neural network (MLP),0.48,0.4821268561187916
+feature_selection,200,leaky,6,Logistic regression,0.542,0.5660437783222045
+feature_selection,200,leaky,6,Shallow tree (depth 3),0.506,0.5250456357784503
+feature_selection,200,leaky,6,AdaBoost (stumps),0.567,0.5846883957022305
+feature_selection,200,leaky,6,AdaBoost (depth-5 trees),0.539,0.5536420553714112
+feature_selection,200,leaky,6,Deep tree (unlimited),0.531,0.5297633344542121
+feature_selection,200,leaky,6,Random forest,0.555,0.5687559046292293
+feature_selection,200,leaky,6,Neural network (MLP),0.525,0.5474612095883172
+feature_selection,200,clean,6,Logistic regression,0.511,0.5128700901506782
+feature_selection,200,clean,6,Shallow tree (depth 3),0.507,0.5195032905798145
+feature_selection,200,clean,6,AdaBoost (stumps),0.519,0.5355798946373956
+feature_selection,200,clean,6,AdaBoost (depth-5 trees),0.491,0.49624105298554066
+feature_selection,200,clean,6,Deep tree (unlimited),0.525,0.5249915934092328
+feature_selection,200,clean,6,Random forest,0.489,0.4955104802164897
+feature_selection,200,clean,6,Neural network (MLP),0.501,0.4913972554482715
+feature_selection,500,leaky,6,Logistic regression,0.579,0.6112722087825821
+feature_selection,500,leaky,6,Shallow tree (depth 3),0.522,0.529506240087153
+feature_selection,500,leaky,6,AdaBoost (stumps),0.574,0.5942361300245117
+feature_selection,500,leaky,6,AdaBoost (depth-5 trees),0.525,0.5295462919944247
+feature_selection,500,leaky,6,Deep tree (unlimited),0.519,0.5195653567022861
+feature_selection,500,leaky,6,Random forest,0.576,0.5861556577324212
+feature_selection,500,leaky,6,Neural network (MLP),0.534,0.5561007065156442
+feature_selection,500,clean,6,Logistic regression,0.522,0.518660183597943
+feature_selection,500,clean,6,Shallow tree (depth 3),0.483,0.47940130409010084
+feature_selection,500,clean,6,AdaBoost (stumps),0.514,0.5208289943767122
+feature_selection,500,clean,6,AdaBoost (depth-5 trees),0.51,0.5119594995113668
+feature_selection,500,clean,6,Deep tree (unlimited),0.494,0.4957224563033691
+feature_selection,500,clean,6,Random forest,0.498,0.5202782806517247
+feature_selection,500,clean,6,Neural network (MLP),0.499,0.49798538906422724
+feature_selection,1000,leaky,6,Logistic regression,0.571,0.6098543352415644
+feature_selection,1000,leaky,6,Shallow tree (depth 3),0.527,0.5349759899868015
+feature_selection,1000,leaky,6,AdaBoost (stumps),0.567,0.5789622539324671
+feature_selection,1000,leaky,6,AdaBoost (depth-5 trees),0.553,0.5644579594096385
+feature_selection,1000,leaky,6,Deep tree (unlimited),0.514,0.5142034171644516
+feature_selection,1000,leaky,6,Random forest,0.558,0.5815538109126211
+feature_selection,1000,leaky,6,Neural network (MLP),0.538,0.5593992080907927
+feature_selection,1000,clean,6,Logistic regression,0.518,0.5164820616918936
+feature_selection,1000,clean,6,Shallow tree (depth 3),0.5,0.4963152552844094
+feature_selection,1000,clean,6,AdaBoost (stumps),0.504,0.5090162915060316
+feature_selection,1000,clean,6,AdaBoost (depth-5 trees),0.512,0.5176494658423964
+feature_selection,1000,clean,6,Deep tree (unlimited),0.508,0.5078609224498638
+feature_selection,1000,clean,6,Random forest,0.515,0.5238174516891254
+feature_selection,1000,clean,6,Neural network (MLP),0.528,0.5272494594236794
+feature_selection,2000,leaky,6,Logistic regression,0.611,0.6431025724102897
+feature_selection,2000,leaky,6,Shallow tree (depth 3),0.52,0.5193180772723092
+feature_selection,2000,leaky,6,AdaBoost (stumps),0.561,0.5921823687294749
+feature_selection,2000,leaky,6,AdaBoost (depth-5 trees),0.532,0.543442173768695
+feature_selection,2000,leaky,6,Deep tree (unlimited),0.504,0.5040940163760654
+feature_selection,2000,leaky,6,Random forest,0.57,0.5820423281693127
+feature_selection,2000,leaky,6,Neural network (MLP),0.513,0.5298621194484778
+feature_selection,2000,clean,6,Logistic regression,0.485,0.47208988835955346
+feature_selection,2000,clean,6,Shallow tree (depth 3),0.491,0.4752659010636042
+feature_selection,2000,clean,6,AdaBoost (stumps),0.485,0.48942195768783076
+feature_selection,2000,clean,6,AdaBoost (depth-5 trees),0.49,0.4951019804079216
+feature_selection,2000,clean,6,Deep tree (unlimited),0.487,0.48695594782379126
+feature_selection,2000,clean,6,Random forest,0.485,0.4787719150876603
+feature_selection,2000,clean,6,Neural network (MLP),0.485,0.4844179376717507
+feature_selection,20,leaky,7,Logistic regression,0.501,0.4994814004989768
+feature_selection,20,leaky,7,Shallow tree (depth 3),0.492,0.5125024528354779
+feature_selection,20,leaky,7,AdaBoost (stumps),0.485,0.4846001978286899
+feature_selection,20,leaky,7,AdaBoost (depth-5 trees),0.497,0.5064774879761004
+feature_selection,20,leaky,7,Deep tree (unlimited),0.486,0.4858136005222036
+feature_selection,20,leaky,7,Random forest,0.488,0.4798747351938841
+feature_selection,20,leaky,7,Neural network (MLP),0.479,0.4872993180116215
+feature_selection,20,clean,7,Logistic regression,0.501,0.4994814004989768
+feature_selection,20,clean,7,Shallow tree (depth 3),0.492,0.5125024528354779
+feature_selection,20,clean,7,AdaBoost (stumps),0.485,0.4846001978286899
+feature_selection,20,clean,7,AdaBoost (depth-5 trees),0.497,0.5064774879761004
+feature_selection,20,clean,7,Deep tree (unlimited),0.486,0.4858136005222036
+feature_selection,20,clean,7,Random forest,0.488,0.4798747351938841
+feature_selection,20,clean,7,Neural network (MLP),0.479,0.4872993180116215
+feature_selection,50,leaky,7,Logistic regression,0.501,0.5122579715827928
+feature_selection,50,leaky,7,Shallow tree (depth 3),0.484,0.4927616547761474
+feature_selection,50,leaky,7,AdaBoost (stumps),0.502,0.5143426470176337
+feature_selection,50,leaky,7,AdaBoost (depth-5 trees),0.511,0.5276749666892073
+feature_selection,50,leaky,7,Deep tree (unlimited),0.48,0.4802275937403718
+feature_selection,50,leaky,7,Random forest,0.493,0.5012384012420024
+feature_selection,50,leaky,7,Neural network (MLP),0.495,0.5049396004305395
+feature_selection,50,clean,7,Logistic regression,0.483,0.4770345591971799
+feature_selection,50,clean,7,Shallow tree (depth 3),0.482,0.49173332159619715
+feature_selection,50,clean,7,AdaBoost (stumps),0.473,0.47897318731268934
+feature_selection,50,clean,7,AdaBoost (depth-5 trees),0.513,0.5107294763503376
+feature_selection,50,clean,7,Deep tree (unlimited),0.489,0.4894285748582541
+feature_selection,50,clean,7,Random forest,0.505,0.5034171071427143
+feature_selection,50,clean,7,Neural network (MLP),0.539,0.547305326925924
+feature_selection,100,leaky,7,Logistic regression,0.558,0.5553080563013979
+feature_selection,100,leaky,7,Shallow tree (depth 3),0.504,0.4947423131414077
+feature_selection,100,leaky,7,AdaBoost (stumps),0.548,0.5275948290047721
+feature_selection,100,leaky,7,AdaBoost (depth-5 trees),0.52,0.5147074759490927
+feature_selection,100,leaky,7,Deep tree (unlimited),0.502,0.5013665972330922
+feature_selection,100,leaky,7,Random forest,0.533,0.5419772113389442
+feature_selection,100,leaky,7,Neural network (MLP),0.509,0.500696342496157
+feature_selection,100,clean,7,Logistic regression,0.525,0.5232241259597286
+feature_selection,100,clean,7,Shallow tree (depth 3),0.48,0.503921190886141
+feature_selection,100,clean,7,AdaBoost (stumps),0.521,0.5197765282410027
+feature_selection,100,clean,7,AdaBoost (depth-5 trees),0.542,0.5441625628614659
+feature_selection,100,clean,7,Deep tree (unlimited),0.514,0.5114284452899553
+feature_selection,100,clean,7,Random forest,0.552,0.548711866719645
+feature_selection,100,clean,7,Neural network (MLP),0.528,0.5263426165621149
+feature_selection,200,leaky,7,Logistic regression,0.556,0.5890892072114596
+feature_selection,200,leaky,7,Shallow tree (depth 3),0.523,0.5307031053117912
+feature_selection,200,leaky,7,AdaBoost (stumps),0.555,0.5642583132992788
+feature_selection,200,leaky,7,AdaBoost (depth-5 trees),0.494,0.4940457856482834
+feature_selection,200,leaky,7,Deep tree (unlimited),0.498,0.4981739342616335
+feature_selection,200,leaky,7,Random forest,0.517,0.5370813349280573
+feature_selection,200,leaky,7,Neural network (MLP),0.511,0.5198627150577421
+feature_selection,200,clean,7,Logistic regression,0.523,0.523138832997988
+feature_selection,200,clean,7,Shallow tree (depth 3),0.503,0.5171926189342817
+feature_selection,200,clean,7,AdaBoost (stumps),0.528,0.526354948778156
+feature_selection,200,clean,7,AdaBoost (depth-5 trees),0.518,0.5187626754563164
+feature_selection,200,clean,7,Deep tree (unlimited),0.494,0.49407778680032477
+feature_selection,200,clean,7,Random forest,0.512,0.5310011160401775
+feature_selection,200,clean,7,Neural network (MLP),0.5,0.4993859778952042
+feature_selection,500,leaky,7,Logistic regression,0.57,0.6019719460056685
+feature_selection,500,leaky,7,Shallow tree (depth 3),0.511,0.5244271508862949
+feature_selection,500,leaky,7,AdaBoost (stumps),0.545,0.564750764599446
+feature_selection,500,leaky,7,AdaBoost (depth-5 trees),0.525,0.5413324046052105
+feature_selection,500,leaky,7,Deep tree (unlimited),0.523,0.5222054090406879
+feature_selection,500,leaky,7,Random forest,0.552,0.5542785543866391
+feature_selection,500,leaky,7,Neural network (MLP),0.515,0.5395710236825672
+feature_selection,500,clean,7,Logistic regression,0.501,0.5085947382748075
+feature_selection,500,clean,7,Shallow tree (depth 3),0.501,0.5024639317224704
+feature_selection,500,clean,7,AdaBoost (stumps),0.507,0.5040011368913229
+feature_selection,500,clean,7,AdaBoost (depth-5 trees),0.499,0.48328289378873035
+feature_selection,500,clean,7,Deep tree (unlimited),0.531,0.5294831147619734
+feature_selection,500,clean,7,Random forest,0.497,0.4928964308017485
+feature_selection,500,clean,7,Neural network (MLP),0.522,0.5252598036860899
+feature_selection,1000,leaky,7,Logistic regression,0.565,0.6003963567210491
+feature_selection,1000,leaky,7,Shallow tree (depth 3),0.502,0.5270803723351016
+feature_selection,1000,leaky,7,AdaBoost (stumps),0.553,0.576230607546792
+feature_selection,1000,leaky,7,AdaBoost (depth-5 trees),0.544,0.5544309878891002
+feature_selection,1000,leaky,7,Deep tree (unlimited),0.513,0.5147532779501551
+feature_selection,1000,leaky,7,Random forest,0.54,0.5691802622360124
+feature_selection,1000,leaky,7,Neural network (MLP),0.522,0.5232469222300069
+feature_selection,1000,clean,7,Logistic regression,0.493,0.5004904413972575
+feature_selection,1000,clean,7,Shallow tree (depth 3),0.492,0.5004043639275347
+feature_selection,1000,clean,7,AdaBoost (stumps),0.514,0.5220338304474026
+feature_selection,1000,clean,7,AdaBoost (depth-5 trees),0.486,0.48420378340506454
+feature_selection,1000,clean,7,Deep tree (unlimited),0.487,0.48782904614152733
+feature_selection,1000,clean,7,Random forest,0.495,0.5080092082874588
+feature_selection,1000,clean,7,Neural network (MLP),0.5,0.5106555900310279
+feature_selection,2000,leaky,7,Logistic regression,0.597,0.6352738287205055
+feature_selection,2000,leaky,7,Shallow tree (depth 3),0.52,0.5256102977364665
+feature_selection,2000,leaky,7,AdaBoost (stumps),0.556,0.5907454015100893
+feature_selection,2000,leaky,7,AdaBoost (depth-5 trees),0.535,0.5500262084915513
+feature_selection,2000,leaky,7,Deep tree (unlimited),0.519,0.5195463330118959
+feature_selection,2000,leaky,7,Random forest,0.562,0.6020270567663923
+feature_selection,2000,leaky,7,Neural network (MLP),0.556,0.5498781605240097
+feature_selection,2000,clean,7,Logistic regression,0.509,0.5121099236152513
+feature_selection,2000,clean,7,Shallow tree (depth 3),0.526,0.5332767816772634
+feature_selection,2000,clean,7,AdaBoost (stumps),0.516,0.5107014672753972
+feature_selection,2000,clean,7,AdaBoost (depth-5 trees),0.505,0.5136024071799263
+feature_selection,2000,clean,7,Deep tree (unlimited),0.496,0.4962327794205322
+feature_selection,2000,clean,7,Random forest,0.507,0.50598794009259
+feature_selection,2000,clean,7,Neural network (MLP),0.505,0.4939280326825891
+feature_selection,20,leaky,8,Logistic regression,0.492,0.5144711538461538
+feature_selection,20,leaky,8,Shallow tree (depth 3),0.488,0.5024559294871794
+feature_selection,20,leaky,8,AdaBoost (stumps),0.516,0.5244050480769231
+feature_selection,20,leaky,8,AdaBoost (depth-5 trees),0.508,0.5171314102564103
+feature_selection,20,leaky,8,Deep tree (unlimited),0.492,0.49254807692307695
+feature_selection,20,leaky,8,Random forest,0.51,0.5398577724358974
+feature_selection,20,leaky,8,Neural network (MLP),0.528,0.5442027243589743
+feature_selection,20,clean,8,Logistic regression,0.492,0.5144711538461538
+feature_selection,20,clean,8,Shallow tree (depth 3),0.488,0.5024559294871794
+feature_selection,20,clean,8,AdaBoost (stumps),0.516,0.5244050480769231
+feature_selection,20,clean,8,AdaBoost (depth-5 trees),0.508,0.5171314102564103
+feature_selection,20,clean,8,Deep tree (unlimited),0.492,0.49254807692307695
+feature_selection,20,clean,8,Random forest,0.51,0.5398577724358974
+feature_selection,20,clean,8,Neural network (MLP),0.528,0.5442027243589743
+feature_selection,50,leaky,8,Logistic regression,0.506,0.5205076129931621
+feature_selection,50,leaky,8,Shallow tree (depth 3),0.507,0.5052295514723261
+feature_selection,50,leaky,8,AdaBoost (stumps),0.474,0.47440103509467674
+feature_selection,50,leaky,8,AdaBoost (depth-5 trees),0.512,0.5091351912161161
+feature_selection,50,leaky,8,Deep tree (unlimited),0.479,0.47866519253802486
+feature_selection,50,leaky,8,Random forest,0.501,0.5053096671593782
+feature_selection,50,leaky,8,Neural network (MLP),0.492,0.4877563201262623
+feature_selection,50,clean,8,Logistic regression,0.478,0.49006365191336293
+feature_selection,50,clean,8,Shallow tree (depth 3),0.501,0.5070642007058193
+feature_selection,50,clean,8,AdaBoost (stumps),0.486,0.49051630554520737
+feature_selection,50,clean,8,AdaBoost (depth-5 trees),0.506,0.5045365507793254
+feature_selection,50,clean,8,Deep tree (unlimited),0.49,0.48895805543204396
+feature_selection,50,clean,8,Random forest,0.495,0.5001101590696966
+feature_selection,50,clean,8,Neural network (MLP),0.528,0.5201911560293062
+feature_selection,100,leaky,8,Logistic regression,0.539,0.5574709883953581
+feature_selection,100,leaky,8,Shallow tree (depth 3),0.532,0.5234613845538215
+feature_selection,100,leaky,8,AdaBoost (stumps),0.524,0.5512104841936775
+feature_selection,100,leaky,8,AdaBoost (depth-5 trees),0.501,0.5115326130452181
+feature_selection,100,leaky,8,Deep tree (unlimited),0.509,0.508343337334934
+feature_selection,100,leaky,8,Random forest,0.531,0.5389955982392957
+feature_selection,100,leaky,8,Neural network (MLP),0.525,0.5451060424169668
+feature_selection,100,clean,8,Logistic regression,0.474,0.47306122448979593
+feature_selection,100,clean,8,Shallow tree (depth 3),0.512,0.5054901960784314
+feature_selection,100,clean,8,AdaBoost (stumps),0.485,0.5009123649459785
+feature_selection,100,clean,8,AdaBoost (depth-5 trees),0.504,0.5077791116446578
+feature_selection,100,clean,8,Deep tree (unlimited),0.506,0.5065226090436175
+feature_selection,100,clean,8,Random forest,0.515,0.5139495798319328
+feature_selection,100,clean,8,Neural network (MLP),0.479,0.49392557022809125
+feature_selection,200,leaky,8,Logistic regression,0.564,0.5893595144648351
+feature_selection,200,leaky,8,Shallow tree (depth 3),0.492,0.501582310132786
+feature_selection,200,leaky,8,AdaBoost (stumps),0.53,0.5572272165344407
+feature_selection,200,leaky,8,AdaBoost (depth-5 trees),0.538,0.5531964264995939
+feature_selection,200,leaky,8,Deep tree (unlimited),0.519,0.5188076863065161
+feature_selection,200,leaky,8,Random forest,0.541,0.5671271569227568
+feature_selection,200,leaky,8,Neural network (MLP),0.508,0.515917119755472
+feature_selection,200,clean,8,Logistic regression,0.512,0.5070113742293489
+feature_selection,200,clean,8,Shallow tree (depth 3),0.477,0.4795859988557757
+feature_selection,200,clean,8,AdaBoost (stumps),0.512,0.5175714440030246
+feature_selection,200,clean,8,AdaBoost (depth-5 trees),0.516,0.5080555788934631
+feature_selection,200,clean,8,Deep tree (unlimited),0.51,0.5099879576396973
+feature_selection,200,clean,8,Random forest,0.505,0.5027865461630481
+feature_selection,200,clean,8,Neural network (MLP),0.509,0.5057991366307797
+feature_selection,500,leaky,8,Logistic regression,0.596,0.6293486047246868
+feature_selection,500,leaky,8,Shallow tree (depth 3),0.541,0.5426106235417942
+feature_selection,500,leaky,8,AdaBoost (stumps),0.573,0.6075220406676832
+feature_selection,500,leaky,8,AdaBoost (depth-5 trees),0.558,0.5675747061577804
+feature_selection,500,leaky,8,Deep tree (unlimited),0.551,0.5503203550518452
+feature_selection,500,leaky,8,Random forest,0.566,0.5907239103726203
+feature_selection,500,leaky,8,Neural network (MLP),0.554,0.5631285542202425
+feature_selection,500,clean,8,Logistic regression,0.514,0.5175304847546213
+feature_selection,500,clean,8,Shallow tree (depth 3),0.498,0.503923899167197
+feature_selection,500,clean,8,AdaBoost (stumps),0.52,0.5300105250941456
+feature_selection,500,clean,8,AdaBoost (depth-5 trees),0.506,0.4904013542554596
+feature_selection,500,clean,8,Deep tree (unlimited),0.502,0.5023311282660807
+feature_selection,500,clean,8,Random forest,0.528,0.5289280011525579
+feature_selection,500,clean,8,Neural network (MLP),0.524,0.5152693903849462
+feature_selection,1000,leaky,8,Logistic regression,0.587,0.6225960282992716
+feature_selection,1000,leaky,8,Shallow tree (depth 3),0.521,0.5023763513866402
+feature_selection,1000,leaky,8,AdaBoost (stumps),0.563,0.5901506964336651
+feature_selection,1000,leaky,8,AdaBoost (depth-5 trees),0.554,0.5792431833064831
+feature_selection,1000,leaky,8,Deep tree (unlimited),0.514,0.5137298070394639
+feature_selection,1000,leaky,8,Random forest,0.579,0.5943750979265681
+feature_selection,1000,leaky,8,Neural network (MLP),0.553,0.5643703974512978
+feature_selection,1000,clean,8,Logistic regression,0.497,0.4872263580155156
+feature_selection,1000,clean,8,Shallow tree (depth 3),0.493,0.5006849837893866
+feature_selection,1000,clean,8,AdaBoost (stumps),0.505,0.4952633672276436
+feature_selection,1000,clean,8,AdaBoost (depth-5 trees),0.512,0.4898939781689038
+feature_selection,1000,clean,8,Deep tree (unlimited),0.521,0.519898678644174
+feature_selection,1000,clean,8,Random forest,0.489,0.4709213333279767
+feature_selection,1000,clean,8,Neural network (MLP),0.476,0.46861327944526354
+feature_selection,2000,leaky,8,Logistic regression,0.593,0.6259879097940322
+feature_selection,2000,leaky,8,Shallow tree (depth 3),0.53,0.5026686133265763
+feature_selection,2000,leaky,8,AdaBoost (stumps),0.55,0.5822202380234163
+feature_selection,2000,leaky,8,AdaBoost (depth-5 trees),0.534,0.541440930535613
+feature_selection,2000,leaky,8,Deep tree (unlimited),0.49,0.4901681608488081
+feature_selection,2000,leaky,8,Random forest,0.564,0.5970554757854009
+feature_selection,2000,leaky,8,Neural network (MLP),0.5,0.49756466410061495
+feature_selection,2000,clean,8,Logistic regression,0.521,0.5274322188303148
+feature_selection,2000,clean,8,Shallow tree (depth 3),0.515,0.4895005047640881
+feature_selection,2000,clean,8,AdaBoost (stumps),0.51,0.493335505226621
+feature_selection,2000,clean,8,AdaBoost (depth-5 trees),0.505,0.5185596325478319
+feature_selection,2000,clean,8,Deep tree (unlimited),0.478,0.4792926063121654
+feature_selection,2000,clean,8,Random forest,0.509,0.5039456061392185
+feature_selection,2000,clean,8,Neural network (MLP),0.492,0.48796006933970426
+feature_selection,20,leaky,9,Logistic regression,0.483,0.48316193264773055
+feature_selection,20,leaky,9,Shallow tree (depth 3),0.49,0.4847859391437566
+feature_selection,20,leaky,9,AdaBoost (stumps),0.478,0.4862839451357805
+feature_selection,20,leaky,9,AdaBoost (depth-5 trees),0.512,0.498381993527974
+feature_selection,20,leaky,9,Deep tree (unlimited),0.487,0.4869239476957908
+feature_selection,20,leaky,9,Random forest,0.513,0.5031960127840511
+feature_selection,20,leaky,9,Neural network (MLP),0.494,0.4879819519278077
+feature_selection,20,clean,9,Logistic regression,0.483,0.48316193264773055
+feature_selection,20,clean,9,Shallow tree (depth 3),0.49,0.4847859391437566
+feature_selection,20,clean,9,AdaBoost (stumps),0.478,0.4862839451357805
+feature_selection,20,clean,9,AdaBoost (depth-5 trees),0.512,0.498381993527974
+feature_selection,20,clean,9,Deep tree (unlimited),0.487,0.4869239476957908
+feature_selection,20,clean,9,Random forest,0.513,0.5031960127840511
+feature_selection,20,clean,9,Neural network (MLP),0.494,0.4879819519278077
+feature_selection,50,leaky,9,Logistic regression,0.526,0.5435545366891912
+feature_selection,50,leaky,9,Shallow tree (depth 3),0.491,0.4979696020420003
+feature_selection,50,leaky,9,AdaBoost (stumps),0.507,0.5114942528735632
+feature_selection,50,leaky,9,AdaBoost (depth-5 trees),0.495,0.5021544222667642
+feature_selection,50,leaky,9,Deep tree (unlimited),0.525,0.5247808570479814
+feature_selection,50,leaky,9,Random forest,0.494,0.50380674612224
+feature_selection,50,leaky,9,Neural network (MLP),0.49,0.48809566675068317
+feature_selection,50,clean,9,Logistic regression,0.506,0.5021824277558402
+feature_selection,50,clean,9,Shallow tree (depth 3),0.493,0.5004780937063664
+feature_selection,50,clean,9,AdaBoost (stumps),0.499,0.5136126680829443
+feature_selection,50,clean,9,AdaBoost (depth-5 trees),0.496,0.49497701549503703
+feature_selection,50,clean,9,Deep tree (unlimited),0.487,0.4871934899240251
+feature_selection,50,clean,9,Random forest,0.504,0.4984737008453657
+feature_selection,50,clean,9,Neural network (MLP),0.512,0.5147168845093637
+feature_selection,100,leaky,9,Logistic regression,0.537,0.5577907944433775
+feature_selection,100,leaky,9,Shallow tree (depth 3),0.495,0.5030467799756737
+feature_selection,100,leaky,9,AdaBoost (stumps),0.548,0.5572866653863389
+feature_selection,100,leaky,9,AdaBoost (depth-5 trees),0.52,0.531456052749504
+feature_selection,100,leaky,9,Deep tree (unlimited),0.515,0.5153719352154151
+feature_selection,100,leaky,9,Random forest,0.543,0.5551001056270404
+feature_selection,100,leaky,9,Neural network (MLP),0.5,0.5037009474425453
+feature_selection,100,clean,9,Logistic regression,0.52,0.5167042762947315
+feature_selection,100,clean,9,Shallow tree (depth 3),0.495,0.4857443505537417
+feature_selection,100,clean,9,AdaBoost (stumps),0.516,0.5102486236476538
+feature_selection,100,clean,9,AdaBoost (depth-5 trees),0.494,0.4952987964919019
+feature_selection,100,clean,9,Deep tree (unlimited),0.488,0.48767684527238975
+feature_selection,100,clean,9,Random forest,0.51,0.5035889187632033
+feature_selection,100,clean,9,Neural network (MLP),0.532,0.5347769028871391
+feature_selection,200,leaky,9,Logistic regression,0.553,0.5854387884764161
+feature_selection,200,leaky,9,Shallow tree (depth 3),0.517,0.4986150694870345
+feature_selection,200,leaky,9,AdaBoost (stumps),0.572,0.569360767383784
+feature_selection,200,leaky,9,AdaBoost (depth-5 trees),0.541,0.5507854620376718
+feature_selection,200,leaky,9,Deep tree (unlimited),0.507,0.5057241122214605
+feature_selection,200,leaky,9,Random forest,0.538,0.5472179131041284
+feature_selection,200,leaky,9,Neural network (MLP),0.524,0.5352686284177319
+feature_selection,200,clean,9,Logistic regression,0.512,0.5070930088066348
+feature_selection,200,clean,9,Shallow tree (depth 3),0.517,0.49484709645610103
+feature_selection,200,clean,9,AdaBoost (stumps),0.501,0.5244878162191197
+feature_selection,200,clean,9,AdaBoost (depth-5 trees),0.504,0.4968032356466283
+feature_selection,200,clean,9,Deep tree (unlimited),0.514,0.514260174529304
+feature_selection,200,clean,9,Random forest,0.508,0.515795423115312
+feature_selection,200,clean,9,Neural network (MLP),0.496,0.4950234696618044
+feature_selection,500,leaky,9,Logistic regression,0.598,0.6207584830339322
+feature_selection,500,leaky,9,Shallow tree (depth 3),0.521,0.5219780879123517
+feature_selection,500,leaky,9,AdaBoost (stumps),0.542,0.5685962743850975
+feature_selection,500,leaky,9,AdaBoost (depth-5 trees),0.538,0.5645102580410322
+feature_selection,500,leaky,9,Deep tree (unlimited),0.499,0.49907199628798515
+feature_selection,500,leaky,9,Random forest,0.577,0.6096064384257537
+feature_selection,500,leaky,9,Neural network (MLP),0.539,0.5580822323289293
+feature_selection,500,clean,9,Logistic regression,0.522,0.5250701002804011
+feature_selection,500,clean,9,Shallow tree (depth 3),0.506,0.5101900407601629
+feature_selection,500,clean,9,AdaBoost (stumps),0.498,0.5102900411601647
+feature_selection,500,clean,9,AdaBoost (depth-5 trees),0.515,0.5255701022804091
+feature_selection,500,clean,9,Deep tree (unlimited),0.507,0.5070200280801123
+feature_selection,500,clean,9,Random forest,0.504,0.5208420833683334
+feature_selection,500,clean,9,Neural network (MLP),0.516,0.5361621446485786
+feature_selection,1000,leaky,9,Logistic regression,0.584,0.6108544434177737
+feature_selection,1000,leaky,9,Shallow tree (depth 3),0.512,0.5175840703362814
+feature_selection,1000,leaky,9,AdaBoost (stumps),0.525,0.5581082324329297
+feature_selection,1000,leaky,9,AdaBoost (depth-5 trees),0.538,0.5526102104408417
+feature_selection,1000,leaky,9,Deep tree (unlimited),0.512,0.5119580478321913
+feature_selection,1000,leaky,9,Random forest,0.543,0.5696682786731149
+feature_selection,1000,leaky,9,Neural network (MLP),0.564,0.5957103828415314
+feature_selection,1000,clean,9,Logistic regression,0.484,0.4925059700238801
+feature_selection,1000,clean,9,Shallow tree (depth 3),0.504,0.4897339589358357
+feature_selection,1000,clean,9,AdaBoost (stumps),0.496,0.5068240272961092
+feature_selection,1000,clean,9,AdaBoost (depth-5 trees),0.503,0.49794599178396715
+feature_selection,1000,clean,9,Deep tree (unlimited),0.502,0.5020100080400322
+feature_selection,1000,clean,9,Random forest,0.49,0.4853059412237649
+feature_selection,1000,clean,9,Neural network (MLP),0.503,0.4948899795599182
+feature_selection,2000,leaky,9,Logistic regression,0.596,0.6254385859628486
+feature_selection,2000,leaky,9,Shallow tree (depth 3),0.51,0.5135346527919471
+feature_selection,2000,leaky,9,AdaBoost (stumps),0.573,0.6035983052678324
+feature_selection,2000,leaky,9,AdaBoost (depth-5 trees),0.569,0.5940244287880425
+feature_selection,2000,leaky,9,Deep tree (unlimited),0.493,0.4930266332201111
+feature_selection,2000,leaky,9,Random forest,0.593,0.617757080387756
+feature_selection,2000,leaky,9,Neural network (MLP),0.585,0.5955327244139852
+feature_selection,2000,clean,9,Logistic regression,0.511,0.5110081575988893
+feature_selection,2000,clean,9,Shallow tree (depth 3),0.511,0.5175094318486424
+feature_selection,2000,clean,9,AdaBoost (stumps),0.505,0.5064432628795243
+feature_selection,2000,clean,9,AdaBoost (depth-5 trees),0.484,0.49615724682037676
+feature_selection,2000,clean,9,Deep tree (unlimited),0.516,0.5161291613156178
+feature_selection,2000,clean,9,Random forest,0.506,0.5098039215686274
+feature_selection,2000,clean,9,Neural network (MLP),0.501,0.5069473616828899
+feature_selection,20,leaky,10,Logistic regression,0.499,0.49787186379928317
+feature_selection,20,leaky,10,Shallow tree (depth 3),0.486,0.48893929211469533
+feature_selection,20,leaky,10,AdaBoost (stumps),0.489,0.4957237263184844
+feature_selection,20,leaky,10,AdaBoost (depth-5 trees),0.5,0.48959533410138245
+feature_selection,20,leaky,10,Deep tree (unlimited),0.484,0.48383896569380436
+feature_selection,20,leaky,10,Random forest,0.49,0.5012040770609318
+feature_selection,20,leaky,10,Neural network (MLP),0.494,0.48035474270353307
+feature_selection,20,clean,10,Logistic regression,0.499,0.49787186379928317
+feature_selection,20,clean,10,Shallow tree (depth 3),0.486,0.48893929211469533
+feature_selection,20,clean,10,AdaBoost (stumps),0.489,0.4957237263184844
+feature_selection,20,clean,10,AdaBoost (depth-5 trees),0.5,0.48959533410138245
+feature_selection,20,clean,10,Deep tree (unlimited),0.484,0.48383896569380436
+feature_selection,20,clean,10,Random forest,0.49,0.5012040770609318
+feature_selection,20,clean,10,Neural network (MLP),0.494,0.48035474270353307
+feature_selection,50,leaky,10,Logistic regression,0.516,0.5401760141644535
+feature_selection,50,leaky,10,Shallow tree (depth 3),0.512,0.5097000068098334
+feature_selection,50,leaky,10,AdaBoost (stumps),0.522,0.5355873881885442
+feature_selection,50,leaky,10,AdaBoost (depth-5 trees),0.492,0.4981313015995097
+feature_selection,50,leaky,10,Deep tree (unlimited),0.482,0.482697014488922
+feature_selection,50,leaky,10,Random forest,0.503,0.5049010771554124
+feature_selection,50,leaky,10,Neural network (MLP),0.514,0.5016523860454496
+feature_selection,50,clean,10,Logistic regression,0.496,0.49038411466157134
+feature_selection,50,clean,10,Shallow tree (depth 3),0.501,0.4918081709989225
+feature_selection,50,clean,10,AdaBoost (stumps),0.5,0.5007030151538822
+feature_selection,50,clean,10,AdaBoost (depth-5 trees),0.465,0.45258553351038905
+feature_selection,50,clean,10,Deep tree (unlimited),0.495,0.4963627478078345
+feature_selection,50,clean,10,Random forest,0.507,0.5005147432893098
+feature_selection,50,clean,10,Neural network (MLP),0.451,0.4431599229287091
+feature_selection,100,leaky,10,Logistic regression,0.553,0.559255329796817
+feature_selection,100,leaky,10,Shallow tree (depth 3),0.505,0.5019017115403863
+feature_selection,100,leaky,10,AdaBoost (stumps),0.525,0.5309958963066761
+feature_selection,100,leaky,10,AdaBoost (depth-5 trees),0.522,0.535598038234411
+feature_selection,100,leaky,10,Deep tree (unlimited),0.514,0.5151236112501252
+feature_selection,100,leaky,10,Random forest,0.524,0.5443439095185667
+feature_selection,100,leaky,10,Neural network (MLP),0.516,0.5212611350215194
+feature_selection,100,clean,10,Logistic regression,0.511,0.5094384946451807
+feature_selection,100,clean,10,Shallow tree (depth 3),0.512,0.503298969072165
+feature_selection,100,clean,10,AdaBoost (stumps),0.493,0.5061775598038234
+feature_selection,100,clean,10,AdaBoost (depth-5 trees),0.509,0.5039215293764387
+feature_selection,100,clean,10,Deep tree (unlimited),0.509,0.5096086477830046
+feature_selection,100,clean,10,Random forest,0.506,0.5071484335902312
+feature_selection,100,clean,10,Neural network (MLP),0.512,0.5155960364327895
+feature_selection,200,leaky,10,Logistic regression,0.555,0.5714622905698421
+feature_selection,200,leaky,10,Shallow tree (depth 3),0.492,0.4990398617400905
+feature_selection,200,leaky,10,AdaBoost (stumps),0.509,0.5076350994543214
+feature_selection,200,leaky,10,AdaBoost (depth-5 trees),0.518,0.5195388135891568
+feature_selection,200,leaky,10,Deep tree (unlimited),0.496,0.4958794066345554
+feature_selection,200,leaky,10,Random forest,0.523,0.5199288697572452
+feature_selection,200,leaky,10,Neural network (MLP),0.501,0.5024123473780224
+feature_selection,200,clean,10,Logistic regression,0.496,0.504360627930422
+feature_selection,200,clean,10,Shallow tree (depth 3),0.506,0.5021543102206718
+feature_selection,200,clean,10,AdaBoost (stumps),0.494,0.49387511801699446
+feature_selection,200,clean,10,AdaBoost (depth-5 trees),0.496,0.49211086396441084
+feature_selection,200,clean,10,Deep tree (unlimited),0.484,0.4839016818421853
+feature_selection,200,clean,10,Random forest,0.492,0.4967595333728057
+feature_selection,200,clean,10,Neural network (MLP),0.503,0.5094613624361909
+feature_selection,500,leaky,10,Logistic regression,0.574,0.617152870013282
+feature_selection,500,leaky,10,Shallow tree (depth 3),0.531,0.5359491766814422
+feature_selection,500,leaky,10,AdaBoost (stumps),0.565,0.5851282584692195
+feature_selection,500,leaky,10,AdaBoost (depth-5 trees),0.536,0.5367972988110288
+feature_selection,500,leaky,10,Deep tree (unlimited),0.506,0.5060248675809317
+feature_selection,500,leaky,10,Random forest,0.552,0.5779212206557744
+feature_selection,500,leaky,10,Neural network (MLP),0.558,0.5597326014946152
+feature_selection,500,clean,10,Logistic regression,0.496,0.5020843001392201
+feature_selection,500,clean,10,Shallow tree (depth 3),0.495,0.4828855355171145
+feature_selection,500,clean,10,AdaBoost (stumps),0.491,0.49507529084188123
+feature_selection,500,clean,10,AdaBoost (depth-5 trees),0.49,0.48917044054343833
+feature_selection,500,clean,10,Deep tree (unlimited),0.48,0.4794930469987678
+feature_selection,500,clean,10,Random forest,0.489,0.48828031236498054
+feature_selection,500,clean,10,Neural network (MLP),0.498,0.5016642396505097
+feature_selection,1000,leaky,10,Logistic regression,0.567,0.6173742254721171
+feature_selection,1000,leaky,10,Shallow tree (depth 3),0.498,0.5008520306731044
+feature_selection,1000,leaky,10,AdaBoost (stumps),0.544,0.5657043653571528
+feature_selection,1000,leaky,10,AdaBoost (depth-5 trees),0.531,0.5447396106259825
+feature_selection,1000,leaky,10,Deep tree (unlimited),0.499,0.49879595665443954
+feature_selection,1000,leaky,10,Random forest,0.567,0.5739946638078971
+feature_selection,1000,leaky,10,Neural network (MLP),0.523,0.5357992887743959
+feature_selection,1000,clean,10,Logistic regression,0.488,0.4846414470920953
+feature_selection,1000,clean,10,Shallow tree (depth 3),0.493,0.49563784296234664
+feature_selection,1000,clean,10,AdaBoost (stumps),0.471,0.47044493601769666
+feature_selection,1000,clean,10,AdaBoost (depth-5 trees),0.506,0.5046781684140629
+feature_selection,1000,clean,10,Deep tree (unlimited),0.49,0.4901616458192495
+feature_selection,1000,clean,10,Random forest,0.488,0.48993763775495924
+feature_selection,1000,clean,10,Neural network (MLP),0.507,0.503334120028321
+feature_selection,2000,leaky,10,Logistic regression,0.564,0.6022776819965519
+feature_selection,2000,leaky,10,Shallow tree (depth 3),0.509,0.5149925397314303
+feature_selection,2000,leaky,10,AdaBoost (stumps),0.552,0.587273141833106
+feature_selection,2000,leaky,10,AdaBoost (depth-5 trees),0.544,0.540731466332788
+feature_selection,2000,leaky,10,Deep tree (unlimited),0.535,0.5347852522690817
+feature_selection,2000,leaky,10,Random forest,0.564,0.5846090459256533
+feature_selection,2000,leaky,10,Neural network (MLP),0.525,0.5495797848722553
+feature_selection,2000,clean,10,Logistic regression,0.496,0.4866055177986408
+feature_selection,2000,clean,10,Shallow tree (depth 3),0.5,0.5048921761183403
+feature_selection,2000,clean,10,AdaBoost (stumps),0.505,0.5110903992543732
+feature_selection,2000,clean,10,AdaBoost (depth-5 trees),0.485,0.5041381489733631
+feature_selection,2000,clean,10,Deep tree (unlimited),0.48,0.47990927673396244
+feature_selection,2000,clean,10,Random forest,0.517,0.5090323251637059
+feature_selection,2000,clean,10,Neural network (MLP),0.506,0.5049781792144518
+feature_selection,20,leaky,11,Logistic regression,0.475,0.48020192080768326
+feature_selection,20,leaky,11,Shallow tree (depth 3),0.502,0.5095740382961532
+feature_selection,20,leaky,11,AdaBoost (stumps),0.477,0.48131592526370104
+feature_selection,20,leaky,11,AdaBoost (depth-5 trees),0.475,0.47421789687158755
+feature_selection,20,leaky,11,Deep tree (unlimited),0.492,0.49202996811987243
+feature_selection,20,leaky,11,Random forest,0.477,0.49427597710390847
+feature_selection,20,leaky,11,Neural network (MLP),0.461,0.45623382493529974
+feature_selection,20,clean,11,Logistic regression,0.475,0.48020192080768326
+feature_selection,20,clean,11,Shallow tree (depth 3),0.502,0.5095740382961532
+feature_selection,20,clean,11,AdaBoost (stumps),0.477,0.48131592526370104
+feature_selection,20,clean,11,AdaBoost (depth-5 trees),0.475,0.47421789687158755
+feature_selection,20,clean,11,Deep tree (unlimited),0.492,0.49202996811987243
+feature_selection,20,clean,11,Random forest,0.477,0.49427597710390847
+feature_selection,20,clean,11,Neural network (MLP),0.461,0.45623382493529974
+feature_selection,50,leaky,11,Logistic regression,0.523,0.5493052631578947
+feature_selection,50,leaky,11,Shallow tree (depth 3),0.469,0.4638195488721804
+feature_selection,50,leaky,11,AdaBoost (stumps),0.496,0.4972872180451128
+feature_selection,50,leaky,11,AdaBoost (depth-5 trees),0.507,0.5071117794486216
+feature_selection,50,leaky,11,Deep tree (unlimited),0.507,0.5079197994987468
+feature_selection,50,leaky,11,Random forest,0.492,0.4979228070175439
+feature_selection,50,leaky,11,Neural network (MLP),0.514,0.5031418546365916
+feature_selection,50,clean,11,Logistic regression,0.506,0.4957794486215539
+feature_selection,50,clean,11,Shallow tree (depth 3),0.485,0.49188571428571426
+feature_selection,50,clean,11,AdaBoost (stumps),0.478,0.46590476190476193
+feature_selection,50,clean,11,AdaBoost (depth-5 trees),0.471,0.4685353383458647
+feature_selection,50,clean,11,Deep tree (unlimited),0.489,0.4893734335839599
+feature_selection,50,clean,11,Random forest,0.489,0.48220350877192986
+feature_selection,50,clean,11,Neural network (MLP),0.483,0.4789774436090226
+feature_selection,100,leaky,11,Logistic regression,0.559,0.5730237213492143
+feature_selection,100,leaky,11,Shallow tree (depth 3),0.505,0.5022780502452207
+feature_selection,100,leaky,11,AdaBoost (stumps),0.501,0.5287999199279351
+feature_selection,100,leaky,11,AdaBoost (depth-5 trees),0.488,0.4864858372535281
+feature_selection,100,leaky,11,Deep tree (unlimited),0.477,0.4778200380342308
+feature_selection,100,leaky,11,Random forest,0.509,0.5255910319287358
+feature_selection,100,leaky,11,Neural network (MLP),0.509,0.5156560904814333
+feature_selection,100,clean,11,Logistic regression,0.479,0.4882714442998698
+feature_selection,100,clean,11,Shallow tree (depth 3),0.5,0.5035431888699831
+feature_selection,100,clean,11,AdaBoost (stumps),0.499,0.4975618056250626
+feature_selection,100,clean,11,AdaBoost (depth-5 trees),0.504,0.5122450205184665
+feature_selection,100,clean,11,Deep tree (unlimited),0.512,0.5124612150935842
+feature_selection,100,clean,11,Random forest,0.504,0.5125673105795217
+feature_selection,100,clean,11,Neural network (MLP),0.495,0.4983485136622961
+feature_selection,200,leaky,11,Logistic regression,0.569,0.5868769620090973
+feature_selection,200,leaky,11,Shallow tree (depth 3),0.529,0.5300447658402203
+feature_selection,200,leaky,11,AdaBoost (stumps),0.538,0.5557270645140624
+feature_selection,200,leaky,11,AdaBoost (depth-5 trees),0.517,0.5474926324556346
+feature_selection,200,leaky,11,Deep tree (unlimited),0.503,0.5020741239028766
+feature_selection,200,leaky,11,Random forest,0.549,0.5576169998078032
+feature_selection,200,leaky,11,Neural network (MLP),0.533,0.5416146133640849
+feature_selection,200,clean,11,Logistic regression,0.498,0.4942941572169902
+feature_selection,200,clean,11,Shallow tree (depth 3),0.492,0.4880717855083606
+feature_selection,200,clean,11,AdaBoost (stumps),0.508,0.5025566179768083
+feature_selection,200,clean,11,AdaBoost (depth-5 trees),0.494,0.4899617208021014
+feature_selection,200,clean,11,Deep tree (unlimited),0.474,0.4739733487090781
+feature_selection,200,clean,11,Random forest,0.496,0.5021381895060543
+feature_selection,200,clean,11,Neural network (MLP),0.494,0.4914031968735986
+feature_selection,500,leaky,11,Logistic regression,0.564,0.6036017296622678
+feature_selection,500,leaky,11,Shallow tree (depth 3),0.508,0.5065362353044709
+feature_selection,500,leaky,11,AdaBoost (stumps),0.523,0.5382933785616282
+feature_selection,500,leaky,11,AdaBoost (depth-5 trees),0.509,0.5301390850070603
+feature_selection,500,leaky,11,Deep tree (unlimited),0.514,0.5140185046661679
+feature_selection,500,leaky,11,Random forest,0.547,0.5694364997139897
+feature_selection,500,leaky,11,Neural network (MLP),0.534,0.5556360028961043
+feature_selection,500,clean,11,Logistic regression,0.516,0.5095823449644187
+feature_selection,500,clean,11,Shallow tree (depth 3),0.498,0.5014660527779
+feature_selection,500,clean,11,AdaBoost (stumps),0.485,0.49432979587265136
+feature_selection,500,clean,11,AdaBoost (depth-5 trees),0.495,0.5019180690504859
+feature_selection,500,clean,11,Deep tree (unlimited),0.505,0.5049761791424491
+feature_selection,500,clean,11,Random forest,0.504,0.5072162597853522
+feature_selection,500,clean,11,Neural network (MLP),0.482,0.4955218387861964
+feature_selection,1000,leaky,11,Logistic regression,0.573,0.6221811134601832
+feature_selection,1000,leaky,11,Shallow tree (depth 3),0.503,0.5294561631110257
+feature_selection,1000,leaky,11,AdaBoost (stumps),0.545,0.5765163527452111
+feature_selection,1000,leaky,11,AdaBoost (depth-5 trees),0.536,0.5601415849830227
+feature_selection,1000,leaky,11,Deep tree (unlimited),0.522,0.5227272727272727
+feature_selection,1000,leaky,11,Random forest,0.571,0.595667963995131
+feature_selection,1000,leaky,11,Neural network (MLP),0.554,0.5688945480171695
+feature_selection,1000,clean,11,Logistic regression,0.506,0.504764879236338
+feature_selection,1000,clean,11,Shallow tree (depth 3),0.508,0.5004644756230381
+feature_selection,1000,clean,11,AdaBoost (stumps),0.495,0.5064085623678647
+feature_selection,1000,clean,11,AdaBoost (depth-5 trees),0.507,0.5102945416106093
+feature_selection,1000,clean,11,Deep tree (unlimited),0.476,0.4771285796655776
+feature_selection,1000,clean,11,Random forest,0.511,0.5077419277339996
+feature_selection,1000,clean,11,Neural network (MLP),0.493,0.490602376833878
+feature_selection,2000,leaky,11,Logistic regression,0.606,0.6371768866697873
+feature_selection,2000,leaky,11,Shallow tree (depth 3),0.524,0.5391436721597433
+feature_selection,2000,leaky,11,AdaBoost (stumps),0.573,0.6101655924561215
+feature_selection,2000,leaky,11,AdaBoost (depth-5 trees),0.586,0.6008297626334762
+feature_selection,2000,leaky,11,Deep tree (unlimited),0.549,0.5493456717516634
+feature_selection,2000,leaky,11,Random forest,0.603,0.6299234649991398
+feature_selection,2000,leaky,11,Neural network (MLP),0.545,0.5616060747906589
+feature_selection,2000,clean,11,Logistic regression,0.479,0.47334477557601284
+feature_selection,2000,clean,11,Shallow tree (depth 3),0.502,0.5108461258406648
+feature_selection,2000,clean,11,AdaBoost (stumps),0.484,0.4826105916759685
+feature_selection,2000,clean,11,AdaBoost (depth-5 trees),0.522,0.5177854859552473
+feature_selection,2000,clean,11,Deep tree (unlimited),0.495,0.4947749758952755
+feature_selection,2000,clean,11,Random forest,0.477,0.47735956247424494
+feature_selection,2000,clean,11,Neural network (MLP),0.475,0.468163760096979
+feature_selection,20,leaky,12,Logistic regression,0.513,0.5071318295739349
+feature_selection,20,leaky,12,Shallow tree (depth 3),0.466,0.4711919799498747
+feature_selection,20,leaky,12,AdaBoost (stumps),0.524,0.5237393483709274
+feature_selection,20,leaky,12,AdaBoost (depth-5 trees),0.518,0.5206696741854637
+feature_selection,20,leaky,12,Deep tree (unlimited),0.484,0.4850125313283208
+feature_selection,20,leaky,12,Random forest,0.517,0.540970426065163
+feature_selection,20,leaky,12,Neural network (MLP),0.496,0.4946165413533835
+feature_selection,20,clean,12,Logistic regression,0.513,0.5071318295739349
+feature_selection,20,clean,12,Shallow tree (depth 3),0.466,0.4711919799498747
+feature_selection,20,clean,12,AdaBoost (stumps),0.524,0.5237393483709274
+feature_selection,20,clean,12,AdaBoost (depth-5 trees),0.518,0.5206696741854637
+feature_selection,20,clean,12,Deep tree (unlimited),0.484,0.4850125313283208
+feature_selection,20,clean,12,Random forest,0.517,0.540970426065163
+feature_selection,20,clean,12,Neural network (MLP),0.496,0.4946165413533835
+feature_selection,50,leaky,12,Logistic regression,0.534,0.5457688291006286
+feature_selection,50,leaky,12,Shallow tree (depth 3),0.489,0.5195883466243063
+feature_selection,50,leaky,12,AdaBoost (stumps),0.523,0.5229974511741804
+feature_selection,50,leaky,12,AdaBoost (depth-5 trees),0.51,0.520860758885879
+feature_selection,50,leaky,12,Deep tree (unlimited),0.519,0.5192222280018726
+feature_selection,50,leaky,12,Random forest,0.519,0.5313281503207039
+feature_selection,50,leaky,12,Neural network (MLP),0.511,0.5228013876495985
+feature_selection,50,clean,12,Logistic regression,0.509,0.5031750287093019
+feature_selection,50,clean,12,Shallow tree (depth 3),0.494,0.5261804824763223
+feature_selection,50,clean,12,AdaBoost (stumps),0.5,0.4999099708305491
+feature_selection,50,clean,12,AdaBoost (depth-5 trees),0.501,0.5002060667656321
+feature_selection,50,clean,12,Deep tree (unlimited),0.514,0.5142386133107126
+feature_selection,50,clean,12,Random forest,0.493,0.4781189105270108
+feature_selection,50,clean,12,Neural network (MLP),0.497,0.5011143610529811
+feature_selection,100,leaky,12,Logistic regression,0.535,0.5674377110303883
+feature_selection,100,leaky,12,Shallow tree (depth 3),0.512,0.5036125202029093
+feature_selection,100,leaky,12,AdaBoost (stumps),0.549,0.543854315021363
+feature_selection,100,leaky,12,AdaBoost (depth-5 trees),0.498,0.5005200748907843
+feature_selection,100,leaky,12,Deep tree (unlimited),0.499,0.4995639372069579
+feature_selection,100,leaky,12,Random forest,0.523,0.5417260085452307
+feature_selection,100,leaky,12,Neural network (MLP),0.519,0.5323566593589477
+feature_selection,100,clean,12,Logistic regression,0.48,0.501740250596086
+feature_selection,100,clean,12,Shallow tree (depth 3),0.482,0.46529100190427425
+feature_selection,100,clean,12,AdaBoost (stumps),0.485,0.47562448992654943
+feature_selection,100,clean,12,AdaBoost (depth-5 trees),0.486,0.4773167336096398
+feature_selection,100,clean,12,Deep tree (unlimited),0.511,0.5117576931078075
+feature_selection,100,clean,12,Random forest,0.496,0.4953473300155222
+feature_selection,100,clean,12,Neural network (MLP),0.505,0.5077571170248516
+feature_selection,200,leaky,12,Logistic regression,0.559,0.5824539076913227
+feature_selection,200,leaky,12,Shallow tree (depth 3),0.495,0.4957919633102421
+feature_selection,200,leaky,12,AdaBoost (stumps),0.541,0.5446816259069389
+feature_selection,200,leaky,12,AdaBoost (depth-5 trees),0.532,0.5510146911104975
+feature_selection,200,leaky,12,Deep tree (unlimited),0.521,0.5210101689217581
+feature_selection,200,leaky,12,Random forest,0.537,0.5468066544207396
+feature_selection,200,leaky,12,Neural network (MLP),0.505,0.5107752152041588
+feature_selection,200,clean,12,Logistic regression,0.49,0.4868716458766043
+feature_selection,200,clean,12,Shallow tree (depth 3),0.531,0.5317293570087922
+feature_selection,200,clean,12,AdaBoost (stumps),0.493,0.4832999171599054
+feature_selection,200,clean,12,AdaBoost (depth-5 trees),0.496,0.49654832939142546
+feature_selection,200,clean,12,Deep tree (unlimited),0.521,0.5209221263091336
+feature_selection,200,clean,12,Random forest,0.474,0.4817311578804141
+feature_selection,200,clean,12,Neural network (MLP),0.522,0.5085021150236714
+feature_selection,500,leaky,12,Logistic regression,0.558,0.5837530151085439
+feature_selection,500,leaky,12,Shallow tree (depth 3),0.497,0.5103643731174322
+feature_selection,500,leaky,12,AdaBoost (stumps),0.53,0.5422895224228073
+feature_selection,500,leaky,12,AdaBoost (depth-5 trees),0.505,0.5207027452988308
+feature_selection,500,leaky,12,Deep tree (unlimited),0.507,0.5072402606493834
+feature_selection,500,leaky,12,Random forest,0.52,0.5344572404606566
+feature_selection,500,leaky,12,Neural network (MLP),0.516,0.5039821433571608
+feature_selection,500,clean,12,Logistic regression,0.503,0.4908736714521722
+feature_selection,500,clean,12,Shallow tree (depth 3),0.485,0.4963778696033057
+feature_selection,500,clean,12,AdaBoost (stumps),0.485,0.47042893544167597
+feature_selection,500,clean,12,AdaBoost (depth-5 trees),0.47,0.4581284926257345
+feature_selection,500,clean,12,Deep tree (unlimited),0.483,0.48322739618626265
+feature_selection,500,clean,12,Random forest,0.485,0.4711349608585909
+feature_selection,500,clean,12,Neural network (MLP),0.49,0.4787212339644227
+feature_selection,1000,leaky,12,Logistic regression,0.563,0.5962157245380852
+feature_selection,1000,leaky,12,Shallow tree (depth 3),0.521,0.5231909087630581
+feature_selection,1000,leaky,12,AdaBoost (stumps),0.545,0.5526248302004736
+feature_selection,1000,leaky,12,AdaBoost (depth-5 trees),0.544,0.5430419259573889
+feature_selection,1000,leaky,12,Deep tree (unlimited),0.516,0.5147239730885282
+feature_selection,1000,leaky,12,Random forest,0.566,0.5762545129608629
+feature_selection,1000,leaky,12,Neural network (MLP),0.519,0.5123437744180734
+feature_selection,1000,clean,12,Logistic regression,0.486,0.4908097884668555
+feature_selection,1000,clean,12,Shallow tree (depth 3),0.502,0.4971289354421199
+feature_selection,1000,clean,12,AdaBoost (stumps),0.501,0.49868768507647493
+feature_selection,1000,clean,12,AdaBoost (depth-5 trees),0.487,0.4770735577558814
+feature_selection,1000,clean,12,Deep tree (unlimited),0.503,0.5035101919786503
+feature_selection,1000,clean,12,Random forest,0.508,0.501805184345185
+feature_selection,1000,clean,12,Neural network (MLP),0.504,0.49763382606918605
+feature_selection,2000,leaky,12,Logistic regression,0.586,0.62651923530989
+feature_selection,2000,leaky,12,Shallow tree (depth 3),0.485,0.5004722285586223
+feature_selection,2000,leaky,12,AdaBoost (stumps),0.536,0.5636347992428336
+feature_selection,2000,leaky,12,AdaBoost (depth-5 trees),0.529,0.5495980054346303
+feature_selection,2000,leaky,12,Deep tree (unlimited),0.493,0.4934368234225365
+feature_selection,2000,leaky,12,Random forest,0.532,0.570496120122139
+feature_selection,2000,leaky,12,Neural network (MLP),0.531,0.5286758791254969
+feature_selection,2000,clean,12,Logistic regression,0.518,0.5114355347988426
+feature_selection,2000,clean,12,Shallow tree (depth 3),0.496,0.49279051060713386
+feature_selection,2000,clean,12,AdaBoost (stumps),0.514,0.5244938550258325
+feature_selection,2000,clean,12,AdaBoost (depth-5 trees),0.495,0.49651231195898815
+feature_selection,2000,clean,12,Deep tree (unlimited),0.483,0.48334393846621765
+feature_selection,2000,clean,12,Random forest,0.507,0.5117096674790599
+feature_selection,2000,clean,12,Neural network (MLP),0.493,0.49459138222899884
+feature_selection,20,leaky,13,Logistic regression,0.518,0.5199683335744483
+feature_selection,20,leaky,13,Shallow tree (depth 3),0.488,0.5062509041809327
+feature_selection,20,leaky,13,AdaBoost (stumps),0.497,0.5154835961485911
+feature_selection,20,leaky,13,AdaBoost (depth-5 trees),0.509,0.518248380511485
+feature_selection,20,leaky,13,Deep tree (unlimited),0.493,0.4924892703862661
+feature_selection,20,leaky,13,Random forest,0.521,0.535554403562071
+feature_selection,20,leaky,13,Neural network (MLP),0.502,0.49150069923325457
+feature_selection,20,clean,13,Logistic regression,0.518,0.5199683335744483
+feature_selection,20,clean,13,Shallow tree (depth 3),0.488,0.5062509041809327
+feature_selection,20,clean,13,AdaBoost (stumps),0.497,0.5154835961485911
+feature_selection,20,clean,13,AdaBoost (depth-5 trees),0.509,0.518248380511485
+feature_selection,20,clean,13,Deep tree (unlimited),0.493,0.4924892703862661
+feature_selection,20,clean,13,Random forest,0.521,0.535554403562071
+feature_selection,20,clean,13,Neural network (MLP),0.502,0.49150069923325457
+feature_selection,50,leaky,13,Logistic regression,0.557,0.5773525550717213
+feature_selection,50,leaky,13,Shallow tree (depth 3),0.497,0.4898161340932377
+feature_selection,50,leaky,13,AdaBoost (stumps),0.519,0.5393826844262295
+feature_selection,50,leaky,13,AdaBoost (depth-5 trees),0.513,0.5256147540983607
+feature_selection,50,leaky,13,Deep tree (unlimited),0.486,0.4865682633196721
+feature_selection,50,leaky,13,Random forest,0.542,0.5319504034323771
+feature_selection,50,leaky,13,Neural network (MLP),0.503,0.5152647925204918
+feature_selection,50,clean,13,Logistic regression,0.541,0.5478715740266393
+feature_selection,50,clean,13,Shallow tree (depth 3),0.497,0.4901883484887295
+feature_selection,50,clean,13,AdaBoost (stumps),0.522,0.5386742763831966
+feature_selection,50,clean,13,AdaBoost (depth-5 trees),0.5,0.5186427382172132
+feature_selection,50,clean,13,Deep tree (unlimited),0.509,0.5089811731557377
+feature_selection,50,clean,13,Random forest,0.528,0.5315321625256147
+feature_selection,50,clean,13,Neural network (MLP),0.503,0.5024133901127049
+feature_selection,100,leaky,13,Logistic regression,0.527,0.5481693524171755
+feature_selection,100,leaky,13,Shallow tree (depth 3),0.497,0.5103132819537584
+feature_selection,100,leaky,13,AdaBoost (stumps),0.516,0.5332018816935242
+feature_selection,100,leaky,13,AdaBoost (depth-5 trees),0.498,0.4928515664097688
+feature_selection,100,leaky,13,Deep tree (unlimited),0.504,0.5037934140726654
+feature_selection,100,leaky,13,Random forest,0.529,0.5386728055249725
+feature_selection,100,leaky,13,Neural network (MLP),0.522,0.5199479531578421
+feature_selection,100,clean,13,Logistic regression,0.474,0.47706535882294065
+feature_selection,100,clean,13,Shallow tree (depth 3),0.518,0.4965148633770393
+feature_selection,100,clean,13,AdaBoost (stumps),0.499,0.49041737563807425
+feature_selection,100,clean,13,AdaBoost (depth-5 trees),0.499,0.5097507756981283
+feature_selection,100,clean,13,Deep tree (unlimited),0.516,0.5167050345310781
+feature_selection,100,clean,13,Random forest,0.502,0.4918866980282254
+feature_selection,100,clean,13,Neural network (MLP),0.514,0.504550095085577
+feature_selection,200,leaky,13,Logistic regression,0.563,0.5741066854508196
+feature_selection,200,leaky,13,Shallow tree (depth 3),0.506,0.5127433401639344
+feature_selection,200,leaky,13,AdaBoost (stumps),0.541,0.544131419697746
+feature_selection,200,leaky,13,AdaBoost (depth-5 trees),0.532,0.5446937435963115
+feature_selection,200,leaky,13,Deep tree (unlimited),0.483,0.4835425204918032
+feature_selection,200,leaky,13,Random forest,0.521,0.540403272284836
+feature_selection,200,leaky,13,Neural network (MLP),0.516,0.5407634797643442
+feature_selection,200,clean,13,Logistic regression,0.49,0.47113137167008196
+feature_selection,200,clean,13,Shallow tree (depth 3),0.497,0.5091052446209017
+feature_selection,200,clean,13,AdaBoost (stumps),0.481,0.45768962922643447
+feature_selection,200,clean,13,AdaBoost (depth-5 trees),0.481,0.47520972079918034
+feature_selection,200,clean,13,Deep tree (unlimited),0.516,0.5162013319672132
+feature_selection,200,clean,13,Random forest,0.491,0.4839087314293033
+feature_selection,200,clean,13,Neural network (MLP),0.478,0.4847912397540983
+feature_selection,500,leaky,13,Logistic regression,0.57,0.5931343725374901
+feature_selection,500,leaky,13,Shallow tree (depth 3),0.509,0.5096560386241544
+feature_selection,500,leaky,13,AdaBoost (stumps),0.544,0.5607382429529718
+feature_selection,500,leaky,13,AdaBoost (depth-5 trees),0.554,0.5700902803611214
+feature_selection,500,leaky,13,Deep tree (unlimited),0.516,0.5160620642482571
+feature_selection,500,leaky,13,Random forest,0.541,0.5520962083848335
+feature_selection,500,leaky,13,Neural network (MLP),0.527,0.5387021548086192
+feature_selection,500,clean,13,Logistic regression,0.482,0.47524990099960396
+feature_selection,500,clean,13,Shallow tree (depth 3),0.501,0.4948979795919184
+feature_selection,500,clean,13,AdaBoost (stumps),0.485,0.4925919703678815
+feature_selection,500,clean,13,AdaBoost (depth-5 trees),0.507,0.5011380045520182
+feature_selection,500,clean,13,Deep tree (unlimited),0.492,0.4919859679438718
+feature_selection,500,clean,13,Random forest,0.495,0.4868859475437901
+feature_selection,500,clean,13,Neural network (MLP),0.495,0.5039140156560625
+feature_selection,1000,leaky,13,Logistic regression,0.588,0.6210558337436107
+feature_selection,1000,leaky,13,Shallow tree (depth 3),0.55,0.5502659798023464
+feature_selection,1000,leaky,13,AdaBoost (stumps),0.573,0.5956926882572618
+feature_selection,1000,leaky,13,AdaBoost (depth-5 trees),0.522,0.5564801806020869
+feature_selection,1000,leaky,13,Deep tree (unlimited),0.533,0.5330223230904091
+feature_selection,1000,leaky,13,Random forest,0.549,0.581493089328386
+feature_selection,1000,leaky,13,Neural network (MLP),0.555,0.5756131144653786
+feature_selection,1000,clean,13,Logistic regression,0.51,0.4988932518382427
+feature_selection,1000,clean,13,Shallow tree (depth 3),0.499,0.4843854445605229
+feature_selection,1000,clean,13,AdaBoost (stumps),0.521,0.5149340954485232
+feature_selection,1000,clean,13,AdaBoost (depth-5 trees),0.51,0.5157486460847532
+feature_selection,1000,clean,13,Deep tree (unlimited),0.488,0.48713330211222794
+feature_selection,1000,clean,13,Random forest,0.496,0.498304854081359
+feature_selection,1000,clean,13,Neural network (MLP),0.509,0.5058619626867762
+feature_selection,2000,leaky,13,Logistic regression,0.603,0.635979597959796
+feature_selection,2000,leaky,13,Shallow tree (depth 3),0.536,0.5345374537453745
+feature_selection,2000,leaky,13,AdaBoost (stumps),0.557,0.5881048104810481
+feature_selection,2000,leaky,13,AdaBoost (depth-5 trees),0.52,0.5464346434643464
+feature_selection,2000,leaky,13,Deep tree (unlimited),0.524,0.523952395239524
+feature_selection,2000,leaky,13,Random forest,0.562,0.5946014601460146
+feature_selection,2000,leaky,13,Neural network (MLP),0.538,0.5613201320132013
+feature_selection,2000,clean,13,Logistic regression,0.507,0.49267726772677267
+feature_selection,2000,clean,13,Shallow tree (depth 3),0.501,0.4951975197519751
+feature_selection,2000,clean,13,AdaBoost (stumps),0.492,0.5021822182218222
+feature_selection,2000,clean,13,AdaBoost (depth-5 trees),0.499,0.4829882988298829
+feature_selection,2000,clean,13,Deep tree (unlimited),0.487,0.48687868786878685
+feature_selection,2000,clean,13,Random forest,0.483,0.4879547954795479
+feature_selection,2000,clean,13,Neural network (MLP),0.478,0.4812121212121212
+feature_selection,20,leaky,14,Logistic regression,0.501,0.48975409836065575
+feature_selection,20,leaky,14,Shallow tree (depth 3),0.5,0.5044885854252049
+feature_selection,20,leaky,14,AdaBoost (stumps),0.478,0.4807889344262295
+feature_selection,20,leaky,14,AdaBoost (depth-5 trees),0.504,0.4981869556864754
+feature_selection,20,leaky,14,Deep tree (unlimited),0.497,0.49663806352459017
+feature_selection,20,leaky,14,Random forest,0.504,0.4919953893442623
+feature_selection,20,leaky,14,Neural network (MLP),0.489,0.4974345222848361
+feature_selection,20,clean,14,Logistic regression,0.501,0.48975409836065575
+feature_selection,20,clean,14,Shallow tree (depth 3),0.5,0.5044885854252049
+feature_selection,20,clean,14,AdaBoost (stumps),0.478,0.4807889344262295
+feature_selection,20,clean,14,AdaBoost (depth-5 trees),0.504,0.4981869556864754
+feature_selection,20,clean,14,Deep tree (unlimited),0.497,0.49663806352459017
+feature_selection,20,clean,14,Random forest,0.504,0.4919953893442623
+feature_selection,20,clean,14,Neural network (MLP),0.489,0.4974345222848361
+feature_selection,50,leaky,14,Logistic regression,0.512,0.5263345338135255
+feature_selection,50,leaky,14,Shallow tree (depth 3),0.525,0.5239895958383353
+feature_selection,50,leaky,14,AdaBoost (stumps),0.5,0.5038295318127252
+feature_selection,50,leaky,14,AdaBoost (depth-5 trees),0.509,0.501312525010004
+feature_selection,50,leaky,14,Deep tree (unlimited),0.502,0.5017607042817127
+feature_selection,50,leaky,14,Random forest,0.503,0.5150740296118448
+feature_selection,50,leaky,14,Neural network (MLP),0.496,0.49756302521008405
+feature_selection,50,clean,14,Logistic regression,0.497,0.49258903561424566
+feature_selection,50,clean,14,Shallow tree (depth 3),0.515,0.5048179271708684
+feature_selection,50,clean,14,AdaBoost (stumps),0.485,0.4795378151260504
+feature_selection,50,clean,14,AdaBoost (depth-5 trees),0.49,0.48852340936374544
+feature_selection,50,clean,14,Deep tree (unlimited),0.507,0.507422969187675
+feature_selection,50,clean,14,Random forest,0.493,0.4858403361344538
+feature_selection,50,clean,14,Neural network (MLP),0.482,0.48819127651060423
+feature_selection,100,leaky,14,Logistic regression,0.542,0.5637102548410193
+feature_selection,100,leaky,14,Shallow tree (depth 3),0.496,0.4714878859515438
+feature_selection,100,leaky,14,AdaBoost (stumps),0.497,0.5084900339601358
+feature_selection,100,leaky,14,AdaBoost (depth-5 trees),0.536,0.5500862003448014
+feature_selection,100,leaky,14,Deep tree (unlimited),0.535,0.53500014000056
+feature_selection,100,leaky,14,Random forest,0.545,0.5525602102408409
+feature_selection,100,leaky,14,Neural network (MLP),0.492,0.49754599018396073
+feature_selection,100,clean,14,Logistic regression,0.51,0.519622078488314
+feature_selection,100,clean,14,Shallow tree (depth 3),0.491,0.4856399425597703
+feature_selection,100,clean,14,AdaBoost (stumps),0.489,0.48187992751971004
+feature_selection,100,clean,14,AdaBoost (depth-5 trees),0.494,0.49724598898395594
+feature_selection,100,clean,14,Deep tree (unlimited),0.486,0.4859899439597759
+feature_selection,100,clean,14,Random forest,0.506,0.5102860411441646
+feature_selection,100,clean,14,Neural network (MLP),0.523,0.533694134776539
+feature_selection,200,leaky,14,Logistic regression,0.545,0.5828020762048831
+feature_selection,200,leaky,14,Shallow tree (depth 3),0.492,0.5088822990327317
+feature_selection,200,leaky,14,AdaBoost (stumps),0.525,0.5333201269414396
+feature_selection,200,leaky,14,AdaBoost (depth-5 trees),0.54,0.5412619707938642
+feature_selection,200,leaky,14,Deep tree (unlimited),0.519,0.5185689873898967
+feature_selection,200,leaky,14,Random forest,0.529,0.5520631985881166
+feature_selection,200,leaky,14,Neural network (MLP),0.516,0.5310970509726707
+feature_selection,200,clean,14,Logistic regression,0.497,0.5003901888514041
+feature_selection,200,clean,14,Shallow tree (depth 3),0.497,0.48905470247599836
+feature_selection,200,clean,14,AdaBoost (stumps),0.485,0.47940203058280206
+feature_selection,200,clean,14,AdaBoost (depth-5 trees),0.468,0.47935200637108366
+feature_selection,200,clean,14,Deep tree (unlimited),0.484,0.4844104546600555
+feature_selection,200,clean,14,Random forest,0.516,0.507639697613645
+feature_selection,200,clean,14,Neural network (MLP),0.483,0.49324673141800635
+feature_selection,500,leaky,14,Logistic regression,0.576,0.596808
+feature_selection,500,leaky,14,Shallow tree (depth 3),0.486,0.5034860000000001
+feature_selection,500,leaky,14,AdaBoost (stumps),0.549,0.563538
+feature_selection,500,leaky,14,AdaBoost (depth-5 trees),0.524,0.5397
+feature_selection,500,leaky,14,Deep tree (unlimited),0.498,0.498
+feature_selection,500,leaky,14,Random forest,0.536,0.559984
+feature_selection,500,leaky,14,Neural network (MLP),0.525,0.531608
+feature_selection,500,clean,14,Logistic regression,0.499,0.506784
+feature_selection,500,clean,14,Shallow tree (depth 3),0.492,0.478074
+feature_selection,500,clean,14,AdaBoost (stumps),0.505,0.493818
+feature_selection,500,clean,14,AdaBoost (depth-5 trees),0.487,0.501584
+feature_selection,500,clean,14,Deep tree (unlimited),0.508,0.508
+feature_selection,500,clean,14,Random forest,0.5,0.504954
+feature_selection,500,clean,14,Neural network (MLP),0.505,0.508228
+feature_selection,1000,leaky,14,Logistic regression,0.568,0.5952868194658449
+feature_selection,1000,leaky,14,Shallow tree (depth 3),0.492,0.5292617648947098
+feature_selection,1000,leaky,14,AdaBoost (stumps),0.543,0.5762972682331793
+feature_selection,1000,leaky,14,AdaBoost (depth-5 trees),0.522,0.5281282100667695
+feature_selection,1000,leaky,14,Deep tree (unlimited),0.517,0.5150873138161274
+feature_selection,1000,leaky,14,Random forest,0.545,0.5706776450950181
+feature_selection,1000,leaky,14,Neural network (MLP),0.534,0.5606822996918335
+feature_selection,1000,clean,14,Logistic regression,0.511,0.5144011620441706
+feature_selection,1000,clean,14,Shallow tree (depth 3),0.486,0.49884437596302006
+feature_selection,1000,clean,14,AdaBoost (stumps),0.5,0.5019200211864407
+feature_selection,1000,clean,14,AdaBoost (depth-5 trees),0.501,0.5102120249101181
+feature_selection,1000,clean,14,Deep tree (unlimited),0.494,0.49566640986132504
+feature_selection,1000,clean,14,Random forest,0.501,0.5072527446070878
+feature_selection,1000,clean,14,Neural network (MLP),0.523,0.5058864599383667
+feature_selection,2000,leaky,14,Logistic regression,0.601,0.6285780572489159
+feature_selection,2000,leaky,14,Shallow tree (depth 3),0.498,0.49817997087953414
+feature_selection,2000,leaky,14,AdaBoost (stumps),0.552,0.5794852717643482
+feature_selection,2000,leaky,14,AdaBoost (depth-5 trees),0.544,0.5480287684602954
+feature_selection,2000,leaky,14,Deep tree (unlimited),0.518,0.517992287876606
+feature_selection,2000,leaky,14,Random forest,0.56,0.5887474199587193
+feature_selection,2000,leaky,14,Neural network (MLP),0.544,0.5627210035360566
+feature_selection,2000,clean,14,Logistic regression,0.521,0.530640490247844
+feature_selection,2000,clean,14,Shallow tree (depth 3),0.513,0.5132622121953951
+feature_selection,2000,clean,14,AdaBoost (stumps),0.514,0.516148258372134
+feature_selection,2000,clean,14,AdaBoost (depth-5 trees),0.475,0.4993519896318341
+feature_selection,2000,clean,14,Deep tree (unlimited),0.492,0.49193587097393554
+feature_selection,2000,clean,14,Random forest,0.511,0.5296024736395782
+feature_selection,2000,clean,14,Neural network (MLP),0.514,0.5167922686762988
+feature_selection,20,leaky,15,Logistic regression,0.494,0.4887044333397399
+feature_selection,20,leaky,15,Shallow tree (depth 3),0.509,0.5008268466910116
+feature_selection,20,leaky,15,AdaBoost (stumps),0.479,0.4852989461208277
+feature_selection,20,leaky,15,AdaBoost (depth-5 trees),0.5,0.4895693189826382
+feature_selection,20,leaky,15,Deep tree (unlimited),0.49,0.49005381510666923
+feature_selection,20,leaky,15,Random forest,0.507,0.4993713562688193
+feature_selection,20,leaky,15,Neural network (MLP),0.495,0.4996476391825229
+feature_selection,20,clean,15,Logistic regression,0.494,0.4887044333397399
+feature_selection,20,clean,15,Shallow tree (depth 3),0.509,0.5008268466910116
+feature_selection,20,clean,15,AdaBoost (stumps),0.479,0.4852989461208277
+feature_selection,20,clean,15,AdaBoost (depth-5 trees),0.5,0.4895693189826382
+feature_selection,20,clean,15,Deep tree (unlimited),0.49,0.49005381510666923
+feature_selection,20,clean,15,Random forest,0.507,0.4993713562688193
+feature_selection,20,clean,15,Neural network (MLP),0.495,0.4996476391825229
+feature_selection,50,leaky,15,Logistic regression,0.544,0.5413701370137014
+feature_selection,50,leaky,15,Shallow tree (depth 3),0.502,0.5071087108710871
+feature_selection,50,leaky,15,AdaBoost (stumps),0.526,0.5231323132313231
+feature_selection,50,leaky,15,AdaBoost (depth-5 trees),0.511,0.5118351835183518
+feature_selection,50,leaky,15,Deep tree (unlimited),0.512,0.511891189118912
+feature_selection,50,leaky,15,Random forest,0.528,0.5275767576757676
+feature_selection,50,leaky,15,Neural network (MLP),0.521,0.5433543354335434
+feature_selection,50,clean,15,Logistic regression,0.498,0.5121672167216722
+feature_selection,50,clean,15,Shallow tree (depth 3),0.503,0.5072827282728273
+feature_selection,50,clean,15,AdaBoost (stumps),0.517,0.5083068306830684
+feature_selection,50,clean,15,AdaBoost (depth-5 trees),0.516,0.51998399839984
+feature_selection,50,clean,15,Deep tree (unlimited),0.496,0.4958695869586959
+feature_selection,50,clean,15,Random forest,0.509,0.5148154815481549
+feature_selection,50,clean,15,Neural network (MLP),0.517,0.5110511051105111
+feature_selection,100,leaky,15,Logistic regression,0.544,0.563182139188495
+feature_selection,100,leaky,15,Shallow tree (depth 3),0.509,0.5108098998459168
+feature_selection,100,leaky,15,AdaBoost (stumps),0.526,0.5338641981253209
+feature_selection,100,leaky,15,AdaBoost (depth-5 trees),0.497,0.5046826848998459
+feature_selection,100,leaky,15,Deep tree (unlimited),0.514,0.5150552131484335
+feature_selection,100,leaky,15,Random forest,0.509,0.5142767719568566
+feature_selection,100,leaky,15,Neural network (MLP),0.507,0.5089600988700564
+feature_selection,100,clean,15,Logistic regression,0.491,0.4875730290190036
+feature_selection,100,clean,15,Shallow tree (depth 3),0.498,0.49110811504879304
+feature_selection,100,clean,15,AdaBoost (stumps),0.482,0.48599207113507964
+feature_selection,100,clean,15,AdaBoost (depth-5 trees),0.483,0.4833277157164869
+feature_selection,100,clean,15,Deep tree (unlimited),0.475,0.47733692860811505
+feature_selection,100,clean,15,Random forest,0.486,0.4788095467385722
+feature_selection,100,clean,15,Neural network (MLP),0.467,0.4677508667180277
+feature_selection,200,leaky,15,Logistic regression,0.553,0.5737796183854275
+feature_selection,200,leaky,15,Shallow tree (depth 3),0.509,0.5045719252150788
+feature_selection,200,leaky,15,AdaBoost (stumps),0.543,0.5552516060814816
+feature_selection,200,leaky,15,AdaBoost (depth-5 trees),0.502,0.4965034684951698
+feature_selection,200,leaky,15,Deep tree (unlimited),0.513,0.5142064115093161
+feature_selection,200,leaky,15,Random forest,0.517,0.5339179576731443
+feature_selection,200,leaky,15,Neural network (MLP),0.538,0.5258895528605072
+feature_selection,200,clean,15,Logistic regression,0.498,0.4987103285858473
+feature_selection,200,clean,15,Shallow tree (depth 3),0.486,0.4980014098271359
+feature_selection,200,clean,15,AdaBoost (stumps),0.498,0.4848703920280684
+feature_selection,200,clean,15,AdaBoost (depth-5 trees),0.506,0.4999279065669107
+feature_selection,200,clean,15,Deep tree (unlimited),0.522,0.5223890161649497
+feature_selection,200,clean,15,Random forest,0.498,0.4871914000544706
+feature_selection,200,clean,15,Neural network (MLP),0.528,0.5282005479100915
+feature_selection,500,leaky,15,Logistic regression,0.583,0.6150775077507751
+feature_selection,500,leaky,15,Shallow tree (depth 3),0.513,0.5106210621062107
+feature_selection,500,leaky,15,AdaBoost (stumps),0.547,0.566044604460446
+feature_selection,500,leaky,15,AdaBoost (depth-5 trees),0.537,0.5454945494549455
+feature_selection,500,leaky,15,Deep tree (unlimited),0.494,0.4938293829382938
+feature_selection,500,leaky,15,Random forest,0.554,0.5697149714971497
+feature_selection,500,leaky,15,Neural network (MLP),0.523,0.5471347134713471
+feature_selection,500,clean,15,Logistic regression,0.506,0.4888848884888489
+feature_selection,500,clean,15,Shallow tree (depth 3),0.495,0.49916191619161915
+feature_selection,500,clean,15,AdaBoost (stumps),0.512,0.4865066506650665
+feature_selection,500,clean,15,AdaBoost (depth-5 trees),0.516,0.5171037103710371
+feature_selection,500,clean,15,Deep tree (unlimited),0.496,0.4957495749574957
+feature_selection,500,clean,15,Random forest,0.496,0.4938853885388539
+feature_selection,500,clean,15,Neural network (MLP),0.496,0.5018861886188619
+feature_selection,1000,leaky,15,Logistic regression,0.591,0.6317308924338523
+feature_selection,1000,leaky,15,Shallow tree (depth 3),0.535,0.5395504997117048
+feature_selection,1000,leaky,15,AdaBoost (stumps),0.566,0.6037982894483952
+feature_selection,1000,leaky,15,AdaBoost (depth-5 trees),0.57,0.5927469729002499
+feature_selection,1000,leaky,15,Deep tree (unlimited),0.534,0.5346114421167275
+feature_selection,1000,leaky,15,Random forest,0.572,0.6006871035940803
+feature_selection,1000,leaky,15,Neural network (MLP),0.552,0.5557891280671408
+feature_selection,1000,clean,15,Logistic regression,0.502,0.509177397655199
+feature_selection,1000,clean,15,Shallow tree (depth 3),0.511,0.5096458773784355
+feature_selection,1000,clean,15,AdaBoost (stumps),0.508,0.5172516657056826
+feature_selection,1000,clean,15,AdaBoost (depth-5 trees),0.491,0.5077799666858864
+feature_selection,1000,clean,15,Deep tree (unlimited),0.516,0.5159523351912358
+feature_selection,1000,clean,15,Random forest,0.492,0.5094556826190019
+feature_selection,1000,clean,15,Neural network (MLP),0.513,0.5205770709206227
+feature_selection,2000,leaky,15,Logistic regression,0.58,0.61500246000984
+feature_selection,2000,leaky,15,Shallow tree (depth 3),0.533,0.5222540890163561
+feature_selection,2000,leaky,15,AdaBoost (stumps),0.561,0.573936295745183
+feature_selection,2000,leaky,15,AdaBoost (depth-5 trees),0.523,0.5338381353525414
+feature_selection,2000,leaky,15,Deep tree (unlimited),0.525,0.5250441001764007
+feature_selection,2000,leaky,15,Random forest,0.532,0.5668082672330691
+feature_selection,2000,leaky,15,Neural network (MLP),0.486,0.48602594410377636
+feature_selection,2000,clean,15,Logistic regression,0.478,0.4887699550798203
+feature_selection,2000,clean,15,Shallow tree (depth 3),0.524,0.5124760499041996
+feature_selection,2000,clean,15,AdaBoost (stumps),0.493,0.4802119208476834
+feature_selection,2000,clean,15,AdaBoost (depth-5 trees),0.506,0.4907059628238513
+feature_selection,2000,clean,15,Deep tree (unlimited),0.521,0.5210080840323362
+feature_selection,2000,clean,15,Random forest,0.507,0.4959299837199349
+feature_selection,2000,clean,15,Neural network (MLP),0.502,0.5069060276241105
+feature_selection,20,leaky,16,Logistic regression,0.468,0.46962605606758834
+feature_selection,20,leaky,16,Shallow tree (depth 3),0.514,0.506930443548387
+feature_selection,20,leaky,16,AdaBoost (stumps),0.487,0.4712961629544291
+feature_selection,20,leaky,16,AdaBoost (depth-5 trees),0.495,0.4946036546338966
+feature_selection,20,leaky,16,Deep tree (unlimited),0.468,0.4680459549411163
+feature_selection,20,leaky,16,Random forest,0.472,0.4741483454941116
+feature_selection,20,leaky,16,Neural network (MLP),0.518,0.5031322004608295
+feature_selection,20,clean,16,Logistic regression,0.468,0.46962605606758834
+feature_selection,20,clean,16,Shallow tree (depth 3),0.514,0.506930443548387
+feature_selection,20,clean,16,AdaBoost (stumps),0.487,0.4712961629544291
+feature_selection,20,clean,16,AdaBoost (depth-5 trees),0.495,0.4946036546338966
+feature_selection,20,clean,16,Deep tree (unlimited),0.468,0.4680459549411163
+feature_selection,20,clean,16,Random forest,0.472,0.4741483454941116
+feature_selection,20,clean,16,Neural network (MLP),0.518,0.5031322004608295
+feature_selection,50,leaky,16,Logistic regression,0.518,0.5350142409114182
+feature_selection,50,leaky,16,Shallow tree (depth 3),0.521,0.5219714061699949
+feature_selection,50,leaky,16,AdaBoost (stumps),0.53,0.5318060355862775
+feature_selection,50,leaky,16,AdaBoost (depth-5 trees),0.501,0.5042082693292371
+feature_selection,50,leaky,16,Deep tree (unlimited),0.513,0.5135048643113159
+feature_selection,50,leaky,16,Random forest,0.51,0.51730710765489
+feature_selection,50,leaky,16,Neural network (MLP),0.488,0.4894313236047107
+feature_selection,50,clean,16,Logistic regression,0.516,0.5223294290834612
+feature_selection,50,clean,16,Shallow tree (depth 3),0.502,0.5046362967229903
+feature_selection,50,clean,16,AdaBoost (stumps),0.516,0.5201692908346134
+feature_selection,50,clean,16,AdaBoost (depth-5 trees),0.491,0.4933675755248337
+feature_selection,50,clean,16,Deep tree (unlimited),0.498,0.4981118791602662
+feature_selection,50,clean,16,Random forest,0.49,0.5062403993855606
+feature_selection,50,clean,16,Neural network (MLP),0.506,0.49621975806451607
+feature_selection,100,leaky,16,Logistic regression,0.524,0.5362097319531528
+feature_selection,100,leaky,16,Shallow tree (depth 3),0.488,0.485227213617212
+feature_selection,100,leaky,16,AdaBoost (stumps),0.518,0.5147007630472273
+feature_selection,100,leaky,16,AdaBoost (depth-5 trees),0.502,0.512678107706897
+feature_selection,100,leaky,16,Deep tree (unlimited),0.525,0.5256563126452971
+feature_selection,100,leaky,16,Random forest,0.503,0.5177077373068875
+feature_selection,100,leaky,16,Neural network (MLP),0.496,0.4926956333852168
+feature_selection,100,clean,16,Logistic regression,0.457,0.4654027905041233
+feature_selection,100,clean,16,Shallow tree (depth 3),0.485,0.4803696397632833
+feature_selection,100,clean,16,AdaBoost (stumps),0.488,0.4839047851503887
+feature_selection,100,clean,16,AdaBoost (depth-5 trees),0.478,0.48174408508356703
+feature_selection,100,clean,16,Deep tree (unlimited),0.488,0.48862631492603603
+feature_selection,100,clean,16,Random forest,0.484,0.48750195063200474
+feature_selection,100,clean,16,Neural network (MLP),0.516,0.5134023423589243
+feature_selection,200,leaky,16,Logistic regression,0.548,0.5720651530424486
+feature_selection,200,leaky,16,Shallow tree (depth 3),0.543,0.551144818317093
+feature_selection,200,leaky,16,AdaBoost (stumps),0.541,0.5504288068609098
+feature_selection,200,leaky,16,AdaBoost (depth-5 trees),0.544,0.5588689419030705
+feature_selection,200,leaky,16,Deep tree (unlimited),0.511,0.5108841741467863
+feature_selection,200,leaky,16,Random forest,0.532,0.5628050048800781
+feature_selection,200,leaky,16,Neural network (MLP),0.523,0.5251284020544329
+feature_selection,200,clean,16,Logistic regression,0.485,0.4718115489847837
+feature_selection,200,clean,16,Shallow tree (depth 3),0.507,0.5047640762252197
+feature_selection,200,clean,16,AdaBoost (stumps),0.494,0.49487791804668874
+feature_selection,200,clean,16,AdaBoost (depth-5 trees),0.506,0.48426374821997153
+feature_selection,200,clean,16,Deep tree (unlimited),0.504,0.5039520632330117
+feature_selection,200,clean,16,Random forest,0.5,0.49133986143778297
+feature_selection,200,clean,16,Neural network (MLP),0.508,0.499003984063745
+feature_selection,500,leaky,16,Logistic regression,0.549,0.5807036213214702
+feature_selection,500,leaky,16,Shallow tree (depth 3),0.498,0.49241490774671554
+feature_selection,500,leaky,16,AdaBoost (stumps),0.541,0.5528916163927606
+feature_selection,500,leaky,16,AdaBoost (depth-5 trees),0.533,0.5430662015330208
+feature_selection,500,leaky,16,Deep tree (unlimited),0.515,0.5148461378438495
+feature_selection,500,leaky,16,Random forest,0.549,0.5636871709526171
+feature_selection,500,leaky,16,Neural network (MLP),0.523,0.5281280504392633
+feature_selection,500,clean,16,Logistic regression,0.502,0.5000520074890784
+feature_selection,500,clean,16,Shallow tree (depth 3),0.492,0.48141732409466964
+feature_selection,500,clean,16,AdaBoost (stumps),0.487,0.4876282184634587
+feature_selection,500,clean,16,AdaBoost (depth-5 trees),0.509,0.4981997407626698
+feature_selection,500,clean,16,Deep tree (unlimited),0.522,0.5218111408042758
+feature_selection,500,clean,16,Random forest,0.5,0.49292298090925085
+feature_selection,500,clean,16,Neural network (MLP),0.503,0.4997039573698613
+feature_selection,1000,leaky,16,Logistic regression,0.609,0.6358002201981783
+feature_selection,1000,leaky,16,Shallow tree (depth 3),0.523,0.536701030927835
+feature_selection,1000,leaky,16,AdaBoost (stumps),0.555,0.5830227204484036
+feature_selection,1000,leaky,16,AdaBoost (depth-5 trees),0.53,0.5478010209188269
+feature_selection,1000,leaky,16,Deep tree (unlimited),0.532,0.5309778800920829
+feature_selection,1000,leaky,16,Random forest,0.573,0.5942508257431688
+feature_selection,1000,leaky,16,Neural network (MLP),0.529,0.5303052747472725
+feature_selection,1000,clean,16,Logistic regression,0.506,0.5150435391852667
+feature_selection,1000,clean,16,Shallow tree (depth 3),0.523,0.5142848563707337
+feature_selection,1000,clean,16,AdaBoost (stumps),0.507,0.5039535582023822
+feature_selection,1000,clean,16,AdaBoost (depth-5 trees),0.503,0.5064437994194775
+feature_selection,1000,clean,16,Deep tree (unlimited),0.504,0.5051746571914723
+feature_selection,1000,clean,16,Random forest,0.511,0.5109538584726253
+feature_selection,1000,clean,16,Neural network (MLP),0.495,0.49665498949054154
+feature_selection,2000,leaky,16,Logistic regression,0.571,0.6207060706070607
+feature_selection,2000,leaky,16,Shallow tree (depth 3),0.549,0.5604900490049005
+feature_selection,2000,leaky,16,AdaBoost (stumps),0.567,0.6056165616561655
+feature_selection,2000,leaky,16,AdaBoost (depth-5 trees),0.553,0.5707650765076508
+feature_selection,2000,leaky,16,Deep tree (unlimited),0.526,0.525952595259526
+feature_selection,2000,leaky,16,Random forest,0.582,0.6014881488148814
+feature_selection,2000,leaky,16,Neural network (MLP),0.54,0.5709090909090909
+feature_selection,2000,clean,16,Logistic regression,0.491,0.4931773177317732
+feature_selection,2000,clean,16,Shallow tree (depth 3),0.499,0.5041504150415042
+feature_selection,2000,clean,16,AdaBoost (stumps),0.504,0.5115631563156315
+feature_selection,2000,clean,16,AdaBoost (depth-5 trees),0.528,0.5416381638163816
+feature_selection,2000,clean,16,Deep tree (unlimited),0.513,0.5127612761276128
+feature_selection,2000,clean,16,Random forest,0.508,0.5014921492149216
+feature_selection,2000,clean,16,Neural network (MLP),0.493,0.49928192819281925
+feature_selection,20,leaky,17,Logistic regression,0.492,0.49838190294621826
+feature_selection,20,leaky,17,Shallow tree (depth 3),0.512,0.513261186497701
+feature_selection,20,leaky,17,AdaBoost (stumps),0.515,0.5173524888255179
+feature_selection,20,leaky,17,AdaBoost (depth-5 trees),0.509,0.5079222672583669
+feature_selection,20,leaky,17,Deep tree (unlimited),0.497,0.49775308800205065
+feature_selection,20,leaky,17,Random forest,0.509,0.5110363030487511
+feature_selection,20,leaky,17,Neural network (MLP),0.516,0.5163011262596324
+feature_selection,20,clean,17,Logistic regression,0.492,0.49838190294621826
+feature_selection,20,clean,17,Shallow tree (depth 3),0.512,0.513261186497701
+feature_selection,20,clean,17,AdaBoost (stumps),0.515,0.5173524888255179
+feature_selection,20,clean,17,AdaBoost (depth-5 trees),0.509,0.5079222672583669
+feature_selection,20,clean,17,Deep tree (unlimited),0.497,0.49775308800205065
+feature_selection,20,clean,17,Random forest,0.509,0.5110363030487511
+feature_selection,20,clean,17,Neural network (MLP),0.516,0.5163011262596324
+feature_selection,50,leaky,17,Logistic regression,0.521,0.5284221136884548
+feature_selection,50,leaky,17,Shallow tree (depth 3),0.511,0.50500202000808
+feature_selection,50,leaky,17,AdaBoost (stumps),0.501,0.5193240772963092
+feature_selection,50,leaky,17,AdaBoost (depth-5 trees),0.488,0.4811979247916991
+feature_selection,50,leaky,17,Deep tree (unlimited),0.504,0.5040220160880644
+feature_selection,50,leaky,17,Random forest,0.502,0.5103600414401658
+feature_selection,50,leaky,17,Neural network (MLP),0.492,0.49970999883999534
+feature_selection,50,clean,17,Logistic regression,0.494,0.4787219148876596
+feature_selection,50,clean,17,Shallow tree (depth 3),0.53,0.5245460981843927
+feature_selection,50,clean,17,AdaBoost (stumps),0.495,0.495247980991924
+feature_selection,50,clean,17,AdaBoost (depth-5 trees),0.492,0.5048940195760783
+feature_selection,50,clean,17,Deep tree (unlimited),0.512,0.5120060480241921
+feature_selection,50,clean,17,Random forest,0.525,0.5159800639202556
+feature_selection,50,clean,17,Neural network (MLP),0.506,0.5088300353201413
+feature_selection,100,leaky,17,Logistic regression,0.538,0.5766985393042475
+feature_selection,100,leaky,17,Shallow tree (depth 3),0.489,0.5132655839579731
+feature_selection,100,leaky,17,AdaBoost (stumps),0.541,0.5456987955666603
+feature_selection,100,leaky,17,AdaBoost (depth-5 trees),0.517,0.539120058940355
+feature_selection,100,leaky,17,Deep tree (unlimited),0.514,0.5142065475046448
+feature_selection,100,leaky,17,Random forest,0.521,0.5578292171183291
+feature_selection,100,leaky,17,Neural network (MLP),0.509,0.5328736626305337
+feature_selection,100,clean,17,Logistic regression,0.511,0.518575020821321
+feature_selection,100,clean,17,Shallow tree (depth 3),0.491,0.49463650778397084
+feature_selection,100,clean,17,AdaBoost (stumps),0.499,0.49772767313729255
+feature_selection,100,clean,17,AdaBoost (depth-5 trees),0.497,0.5015015375744762
+feature_selection,100,clean,17,Deep tree (unlimited),0.493,0.49494682554936253
+feature_selection,100,clean,17,Random forest,0.517,0.5036317188801331
+feature_selection,100,clean,17,Neural network (MLP),0.53,0.5317164776731373
+feature_selection,200,leaky,17,Logistic regression,0.559,0.5956946896101765
+feature_selection,200,leaky,17,Shallow tree (depth 3),0.516,0.5055717665141636
+feature_selection,200,leaky,17,AdaBoost (stumps),0.557,0.5628765045170535
+feature_selection,200,leaky,17,AdaBoost (depth-5 trees),0.508,0.5070147419655687
+feature_selection,200,leaky,17,Deep tree (unlimited),0.498,0.49807669984909797
+feature_selection,200,leaky,17,Random forest,0.533,0.5386361180157787
+feature_selection,200,leaky,17,Neural network (MLP),0.512,0.5240222390335867
+feature_selection,200,clean,17,Logistic regression,0.503,0.5087719298245614
+feature_selection,200,clean,17,Shallow tree (depth 3),0.476,0.4774047255945019
+feature_selection,200,clean,17,AdaBoost (stumps),0.513,0.5167733387770133
+feature_selection,200,clean,17,AdaBoost (depth-5 trees),0.479,0.4880219028062971
+feature_selection,200,clean,17,Deep tree (unlimited),0.489,0.4895649459034307
+feature_selection,200,clean,17,Random forest,0.494,0.49629749710804505
+feature_selection,200,clean,17,Neural network (MLP),0.488,0.48930677137745116
+feature_selection,500,leaky,17,Logistic regression,0.578,0.6002881152460985
+feature_selection,500,leaky,17,Shallow tree (depth 3),0.5,0.5038755502200881
+feature_selection,500,leaky,17,AdaBoost (stumps),0.572,0.5892937174869948
+feature_selection,500,leaky,17,AdaBoost (depth-5 trees),0.55,0.5686394557823129
+feature_selection,500,leaky,17,Deep tree (unlimited),0.507,0.5066226490596238
+feature_selection,500,leaky,17,Random forest,0.567,0.5701180472188876
+feature_selection,500,leaky,17,Neural network (MLP),0.549,0.5737294917967187
+feature_selection,500,clean,17,Logistic regression,0.541,0.5419607843137255
+feature_selection,500,clean,17,Shallow tree (depth 3),0.506,0.5008363345338136
+feature_selection,500,clean,17,AdaBoost (stumps),0.524,0.5253841536614645
+feature_selection,500,clean,17,AdaBoost (depth-5 trees),0.504,0.5336814725890356
+feature_selection,500,clean,17,Deep tree (unlimited),0.491,0.49081632653061225
+feature_selection,500,clean,17,Random forest,0.524,0.5311604641856744
+feature_selection,500,clean,17,Neural network (MLP),0.519,0.5266306522609044
+feature_selection,1000,leaky,17,Logistic regression,0.598,0.6396712534861295
+feature_selection,1000,leaky,17,Shallow tree (depth 3),0.541,0.5300537374109211
+feature_selection,1000,leaky,17,AdaBoost (stumps),0.564,0.5979797454375217
+feature_selection,1000,leaky,17,AdaBoost (depth-5 trees),0.547,0.5677079373717084
+feature_selection,1000,leaky,17,Deep tree (unlimited),0.515,0.515473013256295
+feature_selection,1000,leaky,17,Random forest,0.564,0.6158075216370104
+feature_selection,1000,leaky,17,Neural network (MLP),0.554,0.5796438045926879
+feature_selection,1000,clean,17,Logistic regression,0.518,0.5066201449269563
+feature_selection,1000,clean,17,Shallow tree (depth 3),0.525,0.5273568636238142
+feature_selection,1000,clean,17,AdaBoost (stumps),0.5,0.5037312089116873
+feature_selection,1000,clean,17,AdaBoost (depth-5 trees),0.495,0.49210744281147095
+feature_selection,1000,clean,17,Deep tree (unlimited),0.498,0.4983774743016737
+feature_selection,1000,clean,17,Random forest,0.502,0.48996074728211947
+feature_selection,1000,clean,17,Neural network (MLP),0.524,0.5223932554147545
+feature_selection,2000,leaky,17,Logistic regression,0.583,0.6115381383568276
+feature_selection,2000,leaky,17,Shallow tree (depth 3),0.504,0.5003701199188537
+feature_selection,2000,leaky,17,AdaBoost (stumps),0.541,0.5776311524934079
+feature_selection,2000,leaky,17,AdaBoost (depth-5 trees),0.532,0.5325165353574558
+feature_selection,2000,leaky,17,Deep tree (unlimited),0.512,0.5117338017517675
+feature_selection,2000,leaky,17,Random forest,0.551,0.5776991745325486
+feature_selection,2000,leaky,17,Neural network (MLP),0.526,0.5277349861355078
+feature_selection,2000,clean,17,Logistic regression,0.509,0.49654888183771545
+feature_selection,2000,clean,17,Shallow tree (depth 3),0.498,0.5029409528687294
+feature_selection,2000,clean,17,AdaBoost (stumps),0.491,0.47957138112748526
+feature_selection,2000,clean,17,AdaBoost (depth-5 trees),0.51,0.49467627511313667
+feature_selection,2000,clean,17,Deep tree (unlimited),0.495,0.49543051948831424
+feature_selection,2000,clean,17,Random forest,0.483,0.47931329750839274
+feature_selection,2000,clean,17,Neural network (MLP),0.501,0.5159151565107094
+feature_selection,20,leaky,18,Logistic regression,0.502,0.503129617838221
+feature_selection,20,leaky,18,Shallow tree (depth 3),0.49,0.4982319561412993
+feature_selection,20,leaky,18,AdaBoost (stumps),0.521,0.5107764575849681
+feature_selection,20,leaky,18,AdaBoost (depth-5 trees),0.513,0.5219153341262499
+feature_selection,20,leaky,18,Deep tree (unlimited),0.483,0.4816187512764756
+feature_selection,20,leaky,18,Random forest,0.517,0.504058691847776
+feature_selection,20,leaky,18,Neural network (MLP),0.505,0.5098774182955497
+feature_selection,20,clean,18,Logistic regression,0.502,0.503129617838221
+feature_selection,20,clean,18,Shallow tree (depth 3),0.49,0.4982319561412993
+feature_selection,20,clean,18,AdaBoost (stumps),0.521,0.5107764575849681
+feature_selection,20,clean,18,AdaBoost (depth-5 trees),0.513,0.5219153341262499
+feature_selection,20,clean,18,Deep tree (unlimited),0.483,0.4816187512764756
+feature_selection,20,clean,18,Random forest,0.517,0.504058691847776
+feature_selection,20,clean,18,Neural network (MLP),0.505,0.5098774182955497
+feature_selection,50,leaky,18,Logistic regression,0.516,0.5217370319871617
+feature_selection,50,leaky,18,Shallow tree (depth 3),0.506,0.5017817569007886
+feature_selection,50,leaky,18,AdaBoost (stumps),0.512,0.516065977291649
+feature_selection,50,leaky,18,AdaBoost (depth-5 trees),0.5,0.5025077323423065
+feature_selection,50,leaky,18,Deep tree (unlimited),0.507,0.5073361728827057
+feature_selection,50,leaky,18,Random forest,0.518,0.5168402170284477
+feature_selection,50,leaky,18,Neural network (MLP),0.509,0.5211819925914307
+feature_selection,50,clean,18,Logistic regression,0.482,0.4761594491435098
+feature_selection,50,clean,18,Shallow tree (depth 3),0.483,0.512574859932993
+feature_selection,50,clean,18,AdaBoost (stumps),0.478,0.4648977802446196
+feature_selection,50,clean,18,AdaBoost (depth-5 trees),0.519,0.5340122510869522
+feature_selection,50,clean,18,Deep tree (unlimited),0.498,0.49880746970409967
+feature_selection,50,clean,18,Random forest,0.494,0.49847565267404303
+feature_selection,50,clean,18,Neural network (MLP),0.512,0.49983710800342684
+feature_selection,100,leaky,18,Logistic regression,0.548,0.5739439861346269
+feature_selection,100,leaky,18,Shallow tree (depth 3),0.515,0.49842893796206234
+feature_selection,100,leaky,18,AdaBoost (stumps),0.559,0.5576029395871609
+feature_selection,100,leaky,18,AdaBoost (depth-5 trees),0.517,0.5352298153551801
+feature_selection,100,leaky,18,Deep tree (unlimited),0.524,0.5231056193987135
+feature_selection,100,leaky,18,Random forest,0.518,0.5258034431275542
+feature_selection,100,leaky,18,Neural network (MLP),0.511,0.5165291737214357
+feature_selection,100,clean,18,Logistic regression,0.497,0.4930933310918181
+feature_selection,100,clean,18,Shallow tree (depth 3),0.509,0.5022555247347207
+feature_selection,100,clean,18,AdaBoost (stumps),0.491,0.49397192502131443
+feature_selection,100,clean,18,AdaBoost (depth-5 trees),0.476,0.47947212315525295
+feature_selection,100,clean,18,Deep tree (unlimited),0.501,0.5003242191721604
+feature_selection,100,clean,18,Random forest,0.506,0.5008765925765819
+feature_selection,100,clean,18,Neural network (MLP),0.502,0.4847997246138389
+feature_selection,200,leaky,18,Logistic regression,0.548,0.5834000865121197
+feature_selection,200,leaky,18,Shallow tree (depth 3),0.497,0.5091879075281566
+feature_selection,200,leaky,18,AdaBoost (stumps),0.547,0.5537056024607891
+feature_selection,200,leaky,18,AdaBoost (depth-5 trees),0.51,0.5211994745189766
+feature_selection,200,leaky,18,Deep tree (unlimited),0.526,0.526322113459043
+feature_selection,200,leaky,18,Random forest,0.531,0.5591126099424855
+feature_selection,200,leaky,18,Neural network (MLP),0.509,0.5275036447235617
+feature_selection,200,clean,18,Logistic regression,0.535,0.5438408176997389
+feature_selection,200,clean,18,Shallow tree (depth 3),0.497,0.5091879075281566
+feature_selection,200,clean,18,AdaBoost (stumps),0.516,0.5337297137089668
+feature_selection,200,clean,18,AdaBoost (depth-5 trees),0.513,0.5123760393469937
+feature_selection,200,clean,18,Deep tree (unlimited),0.529,0.5294341466540636
+feature_selection,200,clean,18,Random forest,0.528,0.5447840401159904
+feature_selection,200,clean,18,Neural network (MLP),0.518,0.5142424582258608
+feature_selection,500,leaky,18,Logistic regression,0.559,0.5844573513176211
+feature_selection,500,leaky,18,Shallow tree (depth 3),0.499,0.5108301732827725
+feature_selection,500,leaky,18,AdaBoost (stumps),0.542,0.5658350533608538
+feature_selection,500,leaky,18,AdaBoost (depth-5 trees),0.521,0.5260604169666714
+feature_selection,500,leaky,18,Deep tree (unlimited),0.502,0.5017920286724588
+feature_selection,500,leaky,18,Random forest,0.54,0.5548488775820414
+feature_selection,500,leaky,18,Neural network (MLP),0.529,0.541472663562617
+feature_selection,500,clean,18,Logistic regression,0.478,0.49078785260564173
+feature_selection,500,clean,18,Shallow tree (depth 3),0.504,0.5003540056640906
+feature_selection,500,clean,18,AdaBoost (stumps),0.48,0.48417174674794805
+feature_selection,500,clean,18,AdaBoost (depth-5 trees),0.481,0.4854877678042848
+feature_selection,500,clean,18,Deep tree (unlimited),0.499,0.4989079825277204
+feature_selection,500,clean,18,Random forest,0.473,0.4791916670666731
+feature_selection,500,clean,18,Neural network (MLP),0.489,0.48012368197891164
+feature_selection,1000,leaky,18,Logistic regression,0.579,0.6107498829620797
+feature_selection,1000,leaky,18,Shallow tree (depth 3),0.515,0.5188981229918493
+feature_selection,1000,leaky,18,AdaBoost (stumps),0.557,0.5869981874127217
+feature_selection,1000,leaky,18,AdaBoost (depth-5 trees),0.536,0.5438201977440691
+feature_selection,1000,leaky,18,Deep tree (unlimited),0.506,0.5066321488162164
+feature_selection,1000,leaky,18,Random forest,0.552,0.5623802111884251
+feature_selection,1000,leaky,18,Neural network (MLP),0.524,0.5405911515330968
+feature_selection,1000,clean,18,Logistic regression,0.496,0.503179030005722
+feature_selection,1000,clean,18,Shallow tree (depth 3),0.513,0.5205426558204859
+feature_selection,1000,clean,18,AdaBoost (stumps),0.503,0.5197043842204875
+feature_selection,1000,clean,18,AdaBoost (depth-5 trees),0.519,0.5235936443407665
+feature_selection,1000,clean,18,Deep tree (unlimited),0.523,0.5235836410997162
+feature_selection,1000,clean,18,Random forest,0.496,0.5010743480887808
+feature_selection,1000,clean,18,Neural network (MLP),0.513,0.5026828692496369
+feature_selection,2000,leaky,18,Logistic regression,0.606,0.6467492396880813
+feature_selection,2000,leaky,18,Shallow tree (depth 3),0.531,0.5433869937447522
+feature_selection,2000,leaky,18,AdaBoost (stumps),0.578,0.582752469758267
+feature_selection,2000,leaky,18,AdaBoost (depth-5 trees),0.508,0.5094391167927492
+feature_selection,2000,leaky,18,Deep tree (unlimited),0.515,0.5117511881756933
+feature_selection,2000,leaky,18,Random forest,0.566,0.6006906082897099
+feature_selection,2000,leaky,18,Neural network (MLP),0.53,0.5450743438417748
+feature_selection,2000,clean,18,Logistic regression,0.499,0.4996082937274769
+feature_selection,2000,clean,18,Shallow tree (depth 3),0.481,0.4733920959700455
+feature_selection,2000,clean,18,AdaBoost (stumps),0.512,0.5112992193997051
+feature_selection,2000,clean,18,AdaBoost (depth-5 trees),0.527,0.530486800502991
+feature_selection,2000,clean,18,Deep tree (unlimited),0.475,0.47303453844948595
+feature_selection,2000,clean,18,Random forest,0.519,0.5022939926319047
+feature_selection,2000,clean,18,Neural network (MLP),0.517,0.5082820767262194
+feature_selection,20,leaky,19,Logistic regression,0.474,0.47155278310172494
+feature_selection,20,leaky,19,Shallow tree (depth 3),0.501,0.49727311648974265
+feature_selection,20,leaky,19,AdaBoost (stumps),0.516,0.5145227053565355
+feature_selection,20,leaky,19,AdaBoost (depth-5 trees),0.498,0.49211544540431096
+feature_selection,20,leaky,19,Deep tree (unlimited),0.481,0.48171407536041677
+feature_selection,20,leaky,19,Random forest,0.492,0.4815560241518252
+feature_selection,20,leaky,19,Neural network (MLP),0.481,0.4729332303666388
+feature_selection,20,clean,19,Logistic regression,0.474,0.47155278310172494
+feature_selection,20,clean,19,Shallow tree (depth 3),0.501,0.49727311648974265
+feature_selection,20,clean,19,AdaBoost (stumps),0.516,0.5145227053565355
+feature_selection,20,clean,19,AdaBoost (depth-5 trees),0.498,0.49211544540431096
+feature_selection,20,clean,19,Deep tree (unlimited),0.481,0.48171407536041677
+feature_selection,20,clean,19,Random forest,0.492,0.4815560241518252
+feature_selection,20,clean,19,Neural network (MLP),0.481,0.4729332303666388
+feature_selection,50,leaky,19,Logistic regression,0.543,0.5434223422342234
+feature_selection,50,leaky,19,Shallow tree (depth 3),0.516,0.5110611061106112
+feature_selection,50,leaky,19,AdaBoost (stumps),0.529,0.5218061806180618
+feature_selection,50,leaky,19,AdaBoost (depth-5 trees),0.525,0.5252805280528052
+feature_selection,50,leaky,19,Deep tree (unlimited),0.512,0.5128712871287129
+feature_selection,50,leaky,19,Random forest,0.534,0.5397699769976999
+feature_selection,50,leaky,19,Neural network (MLP),0.503,0.512951295129513
+feature_selection,50,clean,19,Logistic regression,0.494,0.4937173717371737
+feature_selection,50,clean,19,Shallow tree (depth 3),0.517,0.5300810081008099
+feature_selection,50,clean,19,AdaBoost (stumps),0.528,0.5331233123312331
+feature_selection,50,clean,19,AdaBoost (depth-5 trees),0.521,0.5306650665066508
+feature_selection,50,clean,19,Deep tree (unlimited),0.521,0.5212221222122212
+feature_selection,50,clean,19,Random forest,0.515,0.5156855685568557
+feature_selection,50,clean,19,Neural network (MLP),0.49,0.4897729772977298
+feature_selection,100,leaky,19,Logistic regression,0.554,0.5577922702988882
+feature_selection,100,leaky,19,Shallow tree (depth 3),0.49,0.4969818388923649
+feature_selection,100,leaky,19,AdaBoost (stumps),0.51,0.5095137251127048
+feature_selection,100,leaky,19,AdaBoost (depth-5 trees),0.509,0.5067462418379298
+feature_selection,100,leaky,19,Deep tree (unlimited),0.507,0.5076968121801351
+feature_selection,100,leaky,19,Random forest,0.52,0.5356844908632944
+feature_selection,100,leaky,19,Neural network (MLP),0.528,0.5492852673629494
+feature_selection,100,clean,19,Logistic regression,0.506,0.4982031412940591
+feature_selection,100,clean,19,Shallow tree (depth 3),0.495,0.4933620509858658
+feature_selection,100,clean,19,AdaBoost (stumps),0.495,0.49228112817057323
+feature_selection,100,clean,19,AdaBoost (depth-5 trees),0.506,0.48782307359099003
+feature_selection,100,clean,19,Deep tree (unlimited),0.5,0.5010428197846978
+feature_selection,100,clean,19,Random forest,0.504,0.48310030321990666
+feature_selection,100,clean,19,Neural network (MLP),0.482,0.48724952270940625
+feature_selection,200,leaky,19,Logistic regression,0.578,0.6096914995339087
+feature_selection,200,leaky,19,Shallow tree (depth 3),0.499,0.5058771519217766
+feature_selection,200,leaky,19,AdaBoost (stumps),0.54,0.5439786198094826
+feature_selection,200,leaky,19,AdaBoost (depth-5 trees),0.502,0.504106804933767
+feature_selection,200,leaky,19,Deep tree (unlimited),0.531,0.5310060771911295
+feature_selection,200,leaky,19,Random forest,0.552,0.5686414537249301
+feature_selection,200,leaky,19,Neural network (MLP),0.525,0.5338846413897124
+feature_selection,200,clean,19,Logistic regression,0.476,0.47900188436933633
+feature_selection,200,clean,19,Shallow tree (depth 3),0.492,0.4905581493972819
+feature_selection,200,clean,19,AdaBoost (stumps),0.467,0.4543990622161944
+feature_selection,200,clean,19,AdaBoost (depth-5 trees),0.486,0.4843149257254421
+feature_selection,200,clean,19,Deep tree (unlimited),0.492,0.49212445639345315
+feature_selection,200,clean,19,Random forest,0.472,0.4815063752495489
+feature_selection,200,clean,19,Neural network (MLP),0.47,0.4748490704178019
+feature_selection,500,leaky,19,Logistic regression,0.556,0.5886339165275726
+feature_selection,500,leaky,19,Shallow tree (depth 3),0.529,0.5212183436002737
+feature_selection,500,leaky,19,AdaBoost (stumps),0.531,0.554216650455708
+feature_selection,500,leaky,19,AdaBoost (depth-5 trees),0.541,0.5495755130468196
+feature_selection,500,leaky,19,Deep tree (unlimited),0.53,0.5304105575368949
+feature_selection,500,leaky,19,Random forest,0.531,0.557947172288467
+feature_selection,500,leaky,19,Neural network (MLP),0.539,0.5442679251173793
+feature_selection,500,clean,19,Logistic regression,0.487,0.49378579920025933
+feature_selection,500,clean,19,Shallow tree (depth 3),0.497,0.48722936705212727
+feature_selection,500,clean,19,AdaBoost (stumps),0.497,0.4945102889553338
+feature_selection,500,clean,19,AdaBoost (depth-5 trees),0.492,0.5032441930745184
+feature_selection,500,clean,19,Deep tree (unlimited),0.49,0.4911119917063934
+feature_selection,500,clean,19,Random forest,0.503,0.5133310117639523
+feature_selection,500,clean,19,Neural network (MLP),0.52,0.5060981223306955
+feature_selection,1000,leaky,19,Logistic regression,0.582,0.6101696949811739
+feature_selection,1000,leaky,19,Shallow tree (depth 3),0.505,0.5103413505975936
+feature_selection,1000,leaky,19,AdaBoost (stumps),0.542,0.577349061095795
+feature_selection,1000,leaky,19,AdaBoost (depth-5 trees),0.554,0.5538954621297301
+feature_selection,1000,leaky,19,Deep tree (unlimited),0.509,0.5084267302606045
+feature_selection,1000,leaky,19,Random forest,0.547,0.5563542587798447
+feature_selection,1000,leaky,19,Neural network (MLP),0.518,0.5438522081154293
+feature_selection,1000,clean,19,Logistic regression,0.516,0.5016265269947463
+feature_selection,1000,clean,19,Shallow tree (depth 3),0.52,0.52495008382716
+feature_selection,1000,clean,19,AdaBoost (stumps),0.498,0.49177933650502764
+feature_selection,1000,clean,19,AdaBoost (depth-5 trees),0.5,0.5169915052477003
+feature_selection,1000,clean,19,Deep tree (unlimited),0.475,0.47430767568692256
+feature_selection,1000,clean,19,Random forest,0.478,0.48560933742532575
+feature_selection,1000,clean,19,Neural network (MLP),0.496,0.500094030465871
+feature_selection,2000,leaky,19,Logistic regression,0.606,0.6434069430935313
+feature_selection,2000,leaky,19,Shallow tree (depth 3),0.518,0.5200555575569085
+feature_selection,2000,leaky,19,AdaBoost (stumps),0.572,0.5842529549975783
+feature_selection,2000,leaky,19,AdaBoost (depth-5 trees),0.522,0.5334285977320669
+feature_selection,2000,leaky,19,Deep tree (unlimited),0.529,0.5295920041948357
+feature_selection,2000,leaky,19,Random forest,0.563,0.5922283463621408
+feature_selection,2000,leaky,19,Neural network (MLP),0.556,0.5864964716148116
+feature_selection,2000,clean,19,Logistic regression,0.48,0.4910279348839816
+feature_selection,2000,clean,19,Shallow tree (depth 3),0.505,0.5070247487301416
+feature_selection,2000,clean,19,AdaBoost (stumps),0.498,0.4969839611577426
+feature_selection,2000,clean,19,AdaBoost (depth-5 trees),0.486,0.4860525715383599
+feature_selection,2000,clean,19,Deep tree (unlimited),0.5,0.5005463693456778
+feature_selection,2000,clean,19,Random forest,0.483,0.4908838374741325
+feature_selection,2000,clean,19,Neural network (MLP),0.508,0.5112816263794325

@@ -1,0 +1,841 @@
+experiment,level,condition,seed,model,accuracy,auc
+preprocessing,Standardization,leaky,0,Logistic regression,0.514,0.5175820388271694
+preprocessing,Standardization,leaky,0,Shallow tree (depth 3),0.488,0.5082760223793265
+preprocessing,Standardization,leaky,0,AdaBoost (stumps),0.512,0.5235495920101316
+preprocessing,Standardization,leaky,0,AdaBoost (depth-5 trees),0.517,0.5258740922425815
+preprocessing,Standardization,leaky,0,Deep tree (unlimited),0.505,0.5047011013321792
+preprocessing,Standardization,leaky,0,Random forest,0.526,0.5348614918482182
+preprocessing,Standardization,leaky,0,Neural network (MLP),0.489,0.4847825389954953
+preprocessing,Standardization,clean,0,Logistic regression,0.514,0.5175820388271694
+preprocessing,Standardization,clean,0,Shallow tree (depth 3),0.488,0.5082760223793265
+preprocessing,Standardization,clean,0,AdaBoost (stumps),0.512,0.5235495920101316
+preprocessing,Standardization,clean,0,AdaBoost (depth-5 trees),0.517,0.5258740922425815
+preprocessing,Standardization,clean,0,Deep tree (unlimited),0.505,0.5047011013321792
+preprocessing,Standardization,clean,0,Random forest,0.526,0.5348614918482182
+preprocessing,Standardization,clean,0,Neural network (MLP),0.489,0.47597348466631406
+preprocessing,Mean imputation,leaky,0,Logistic regression,0.505,0.5111215312845669
+preprocessing,Mean imputation,leaky,0,Shallow tree (depth 3),0.491,0.5083962551499702
+preprocessing,Mean imputation,leaky,0,AdaBoost (stumps),0.504,0.5179808108498052
+preprocessing,Mean imputation,leaky,0,AdaBoost (depth-5 trees),0.512,0.5245515317654981
+preprocessing,Mean imputation,leaky,0,Deep tree (unlimited),0.499,0.49921848699081417
+preprocessing,Mean imputation,leaky,0,Random forest,0.52,0.5290402218695394
+preprocessing,Mean imputation,leaky,0,Neural network (MLP),0.503,0.49370781833629906
+preprocessing,Mean imputation,clean,0,Logistic regression,0.502,0.51099328299588
+preprocessing,Mean imputation,clean,0,Shallow tree (depth 3),0.491,0.5083962551499702
+preprocessing,Mean imputation,clean,0,AdaBoost (stumps),0.504,0.5179808108498052
+preprocessing,Mean imputation,clean,0,AdaBoost (depth-5 trees),0.511,0.5027813847608971
+preprocessing,Mean imputation,clean,0,Deep tree (unlimited),0.49,0.49042145593869735
+preprocessing,Mean imputation,clean,0,Random forest,0.509,0.5185258660767244
+preprocessing,Mean imputation,clean,0,Neural network (MLP),0.5,0.49650523413328207
+preprocessing,PCA (10 components),leaky,0,Logistic regression,0.488,0.49870734644720993
+preprocessing,PCA (10 components),leaky,0,Shallow tree (depth 3),0.481,0.48708149337615414
+preprocessing,PCA (10 components),leaky,0,AdaBoost (stumps),0.487,0.4940927338418306
+preprocessing,PCA (10 components),leaky,0,AdaBoost (depth-5 trees),0.492,0.4956162183861903
+preprocessing,PCA (10 components),leaky,0,Deep tree (unlimited),0.52,0.5229626655961461
+preprocessing,PCA (10 components),leaky,0,Random forest,0.504,0.5050441589723003
+preprocessing,PCA (10 components),leaky,0,Neural network (MLP),0.5,0.48473705339221196
+preprocessing,PCA (10 components),clean,0,Logistic regression,0.494,0.5074869530309113
+preprocessing,PCA (10 components),clean,0,Shallow tree (depth 3),0.494,0.512631473303894
+preprocessing,PCA (10 components),clean,0,AdaBoost (stumps),0.498,0.4952810116419109
+preprocessing,PCA (10 components),clean,0,AdaBoost (depth-5 trees),0.503,0.5104496186270574
+preprocessing,PCA (10 components),clean,0,Deep tree (unlimited),0.488,0.48807707747892415
+preprocessing,PCA (10 components),clean,0,Random forest,0.49,0.48873745483741465
+preprocessing,PCA (10 components),clean,0,Neural network (MLP),0.5,0.5075873143315938
+preprocessing,Standardization,leaky,1,Logistic regression,0.513,0.5054677715579848
+preprocessing,Standardization,leaky,1,Shallow tree (depth 3),0.502,0.5187820853956682
+preprocessing,Standardization,leaky,1,AdaBoost (stumps),0.511,0.5061099796334012
+preprocessing,Standardization,leaky,1,AdaBoost (depth-5 trees),0.521,0.5231214913632017
+preprocessing,Standardization,leaky,1,Deep tree (unlimited),0.495,0.4951064144782909
+preprocessing,Standardization,leaky,1,Random forest,0.501,0.4948663366930885
+preprocessing,Standardization,leaky,1,Neural network (MLP),0.505,0.5215689883522261
+preprocessing,Standardization,clean,1,Logistic regression,0.513,0.5054557676687247
+preprocessing,Standardization,clean,1,Shallow tree (depth 3),0.502,0.5187820853956682
+preprocessing,Standardization,clean,1,AdaBoost (stumps),0.511,0.5061099796334012
+preprocessing,Standardization,clean,1,AdaBoost (depth-5 trees),0.521,0.5231214913632017
+preprocessing,Standardization,clean,1,Deep tree (unlimited),0.495,0.4951064144782909
+preprocessing,Standardization,clean,1,Random forest,0.501,0.4948663366930885
+preprocessing,Standardization,clean,1,Neural network (MLP),0.51,0.5245619580744161
+preprocessing,Mean imputation,leaky,1,Logistic regression,0.522,0.5221131646653516
+preprocessing,Mean imputation,leaky,1,Shallow tree (depth 3),0.512,0.5190161612362405
+preprocessing,Mean imputation,leaky,1,AdaBoost (stumps),0.506,0.5244119094586647
+preprocessing,Mean imputation,leaky,1,AdaBoost (depth-5 trees),0.491,0.4915472613126653
+preprocessing,Mean imputation,leaky,1,Deep tree (unlimited),0.535,0.5352274136820329
+preprocessing,Mean imputation,leaky,1,Random forest,0.51,0.5161872446672722
+preprocessing,Mean imputation,leaky,1,Neural network (MLP),0.501,0.5121859482472322
+preprocessing,Mean imputation,clean,1,Logistic regression,0.522,0.5219891244763303
+preprocessing,Mean imputation,clean,1,Shallow tree (depth 3),0.512,0.5190161612362405
+preprocessing,Mean imputation,clean,1,AdaBoost (stumps),0.506,0.5244119094586647
+preprocessing,Mean imputation,clean,1,AdaBoost (depth-5 trees),0.484,0.49386801323628854
+preprocessing,Mean imputation,clean,1,Deep tree (unlimited),0.537,0.5370119918853709
+preprocessing,Mean imputation,clean,1,Random forest,0.506,0.5103073395780233
+preprocessing,Mean imputation,clean,1,Neural network (MLP),0.493,0.5085887827656161
+preprocessing,PCA (10 components),leaky,1,Logistic regression,0.481,0.4867576179724904
+preprocessing,PCA (10 components),leaky,1,Shallow tree (depth 3),0.513,0.4966013354469904
+preprocessing,PCA (10 components),leaky,1,AdaBoost (stumps),0.498,0.48091703895854354
+preprocessing,PCA (10 components),leaky,1,AdaBoost (depth-5 trees),0.495,0.4916454500328257
+preprocessing,PCA (10 components),leaky,1,Deep tree (unlimited),0.477,0.4763934924981185
+preprocessing,PCA (10 components),leaky,1,Random forest,0.486,0.487992586187571
+preprocessing,PCA (10 components),leaky,1,Neural network (MLP),0.472,0.47586107508286496
+preprocessing,PCA (10 components),clean,1,Logistic regression,0.504,0.5080903428287777
+preprocessing,PCA (10 components),clean,1,Shallow tree (depth 3),0.522,0.5238406911018239
+preprocessing,PCA (10 components),clean,1,AdaBoost (stumps),0.5,0.5181802533186017
+preprocessing,PCA (10 components),clean,1,AdaBoost (depth-5 trees),0.489,0.48989207538710344
+preprocessing,PCA (10 components),clean,1,Deep tree (unlimited),0.519,0.5187627099646123
+preprocessing,PCA (10 components),clean,1,Random forest,0.494,0.5037669532913803
+preprocessing,PCA (10 components),clean,1,Neural network (MLP),0.495,0.5005364205537141
+preprocessing,Standardization,leaky,2,Logistic regression,0.503,0.4962073096943007
+preprocessing,Standardization,leaky,2,Shallow tree (depth 3),0.538,0.5266470053173798
+preprocessing,Standardization,leaky,2,AdaBoost (stumps),0.513,0.4999619328495466
+preprocessing,Standardization,leaky,2,AdaBoost (depth-5 trees),0.502,0.4813290644697246
+preprocessing,Standardization,leaky,2,Deep tree (unlimited),0.508,0.5059525002103711
+preprocessing,Standardization,leaky,2,Random forest,0.47,0.4727479273438345
+preprocessing,Standardization,leaky,2,Neural network (MLP),0.495,0.4868508048197019
+preprocessing,Standardization,clean,2,Logistic regression,0.503,0.4962193308997071
+preprocessing,Standardization,clean,2,Shallow tree (depth 3),0.538,0.5266470053173798
+preprocessing,Standardization,clean,2,AdaBoost (stumps),0.513,0.4999619328495466
+preprocessing,Standardization,clean,2,AdaBoost (depth-5 trees),0.502,0.4813290644697246
+preprocessing,Standardization,clean,2,Deep tree (unlimited),0.508,0.5059525002103711
+preprocessing,Standardization,clean,2,Random forest,0.47,0.4727479273438345
+preprocessing,Standardization,clean,2,Neural network (MLP),0.498,0.49088592276776233
+preprocessing,Mean imputation,leaky,2,Logistic regression,0.505,0.5035562732660412
+preprocessing,Mean imputation,leaky,2,Shallow tree (depth 3),0.485,0.5018252196875287
+preprocessing,Mean imputation,leaky,2,AdaBoost (stumps),0.497,0.509017907588987
+preprocessing,Mean imputation,leaky,2,AdaBoost (depth-5 trees),0.505,0.505663991280619
+preprocessing,Mean imputation,leaky,2,Deep tree (unlimited),0.523,0.5237979796360781
+preprocessing,Mean imputation,leaky,2,Random forest,0.493,0.5003145548747991
+preprocessing,Mean imputation,leaky,2,Neural network (MLP),0.488,0.49576653216273514
+preprocessing,Mean imputation,clean,2,Logistic regression,0.503,0.5037405984156051
+preprocessing,Mean imputation,clean,2,Shallow tree (depth 3),0.485,0.5018252196875287
+preprocessing,Mean imputation,clean,2,AdaBoost (stumps),0.497,0.509017907588987
+preprocessing,Mean imputation,clean,2,AdaBoost (depth-5 trees),0.484,0.49957324720807506
+preprocessing,Mean imputation,clean,2,Deep tree (unlimited),0.508,0.5083086564700131
+preprocessing,Mean imputation,clean,2,Random forest,0.492,0.4926350081543843
+preprocessing,Mean imputation,clean,2,Neural network (MLP),0.492,0.4927211601264631
+preprocessing,PCA (10 components),leaky,2,Logistic regression,0.506,0.5060234695184426
+preprocessing,PCA (10 components),leaky,2,Shallow tree (depth 3),0.516,0.5109643154456968
+preprocessing,PCA (10 components),leaky,2,AdaBoost (stumps),0.512,0.5136838819159836
+preprocessing,PCA (10 components),leaky,2,AdaBoost (depth-5 trees),0.483,0.4807449090676229
+preprocessing,PCA (10 components),leaky,2,Deep tree (unlimited),0.504,0.503570056352459
+preprocessing,PCA (10 components),leaky,2,Random forest,0.488,0.48962602459016397
+preprocessing,PCA (10 components),leaky,2,Neural network (MLP),0.514,0.5081727074795082
+preprocessing,PCA (10 components),clean,2,Logistic regression,0.504,0.5107942174692623
+preprocessing,PCA (10 components),clean,2,Shallow tree (depth 3),0.488,0.5001440829918032
+preprocessing,PCA (10 components),clean,2,AdaBoost (stumps),0.496,0.4885413998463115
+preprocessing,PCA (10 components),clean,2,AdaBoost (depth-5 trees),0.519,0.518862865010246
+preprocessing,PCA (10 components),clean,2,Deep tree (unlimited),0.485,0.4850633965163935
+preprocessing,PCA (10 components),clean,2,Random forest,0.492,0.496033715420082
+preprocessing,PCA (10 components),clean,2,Neural network (MLP),0.504,0.5066678406762295
+preprocessing,Standardization,leaky,3,Logistic regression,0.49,0.4885992703533026
+preprocessing,Standardization,leaky,3,Shallow tree (depth 3),0.503,0.5182051651305684
+preprocessing,Standardization,leaky,3,AdaBoost (stumps),0.516,0.5105746767793138
+preprocessing,Standardization,leaky,3,AdaBoost (depth-5 trees),0.487,0.5010680683563749
+preprocessing,Standardization,leaky,3,Deep tree (unlimited),0.526,0.5257136456733231
+preprocessing,Standardization,leaky,3,Random forest,0.528,0.5218333973374296
+preprocessing,Standardization,leaky,3,Neural network (MLP),0.504,0.5023721518177163
+preprocessing,Standardization,clean,3,Logistic regression,0.488,0.4885672683051715
+preprocessing,Standardization,clean,3,Shallow tree (depth 3),0.503,0.5182051651305684
+preprocessing,Standardization,clean,3,AdaBoost (stumps),0.516,0.5105746767793138
+preprocessing,Standardization,clean,3,AdaBoost (depth-5 trees),0.487,0.5010680683563749
+preprocessing,Standardization,clean,3,Deep tree (unlimited),0.526,0.5257136456733231
+preprocessing,Standardization,clean,3,Random forest,0.528,0.5218333973374296
+preprocessing,Standardization,clean,3,Neural network (MLP),0.513,0.5027801779313876
+preprocessing,Mean imputation,leaky,3,Logistic regression,0.492,0.47641449052739376
+preprocessing,Mean imputation,leaky,3,Shallow tree (depth 3),0.505,0.4996479774705581
+preprocessing,Mean imputation,leaky,3,AdaBoost (stumps),0.505,0.5109286994367639
+preprocessing,Mean imputation,leaky,3,AdaBoost (depth-5 trees),0.507,0.49524369559651815
+preprocessing,Mean imputation,leaky,3,Deep tree (unlimited),0.469,0.468926011264721
+preprocessing,Mean imputation,leaky,3,Random forest,0.507,0.500436027905786
+preprocessing,Mean imputation,leaky,3,Neural network (MLP),0.506,0.4986399129544291
+preprocessing,Mean imputation,clean,3,Logistic regression,0.492,0.4767425115207373
+preprocessing,Mean imputation,clean,3,Shallow tree (depth 3),0.505,0.4996479774705581
+preprocessing,Mean imputation,clean,3,AdaBoost (stumps),0.508,0.5105486751152074
+preprocessing,Mean imputation,clean,3,AdaBoost (depth-5 trees),0.473,0.4748463901689708
+preprocessing,Mean imputation,clean,3,Deep tree (unlimited),0.474,0.47390232974910396
+preprocessing,Mean imputation,clean,3,Random forest,0.49,0.48021473374295953
+preprocessing,Mean imputation,clean,3,Neural network (MLP),0.496,0.49020737327188946
+preprocessing,PCA (10 components),leaky,3,Logistic regression,0.506,0.49302597210388843
+preprocessing,PCA (10 components),leaky,3,Shallow tree (depth 3),0.485,0.4911799647198589
+preprocessing,PCA (10 components),leaky,3,AdaBoost (stumps),0.491,0.49624398497593986
+preprocessing,PCA (10 components),leaky,3,AdaBoost (depth-5 trees),0.492,0.49866199464797867
+preprocessing,PCA (10 components),leaky,3,Deep tree (unlimited),0.518,0.5179460717842871
+preprocessing,PCA (10 components),leaky,3,Random forest,0.494,0.4970519882079528
+preprocessing,PCA (10 components),leaky,3,Neural network (MLP),0.515,0.5204860819443278
+preprocessing,PCA (10 components),clean,3,Logistic regression,0.483,0.47448989795959184
+preprocessing,PCA (10 components),clean,3,Shallow tree (depth 3),0.495,0.48142792571170284
+preprocessing,PCA (10 components),clean,3,AdaBoost (stumps),0.48,0.4776519106076424
+preprocessing,PCA (10 components),clean,3,AdaBoost (depth-5 trees),0.516,0.5291141164564659
+preprocessing,PCA (10 components),clean,3,Deep tree (unlimited),0.503,0.5030960123840496
+preprocessing,PCA (10 components),clean,3,Random forest,0.521,0.5194260777043108
+preprocessing,PCA (10 components),clean,3,Neural network (MLP),0.496,0.5066580266321066
+preprocessing,Standardization,leaky,4,Logistic regression,0.503,0.527540201165994
+preprocessing,Standardization,leaky,4,Shallow tree (depth 3),0.491,0.49278861554231534
+preprocessing,Standardization,leaky,4,AdaBoost (stumps),0.499,0.5045406496252162
+preprocessing,Standardization,leaky,4,AdaBoost (depth-5 trees),0.504,0.5136459734768403
+preprocessing,Standardization,leaky,4,Deep tree (unlimited),0.508,0.5091613812544045
+preprocessing,Standardization,leaky,4,Random forest,0.516,0.5241627426484721
+preprocessing,Standardization,leaky,4,Neural network (MLP),0.506,0.5124927926196425
+preprocessing,Standardization,clean,4,Logistic regression,0.503,0.5275962585687745
+preprocessing,Standardization,clean,4,Shallow tree (depth 3),0.491,0.49278861554231534
+preprocessing,Standardization,clean,4,AdaBoost (stumps),0.499,0.5045406496252162
+preprocessing,Standardization,clean,4,AdaBoost (depth-5 trees),0.504,0.5136459734768403
+preprocessing,Standardization,clean,4,Deep tree (unlimited),0.508,0.5091613812544045
+preprocessing,Standardization,clean,4,Random forest,0.516,0.5241627426484721
+preprocessing,Standardization,clean,4,Neural network (MLP),0.496,0.5080082003972067
+preprocessing,Mean imputation,leaky,4,Logistic regression,0.502,0.5225470882183356
+preprocessing,Mean imputation,leaky,4,Shallow tree (depth 3),0.527,0.526711352424883
+preprocessing,Mean imputation,leaky,4,AdaBoost (stumps),0.52,0.5170374463450573
+preprocessing,Mean imputation,leaky,4,AdaBoost (depth-5 trees),0.506,0.5068309949388173
+preprocessing,Mean imputation,leaky,4,Deep tree (unlimited),0.492,0.49250432442821446
+preprocessing,Mean imputation,leaky,4,Random forest,0.507,0.5114537286181049
+preprocessing,Mean imputation,leaky,4,Neural network (MLP),0.502,0.5005325453264142
+preprocessing,Mean imputation,clean,4,Logistic regression,0.5,0.5227272727272727
+preprocessing,Mean imputation,clean,4,Shallow tree (depth 3),0.527,0.526711352424883
+preprocessing,Mean imputation,clean,4,AdaBoost (stumps),0.52,0.5170374463450573
+preprocessing,Mean imputation,clean,4,AdaBoost (depth-5 trees),0.498,0.5007247421359472
+preprocessing,Mean imputation,clean,4,Deep tree (unlimited),0.506,0.5068390031392146
+preprocessing,Mean imputation,clean,4,Random forest,0.514,0.5190234800435646
+preprocessing,Mean imputation,clean,4,Neural network (MLP),0.499,0.5001441476071498
+preprocessing,PCA (10 components),leaky,4,Logistic regression,0.499,0.47698148837172094
+preprocessing,PCA (10 components),leaky,4,Shallow tree (depth 3),0.481,0.4894539329708623
+preprocessing,PCA (10 components),leaky,4,AdaBoost (stumps),0.503,0.4984877035899037
+preprocessing,PCA (10 components),leaky,4,AdaBoost (depth-5 trees),0.499,0.48794363695284276
+preprocessing,PCA (10 components),leaky,4,Deep tree (unlimited),0.509,0.508749714944129
+preprocessing,PCA (10 components),leaky,4,Random forest,0.469,0.4510103980380154
+preprocessing,PCA (10 components),leaky,4,Neural network (MLP),0.482,0.4719405003380663
+preprocessing,PCA (10 components),clean,4,Logistic regression,0.498,0.49175238346715966
+preprocessing,PCA (10 components),clean,4,Shallow tree (depth 3),0.521,0.5153090005641106
+preprocessing,PCA (10 components),clean,4,AdaBoost (stumps),0.497,0.4848870378594204
+preprocessing,PCA (10 components),clean,4,AdaBoost (depth-5 trees),0.505,0.5024024708842934
+preprocessing,PCA (10 components),clean,4,Deep tree (unlimited),0.49,0.4899000204039992
+preprocessing,PCA (10 components),clean,4,Random forest,0.524,0.4885337526155126
+preprocessing,PCA (10 components),clean,4,Neural network (MLP),0.494,0.4895239466935519
+preprocessing,Standardization,leaky,5,Logistic regression,0.49,0.48408733722496633
+preprocessing,Standardization,leaky,5,Shallow tree (depth 3),0.525,0.5104520815959971
+preprocessing,Standardization,leaky,5,AdaBoost (stumps),0.485,0.48672741997562385
+preprocessing,Standardization,leaky,5,AdaBoost (depth-5 trees),0.482,0.48281640900635064
+preprocessing,Standardization,leaky,5,Deep tree (unlimited),0.504,0.5038167938931297
+preprocessing,Standardization,leaky,5,Random forest,0.505,0.4948882224645583
+preprocessing,Standardization,leaky,5,Neural network (MLP),0.526,0.5202466482776318
+preprocessing,Standardization,clean,5,Logistic regression,0.49,0.4840191801911604
+preprocessing,Standardization,clean,5,Shallow tree (depth 3),0.525,0.5104520815959971
+preprocessing,Standardization,clean,5,AdaBoost (stumps),0.485,0.48672741997562385
+preprocessing,Standardization,clean,5,AdaBoost (depth-5 trees),0.482,0.48281640900635064
+preprocessing,Standardization,clean,5,Deep tree (unlimited),0.504,0.5038167938931297
+preprocessing,Standardization,clean,5,Random forest,0.505,0.4948882224645583
+preprocessing,Standardization,clean,5,Neural network (MLP),0.535,0.5214734748861377
+preprocessing,Mean imputation,leaky,5,Logistic regression,0.488,0.4901813778946694
+preprocessing,Mean imputation,leaky,5,Shallow tree (depth 3),0.486,0.4993885913143883
+preprocessing,Mean imputation,leaky,5,AdaBoost (stumps),0.486,0.48948176598883825
+preprocessing,Mean imputation,leaky,5,AdaBoost (depth-5 trees),0.497,0.48908284687920967
+preprocessing,Mean imputation,leaky,5,Deep tree (unlimited),0.491,0.4891991147604079
+preprocessing,Mean imputation,leaky,5,Random forest,0.472,0.48450830713964976
+preprocessing,Mean imputation,leaky,5,Neural network (MLP),0.506,0.5145495220989159
+preprocessing,Mean imputation,clean,5,Logistic regression,0.489,0.4900851561998846
+preprocessing,Mean imputation,clean,5,Shallow tree (depth 3),0.485,0.4976866700878825
+preprocessing,Mean imputation,clean,5,AdaBoost (stumps),0.486,0.48948176598883825
+preprocessing,Mean imputation,clean,5,AdaBoost (depth-5 trees),0.51,0.5009942908461095
+preprocessing,Mean imputation,clean,5,Deep tree (unlimited),0.498,0.4964558342420938
+preprocessing,Mean imputation,clean,5,Random forest,0.495,0.49568606068381554
+preprocessing,Mean imputation,clean,5,Neural network (MLP),0.503,0.509974982359356
+preprocessing,PCA (10 components),leaky,5,Logistic regression,0.509,0.5005638969493376
+preprocessing,PCA (10 components),leaky,5,Shallow tree (depth 3),0.516,0.4875420915961294
+preprocessing,PCA (10 components),leaky,5,AdaBoost (stumps),0.5,0.486153420105234
+preprocessing,PCA (10 components),leaky,5,AdaBoost (depth-5 trees),0.492,0.49628149093550705
+preprocessing,PCA (10 components),leaky,5,Deep tree (unlimited),0.472,0.47266203508602933
+preprocessing,PCA (10 components),leaky,5,Random forest,0.474,0.4787786112482391
+preprocessing,PCA (10 components),leaky,5,Neural network (MLP),0.491,0.4971323532362868
+preprocessing,PCA (10 components),clean,5,Logistic regression,0.506,0.48769661140075216
+preprocessing,PCA (10 components),clean,5,Shallow tree (depth 3),0.503,0.4775143583013256
+preprocessing,PCA (10 components),clean,5,AdaBoost (stumps),0.501,0.4817064605332338
+preprocessing,PCA (10 components),clean,5,AdaBoost (depth-5 trees),0.486,0.4641453850753936
+preprocessing,PCA (10 components),clean,5,Deep tree (unlimited),0.472,0.4718472942980186
+preprocessing,PCA (10 components),clean,5,Random forest,0.504,0.4868878908648695
+preprocessing,PCA (10 components),clean,5,Neural network (MLP),0.475,0.46249583599227806
+preprocessing,Standardization,leaky,6,Logistic regression,0.501,0.4953193259829416
+preprocessing,Standardization,leaky,6,Shallow tree (depth 3),0.495,0.5081551743451056
+preprocessing,Standardization,leaky,6,AdaBoost (stumps),0.5,0.5066709606183291
+preprocessing,Standardization,leaky,6,AdaBoost (depth-5 trees),0.517,0.5150461666479973
+preprocessing,Standardization,leaky,6,Deep tree (unlimited),0.509,0.5100214430878046
+preprocessing,Standardization,leaky,6,Random forest,0.502,0.5082731913395528
+preprocessing,Standardization,leaky,6,Neural network (MLP),0.523,0.5083171976764654
+preprocessing,Standardization,clean,6,Logistic regression,0.501,0.49537133347201995
+preprocessing,Standardization,clean,6,Shallow tree (depth 3),0.495,0.5081551743451056
+preprocessing,Standardization,clean,6,AdaBoost (stumps),0.5,0.5066709606183291
+preprocessing,Standardization,clean,6,AdaBoost (depth-5 trees),0.517,0.5150461666479973
+preprocessing,Standardization,clean,6,Deep tree (unlimited),0.509,0.5100214430878046
+preprocessing,Standardization,clean,6,Random forest,0.502,0.5082731913395528
+preprocessing,Standardization,clean,6,Neural network (MLP),0.509,0.5053807748315757
+preprocessing,Mean imputation,leaky,6,Logistic regression,0.497,0.5197548446976364
+preprocessing,Mean imputation,leaky,6,Shallow tree (depth 3),0.504,0.5104355027123906
+preprocessing,Mean imputation,leaky,6,AdaBoost (stumps),0.506,0.5088372725672496
+preprocessing,Mean imputation,leaky,6,AdaBoost (depth-5 trees),0.507,0.506348914243651
+preprocessing,Mean imputation,leaky,6,Deep tree (unlimited),0.493,0.4934670592565329
+preprocessing,Mean imputation,leaky,6,Random forest,0.505,0.5207569890064169
+preprocessing,Mean imputation,leaky,6,Neural network (MLP),0.494,0.5148421372677665
+preprocessing,Mean imputation,clean,6,Logistic regression,0.498,0.5205149541533981
+preprocessing,Mean imputation,clean,6,Shallow tree (depth 3),0.504,0.5104355027123906
+preprocessing,Mean imputation,clean,6,AdaBoost (stumps),0.506,0.5088372725672496
+preprocessing,Mean imputation,clean,6,AdaBoost (depth-5 trees),0.494,0.4932430269958874
+preprocessing,Mean imputation,clean,6,Deep tree (unlimited),0.504,0.5041926037349378
+preprocessing,Mean imputation,clean,6,Random forest,0.506,0.5212990670656574
+preprocessing,Mean imputation,clean,6,Neural network (MLP),0.505,0.5220751788257509
+preprocessing,PCA (10 components),leaky,6,Logistic regression,0.534,0.5269937275985663
+preprocessing,PCA (10 components),leaky,6,Shallow tree (depth 3),0.493,0.5000160010240656
+preprocessing,PCA (10 components),leaky,6,AdaBoost (stumps),0.514,0.5137928827444957
+preprocessing,PCA (10 components),leaky,6,AdaBoost (depth-5 trees),0.499,0.4996199756784434
+preprocessing,PCA (10 components),leaky,6,Deep tree (unlimited),0.523,0.5232494879672299
+preprocessing,PCA (10 components),leaky,6,Random forest,0.517,0.508342533922171
+preprocessing,PCA (10 components),leaky,6,Neural network (MLP),0.5,0.5109647017409114
+preprocessing,PCA (10 components),clean,6,Logistic regression,0.515,0.5406306003584229
+preprocessing,PCA (10 components),clean,6,Shallow tree (depth 3),0.523,0.510066644265233
+preprocessing,PCA (10 components),clean,6,AdaBoost (stumps),0.517,0.5345102086533539
+preprocessing,PCA (10 components),clean,6,AdaBoost (depth-5 trees),0.509,0.5029561891961085
+preprocessing,PCA (10 components),clean,6,Deep tree (unlimited),0.519,0.5189772145417306
+preprocessing,PCA (10 components),clean,6,Random forest,0.504,0.5124087941628264
+preprocessing,PCA (10 components),clean,6,Neural network (MLP),0.472,0.4712701612903225
+preprocessing,Standardization,leaky,7,Logistic regression,0.539,0.5391745645491803
+preprocessing,Standardization,leaky,7,Shallow tree (depth 3),0.498,0.5053330718493851
+preprocessing,Standardization,leaky,7,AdaBoost (stumps),0.513,0.5283443263319673
+preprocessing,Standardization,leaky,7,AdaBoost (depth-5 trees),0.525,0.5602987320696722
+preprocessing,Standardization,leaky,7,Deep tree (unlimited),0.5,0.5003842213114754
+preprocessing,Standardization,leaky,7,Random forest,0.535,0.5552638319672131
+preprocessing,Standardization,leaky,7,Neural network (MLP),0.518,0.5418240906762295
+preprocessing,Standardization,clean,7,Logistic regression,0.538,0.5391785668545082
+preprocessing,Standardization,clean,7,Shallow tree (depth 3),0.498,0.5053330718493851
+preprocessing,Standardization,clean,7,AdaBoost (stumps),0.513,0.5283443263319673
+preprocessing,Standardization,clean,7,AdaBoost (depth-5 trees),0.525,0.5602987320696722
+preprocessing,Standardization,clean,7,Deep tree (unlimited),0.5,0.5003842213114754
+preprocessing,Standardization,clean,7,Random forest,0.535,0.5552638319672131
+preprocessing,Standardization,clean,7,Neural network (MLP),0.52,0.5366371029713115
+preprocessing,Mean imputation,leaky,7,Logistic regression,0.502,0.5074602971311475
+preprocessing,Mean imputation,leaky,7,Shallow tree (depth 3),0.516,0.5196893410604507
+preprocessing,Mean imputation,leaky,7,AdaBoost (stumps),0.519,0.5077984919313525
+preprocessing,Mean imputation,leaky,7,AdaBoost (depth-5 trees),0.506,0.528960681352459
+preprocessing,Mean imputation,leaky,7,Deep tree (unlimited),0.522,0.5226850665983607
+preprocessing,Mean imputation,leaky,7,Random forest,0.514,0.5276839459528688
+preprocessing,Mean imputation,leaky,7,Neural network (MLP),0.522,0.5412157402663934
+preprocessing,Mean imputation,clean,7,Logistic regression,0.498,0.507692430840164
+preprocessing,Mean imputation,clean,7,Shallow tree (depth 3),0.516,0.5196893410604507
+preprocessing,Mean imputation,clean,7,AdaBoost (stumps),0.519,0.5077984919313525
+preprocessing,Mean imputation,clean,7,AdaBoost (depth-5 trees),0.524,0.5279120773565574
+preprocessing,Mean imputation,clean,7,Deep tree (unlimited),0.521,0.5217085040983607
+preprocessing,Mean imputation,clean,7,Random forest,0.497,0.5126512871413935
+preprocessing,Mean imputation,clean,7,Neural network (MLP),0.533,0.5368292136270492
+preprocessing,PCA (10 components),leaky,7,Logistic regression,0.482,0.4802080849154604
+preprocessing,PCA (10 components),leaky,7,Shallow tree (depth 3),0.467,0.4635487613126973
+preprocessing,PCA (10 components),leaky,7,AdaBoost (stumps),0.483,0.48695427224847315
+preprocessing,PCA (10 components),leaky,7,AdaBoost (depth-5 trees),0.486,0.48409249835286317
+preprocessing,PCA (10 components),leaky,7,Deep tree (unlimited),0.495,0.49535972255344607
+preprocessing,PCA (10 components),leaky,7,Random forest,0.48,0.4773382269128008
+preprocessing,PCA (10 components),leaky,7,Neural network (MLP),0.488,0.4894967239156181
+preprocessing,PCA (10 components),clean,7,Logistic regression,0.469,0.4711134644844967
+preprocessing,PCA (10 components),clean,7,Shallow tree (depth 3),0.454,0.47735439512690025
+preprocessing,PCA (10 components),clean,7,AdaBoost (stumps),0.507,0.498031519933387
+preprocessing,PCA (10 components),clean,7,AdaBoost (depth-5 trees),0.494,0.4724230898265555
+preprocessing,PCA (10 components),clean,7,Deep tree (unlimited),0.467,0.465622334770957
+preprocessing,PCA (10 components),clean,7,Random forest,0.493,0.4818895791818075
+preprocessing,PCA (10 components),clean,7,Neural network (MLP),0.495,0.4797836692953489
+preprocessing,Standardization,leaky,8,Logistic regression,0.503,0.5016804265359178
+preprocessing,Standardization,leaky,8,Shallow tree (depth 3),0.513,0.5006228994668301
+preprocessing,Standardization,leaky,8,AdaBoost (stumps),0.509,0.5031004770889164
+preprocessing,Standardization,leaky,8,AdaBoost (depth-5 trees),0.511,0.5016764207515653
+preprocessing,Standardization,leaky,8,Deep tree (unlimited),0.488,0.4897712296556227
+preprocessing,Standardization,leaky,8,Random forest,0.517,0.5137558634668462
+preprocessing,Standardization,leaky,8,Neural network (MLP),0.491,0.49567976157571536
+preprocessing,Standardization,clean,8,Logistic regression,0.502,0.5016203397706288
+preprocessing,Standardization,clean,8,Shallow tree (depth 3),0.513,0.5006228994668301
+preprocessing,Standardization,clean,8,AdaBoost (stumps),0.509,0.5031004770889164
+preprocessing,Standardization,clean,8,AdaBoost (depth-5 trees),0.511,0.5016764207515653
+preprocessing,Standardization,clean,8,Deep tree (unlimited),0.488,0.4897712296556227
+preprocessing,Standardization,clean,8,Random forest,0.517,0.5137558634668462
+preprocessing,Standardization,clean,8,Neural network (MLP),0.469,0.4882570431703379
+preprocessing,Mean imputation,leaky,8,Logistic regression,0.503,0.5043883367582789
+preprocessing,Mean imputation,leaky,8,Shallow tree (depth 3),0.498,0.5185047208168596
+preprocessing,Mean imputation,leaky,8,AdaBoost (stumps),0.492,0.4924611138483971
+preprocessing,Mean imputation,leaky,8,AdaBoost (depth-5 trees),0.478,0.45341473087137824
+preprocessing,Mean imputation,leaky,8,Deep tree (unlimited),0.479,0.4809484896190099
+preprocessing,Mean imputation,leaky,8,Random forest,0.502,0.49247713698580753
+preprocessing,Mean imputation,leaky,8,Neural network (MLP),0.501,0.5043803251895738
+preprocessing,Mean imputation,clean,8,Logistic regression,0.502,0.5039877583230185
+preprocessing,Mean imputation,clean,8,Shallow tree (depth 3),0.498,0.4991427621485425
+preprocessing,Mean imputation,clean,8,AdaBoost (stumps),0.493,0.49204651516790243
+preprocessing,Mean imputation,clean,8,AdaBoost (depth-5 trees),0.487,0.48417114313068066
+preprocessing,Mean imputation,clean,8,Deep tree (unlimited),0.487,0.48842728900532373
+preprocessing,Mean imputation,clean,8,Random forest,0.507,0.5099283365179319
+preprocessing,Mean imputation,clean,8,Neural network (MLP),0.5,0.5035511278285845
+preprocessing,PCA (10 components),leaky,8,Logistic regression,0.505,0.5123399725467126
+preprocessing,PCA (10 components),leaky,8,Shallow tree (depth 3),0.473,0.48260958303819046
+preprocessing,PCA (10 components),leaky,8,AdaBoost (stumps),0.515,0.5084380840326719
+preprocessing,PCA (10 components),leaky,8,AdaBoost (depth-5 trees),0.491,0.47760716186634333
+preprocessing,PCA (10 components),leaky,8,Deep tree (unlimited),0.47,0.4695672705589505
+preprocessing,PCA (10 components),leaky,8,Random forest,0.499,0.49710059668879736
+preprocessing,PCA (10 components),leaky,8,Neural network (MLP),0.492,0.48159709299300857
+preprocessing,PCA (10 components),clean,8,Logistic regression,0.511,0.5139207376370163
+preprocessing,PCA (10 components),clean,8,Shallow tree (depth 3),0.514,0.5163419094841903
+preprocessing,PCA (10 components),clean,8,AdaBoost (stumps),0.5,0.5017268357885216
+preprocessing,PCA (10 components),clean,8,AdaBoost (depth-5 trees),0.509,0.5129562708350842
+preprocessing,PCA (10 components),clean,8,Deep tree (unlimited),0.511,0.5100808791455065
+preprocessing,PCA (10 components),clean,8,Random forest,0.515,0.5120658398664955
+preprocessing,PCA (10 components),clean,8,Neural network (MLP),0.513,0.4998939486711569
+preprocessing,Standardization,leaky,9,Logistic regression,0.512,0.5256822729091637
+preprocessing,Standardization,leaky,9,Shallow tree (depth 3),0.484,0.4925810324129652
+preprocessing,Standardization,leaky,9,AdaBoost (stumps),0.514,0.5039255702280913
+preprocessing,Standardization,leaky,9,AdaBoost (depth-5 trees),0.49,0.4926530612244898
+preprocessing,Standardization,leaky,9,Deep tree (unlimited),0.514,0.5148459383753502
+preprocessing,Standardization,leaky,9,Random forest,0.497,0.4938095238095238
+preprocessing,Standardization,leaky,9,Neural network (MLP),0.501,0.4978151260504202
+preprocessing,Standardization,clean,9,Logistic regression,0.512,0.525734293717487
+preprocessing,Standardization,clean,9,Shallow tree (depth 3),0.484,0.4925810324129652
+preprocessing,Standardization,clean,9,AdaBoost (stumps),0.514,0.5039255702280913
+preprocessing,Standardization,clean,9,AdaBoost (depth-5 trees),0.49,0.4926530612244898
+preprocessing,Standardization,clean,9,Deep tree (unlimited),0.514,0.5148459383753502
+preprocessing,Standardization,clean,9,Random forest,0.497,0.4938095238095238
+preprocessing,Standardization,clean,9,Neural network (MLP),0.49,0.4895798319327731
+preprocessing,Mean imputation,leaky,9,Logistic regression,0.509,0.507515006002401
+preprocessing,Mean imputation,leaky,9,Shallow tree (depth 3),0.492,0.5007262905162065
+preprocessing,Mean imputation,leaky,9,AdaBoost (stumps),0.492,0.5031452581032414
+preprocessing,Mean imputation,leaky,9,AdaBoost (depth-5 trees),0.486,0.49560624249699875
+preprocessing,Mean imputation,leaky,9,Deep tree (unlimited),0.496,0.4972388955582233
+preprocessing,Mean imputation,leaky,9,Random forest,0.504,0.5120908363345338
+preprocessing,Mean imputation,leaky,9,Neural network (MLP),0.506,0.4977951180472189
+preprocessing,Mean imputation,clean,9,Logistic regression,0.507,0.5077751100440177
+preprocessing,Mean imputation,clean,9,Shallow tree (depth 3),0.492,0.5007262905162065
+preprocessing,Mean imputation,clean,9,AdaBoost (stumps),0.492,0.5031452581032414
+preprocessing,Mean imputation,clean,9,AdaBoost (depth-5 trees),0.512,0.5126290516206483
+preprocessing,Mean imputation,clean,9,Deep tree (unlimited),0.506,0.5071628651460585
+preprocessing,Mean imputation,clean,9,Random forest,0.498,0.507422969187675
+preprocessing,Mean imputation,clean,9,Neural network (MLP),0.511,0.49741096438575433
+preprocessing,PCA (10 components),leaky,9,Logistic regression,0.46,0.4560242724081479
+preprocessing,PCA (10 components),leaky,9,Shallow tree (depth 3),0.492,0.477352690418723
+preprocessing,PCA (10 components),leaky,9,AdaBoost (stumps),0.477,0.44994216090076894
+preprocessing,PCA (10 components),leaky,9,AdaBoost (depth-5 trees),0.493,0.47076623797687245
+preprocessing,PCA (10 components),leaky,9,Deep tree (unlimited),0.5,0.49888124372075515
+preprocessing,PCA (10 components),leaky,9,Random forest,0.465,0.448265027158359
+preprocessing,PCA (10 components),leaky,9,Neural network (MLP),0.464,0.4697455479904415
+preprocessing,PCA (10 components),clean,9,Logistic regression,0.478,0.4517053528185053
+preprocessing,PCA (10 components),clean,9,Shallow tree (depth 3),0.506,0.5044269926470294
+preprocessing,PCA (10 components),clean,9,AdaBoost (stumps),0.5,0.47254944342375443
+preprocessing,PCA (10 components),clean,9,AdaBoost (depth-5 trees),0.494,0.5023195680279869
+preprocessing,PCA (10 components),clean,9,Deep tree (unlimited),0.518,0.5169974903034451
+preprocessing,PCA (10 components),clean,9,Random forest,0.494,0.49407399401995744
+preprocessing,PCA (10 components),clean,9,Neural network (MLP),0.512,0.5014469781572343
+preprocessing,Standardization,leaky,10,Logistic regression,0.508,0.5267952518693664
+preprocessing,Standardization,leaky,10,Shallow tree (depth 3),0.509,0.5235226104316446
+preprocessing,Standardization,leaky,10,AdaBoost (stumps),0.493,0.5094298482502571
+preprocessing,Standardization,leaky,10,AdaBoost (depth-5 trees),0.485,0.49159235210101176
+preprocessing,Standardization,leaky,10,Deep tree (unlimited),0.505,0.5052810350828763
+preprocessing,Standardization,leaky,10,Random forest,0.512,0.5210521262167385
+preprocessing,Standardization,leaky,10,Neural network (MLP),0.504,0.5078595404699321
+preprocessing,Standardization,clean,10,Logistic regression,0.508,0.5267672463802905
+preprocessing,Standardization,clean,10,Shallow tree (depth 3),0.509,0.5235226104316446
+preprocessing,Standardization,clean,10,AdaBoost (stumps),0.493,0.5094298482502571
+preprocessing,Standardization,clean,10,AdaBoost (depth-5 trees),0.485,0.49159235210101176
+preprocessing,Standardization,clean,10,Deep tree (unlimited),0.505,0.5052810350828763
+preprocessing,Standardization,clean,10,Random forest,0.512,0.5210521262167385
+preprocessing,Standardization,clean,10,Neural network (MLP),0.49,0.5010342027037299
+preprocessing,Mean imputation,leaky,10,Logistic regression,0.511,0.5192137658981161
+preprocessing,Mean imputation,leaky,10,Shallow tree (depth 3),0.498,0.511694292081248
+preprocessing,Mean imputation,leaky,10,AdaBoost (stumps),0.504,0.5030545987013455
+preprocessing,Mean imputation,leaky,10,AdaBoost (depth-5 trees),0.503,0.5113722289568756
+preprocessing,Mean imputation,leaky,10,Deep tree (unlimited),0.517,0.517227376565807
+preprocessing,Mean imputation,leaky,10,Random forest,0.521,0.5096878988281702
+preprocessing,Mean imputation,leaky,10,Neural network (MLP),0.503,0.5022824473596825
+preprocessing,Mean imputation,clean,10,Logistic regression,0.51,0.5191697572724254
+preprocessing,Mean imputation,clean,10,Shallow tree (depth 3),0.498,0.511694292081248
+preprocessing,Mean imputation,clean,10,AdaBoost (stumps),0.501,0.49649531308136385
+preprocessing,Mean imputation,clean,10,AdaBoost (depth-5 trees),0.505,0.5061352024996899
+preprocessing,Mean imputation,clean,10,Deep tree (unlimited),0.532,0.5321883089085461
+preprocessing,Mean imputation,clean,10,Random forest,0.501,0.5061532060283815
+preprocessing,Mean imputation,clean,10,Neural network (MLP),0.5,0.5029265736084273
+preprocessing,PCA (10 components),leaky,10,Logistic regression,0.522,0.5300887826327234
+preprocessing,PCA (10 components),leaky,10,Shallow tree (depth 3),0.513,0.5117716079788235
+preprocessing,PCA (10 components),leaky,10,AdaBoost (stumps),0.525,0.5280684471248763
+preprocessing,PCA (10 components),leaky,10,AdaBoost (depth-5 trees),0.48,0.4861499893877322
+preprocessing,PCA (10 components),leaky,10,Deep tree (unlimited),0.518,0.5189398945180629
+preprocessing,PCA (10 components),leaky,10,Random forest,0.506,0.50117736102935
+preprocessing,PCA (10 components),leaky,10,Neural network (MLP),0.509,0.5040186455542607
+preprocessing,PCA (10 components),clean,10,Logistic regression,0.523,0.519023991734445
+preprocessing,PCA (10 components),clean,10,Shallow tree (depth 3),0.505,0.5045412496846354
+preprocessing,PCA (10 components),clean,10,AdaBoost (stumps),0.511,0.5186015033378586
+preprocessing,PCA (10 components),clean,10,AdaBoost (depth-5 trees),0.496,0.49330225740956546
+preprocessing,PCA (10 components),clean,10,Deep tree (unlimited),0.485,0.48471032513585705
+preprocessing,PCA (10 components),clean,10,Random forest,0.483,0.4885747924600839
+preprocessing,PCA (10 components),clean,10,Neural network (MLP),0.496,0.5015718170204757
+preprocessing,Standardization,leaky,11,Logistic regression,0.521,0.5062435963114754
+preprocessing,Standardization,leaky,11,Shallow tree (depth 3),0.51,0.5027275710809426
+preprocessing,Standardization,leaky,11,AdaBoost (stumps),0.518,0.5107021644467213
+preprocessing,Standardization,leaky,11,AdaBoost (depth-5 trees),0.544,0.5496966252561475
+preprocessing,Standardization,leaky,11,Deep tree (unlimited),0.511,0.5099257172131147
+preprocessing,Standardization,leaky,11,Random forest,0.534,0.528714539574795
+preprocessing,Standardization,leaky,11,Neural network (MLP),0.494,0.4886934874487704
+preprocessing,Standardization,clean,11,Logistic regression,0.521,0.5061835617315573
+preprocessing,Standardization,clean,11,Shallow tree (depth 3),0.51,0.5027275710809426
+preprocessing,Standardization,clean,11,AdaBoost (stumps),0.518,0.5107021644467213
+preprocessing,Standardization,clean,11,AdaBoost (depth-5 trees),0.544,0.5496966252561475
+preprocessing,Standardization,clean,11,Deep tree (unlimited),0.511,0.5099257172131147
+preprocessing,Standardization,clean,11,Random forest,0.534,0.528714539574795
+preprocessing,Standardization,clean,11,Neural network (MLP),0.51,0.49693423411885246
+preprocessing,Mean imputation,leaky,11,Logistic regression,0.487,0.4957615586577869
+preprocessing,Mean imputation,leaky,11,Shallow tree (depth 3),0.519,0.49817294761782793
+preprocessing,Mean imputation,leaky,11,AdaBoost (stumps),0.496,0.48634413422131145
+preprocessing,Mean imputation,leaky,11,AdaBoost (depth-5 trees),0.491,0.4933001408811476
+preprocessing,Mean imputation,leaky,11,Deep tree (unlimited),0.501,0.5001600922131147
+preprocessing,Mean imputation,leaky,11,Random forest,0.489,0.4919153432377049
+preprocessing,Mean imputation,leaky,11,Neural network (MLP),0.506,0.49036645107581966
+preprocessing,Mean imputation,clean,11,Logistic regression,0.489,0.49570552638319676
+preprocessing,Mean imputation,clean,11,Shallow tree (depth 3),0.519,0.49817294761782793
+preprocessing,Mean imputation,clean,11,AdaBoost (stumps),0.496,0.48634413422131145
+preprocessing,Mean imputation,clean,11,AdaBoost (depth-5 trees),0.481,0.4565229572233606
+preprocessing,Mean imputation,clean,11,Deep tree (unlimited),0.492,0.49137102971311475
+preprocessing,Mean imputation,clean,11,Random forest,0.501,0.48776095030737704
+preprocessing,Mean imputation,clean,11,Neural network (MLP),0.49,0.48593990138319665
+preprocessing,PCA (10 components),leaky,11,Logistic regression,0.509,0.5052910370432605
+preprocessing,PCA (10 components),leaky,11,Shallow tree (depth 3),0.477,0.4831046885189497
+preprocessing,PCA (10 components),leaky,11,AdaBoost (stumps),0.522,0.5131005677112713
+preprocessing,PCA (10 components),leaky,11,AdaBoost (depth-5 trees),0.511,0.49923384983456753
+preprocessing,PCA (10 components),leaky,11,Deep tree (unlimited),0.494,0.494348892382907
+preprocessing,PCA (10 components),leaky,11,Random forest,0.494,0.4986577369164356
+preprocessing,PCA (10 components),leaky,11,Neural network (MLP),0.51,0.5081195914399222
+preprocessing,PCA (10 components),clean,11,Logistic regression,0.494,0.5082716212377627
+preprocessing,PCA (10 components),clean,11,Shallow tree (depth 3),0.504,0.49371876887870014
+preprocessing,PCA (10 components),clean,11,AdaBoost (stumps),0.475,0.4901360666690671
+preprocessing,PCA (10 components),clean,11,AdaBoost (depth-5 trees),0.485,0.4812703289844809
+preprocessing,PCA (10 components),clean,11,Deep tree (unlimited),0.497,0.49691539541750185
+preprocessing,PCA (10 components),clean,11,Random forest,0.487,0.49778956675508396
+preprocessing,PCA (10 components),clean,11,Neural network (MLP),0.497,0.49881376749842965
+preprocessing,Standardization,leaky,12,Logistic regression,0.49,0.5032520520328325
+preprocessing,Standardization,leaky,12,Shallow tree (depth 3),0.502,0.4787896606345702
+preprocessing,Standardization,leaky,12,AdaBoost (stumps),0.468,0.47076353221651546
+preprocessing,Standardization,leaky,12,AdaBoost (depth-5 trees),0.491,0.4959639354229668
+preprocessing,Standardization,leaky,12,Deep tree (unlimited),0.5,0.5000560008960143
+preprocessing,Standardization,leaky,12,Random forest,0.478,0.4871457943327093
+preprocessing,Standardization,leaky,12,Neural network (MLP),0.495,0.5008760140162243
+preprocessing,Standardization,clean,12,Logistic regression,0.49,0.5032360517768285
+preprocessing,Standardization,clean,12,Shallow tree (depth 3),0.502,0.4787896606345702
+preprocessing,Standardization,clean,12,AdaBoost (stumps),0.468,0.47076353221651546
+preprocessing,Standardization,clean,12,AdaBoost (depth-5 trees),0.491,0.4959639354229668
+preprocessing,Standardization,clean,12,Deep tree (unlimited),0.5,0.5000560008960143
+preprocessing,Standardization,clean,12,Random forest,0.478,0.4871457943327093
+preprocessing,Standardization,clean,12,Neural network (MLP),0.502,0.4995479927678843
+preprocessing,Mean imputation,leaky,12,Logistic regression,0.49,0.48716379462071396
+preprocessing,Mean imputation,leaky,12,Shallow tree (depth 3),0.486,0.4937098993583897
+preprocessing,Mean imputation,leaky,12,AdaBoost (stumps),0.498,0.5057240915854654
+preprocessing,Mean imputation,leaky,12,AdaBoost (depth-5 trees),0.503,0.4934518952303237
+preprocessing,Mean imputation,leaky,12,Deep tree (unlimited),0.511,0.5109561752988048
+preprocessing,Mean imputation,leaky,12,Random forest,0.501,0.5156202499239989
+preprocessing,Mean imputation,leaky,12,Neural network (MLP),0.514,0.5058880942095073
+preprocessing,Mean imputation,clean,12,Logistic regression,0.489,0.4872517960287364
+preprocessing,Mean imputation,clean,12,Shallow tree (depth 3),0.485,0.49280588489415833
+preprocessing,Mean imputation,clean,12,AdaBoost (stumps),0.498,0.5057240915854654
+preprocessing,Mean imputation,clean,12,AdaBoost (depth-5 trees),0.502,0.5032800524808397
+preprocessing,Mean imputation,clean,12,Deep tree (unlimited),0.514,0.5140242243875902
+preprocessing,Mean imputation,clean,12,Random forest,0.522,0.5093621497943968
+preprocessing,Mean imputation,clean,12,Neural network (MLP),0.51,0.5071881150098401
+preprocessing,PCA (10 components),leaky,12,Logistic regression,0.501,0.5137122193955104
+preprocessing,PCA (10 components),leaky,12,Shallow tree (depth 3),0.505,0.5047360757772125
+preprocessing,PCA (10 components),leaky,12,AdaBoost (stumps),0.526,0.5096181538904623
+preprocessing,PCA (10 components),leaky,12,AdaBoost (depth-5 trees),0.51,0.4999199987199795
+preprocessing,PCA (10 components),leaky,12,Deep tree (unlimited),0.469,0.4690355045680731
+preprocessing,PCA (10 components),leaky,12,Random forest,0.489,0.49437190995055924
+preprocessing,PCA (10 components),leaky,12,Neural network (MLP),0.488,0.4825517208275332
+preprocessing,PCA (10 components),clean,12,Logistic regression,0.502,0.5055560888974223
+preprocessing,PCA (10 components),clean,12,Shallow tree (depth 3),0.497,0.5002340037440599
+preprocessing,PCA (10 components),clean,12,AdaBoost (stumps),0.514,0.5220483527736444
+preprocessing,PCA (10 components),clean,12,AdaBoost (depth-5 trees),0.511,0.5261324181186899
+preprocessing,PCA (10 components),clean,12,Deep tree (unlimited),0.522,0.5220003520056321
+preprocessing,PCA (10 components),clean,12,Random forest,0.499,0.5033520536328582
+preprocessing,PCA (10 components),clean,12,Neural network (MLP),0.485,0.48869181906910514
+preprocessing,Standardization,leaky,13,Logistic regression,0.506,0.5019645029127457
+preprocessing,Standardization,leaky,13,Shallow tree (depth 3),0.52,0.5227658280519812
+preprocessing,Standardization,leaky,13,AdaBoost (stumps),0.535,0.5322002432622751
+preprocessing,Standardization,leaky,13,AdaBoost (depth-5 trees),0.526,0.5330964726970104
+preprocessing,Standardization,leaky,13,Deep tree (unlimited),0.503,0.5027607067409257
+preprocessing,Standardization,leaky,13,Random forest,0.499,0.5077539850201651
+preprocessing,Standardization,leaky,13,Neural network (MLP),0.508,0.5422748223545227
+preprocessing,Standardization,clean,13,Logistic regression,0.506,0.5019524998399589
+preprocessing,Standardization,clean,13,Shallow tree (depth 3),0.52,0.5227658280519812
+preprocessing,Standardization,clean,13,AdaBoost (stumps),0.535,0.5322002432622751
+preprocessing,Standardization,clean,13,AdaBoost (depth-5 trees),0.526,0.5330964726970104
+preprocessing,Standardization,clean,13,Deep tree (unlimited),0.503,0.5027607067409257
+preprocessing,Standardization,clean,13,Random forest,0.499,0.5077539850201651
+preprocessing,Standardization,clean,13,Neural network (MLP),0.535,0.5429349913577876
+preprocessing,Mean imputation,leaky,13,Logistic regression,0.523,0.5118230266948338
+preprocessing,Mean imputation,leaky,13,Shallow tree (depth 3),0.509,0.518552749503873
+preprocessing,Mean imputation,leaky,13,AdaBoost (stumps),0.51,0.5086722200883427
+preprocessing,Mean imputation,leaky,13,AdaBoost (depth-5 trees),0.498,0.501232315472761
+preprocessing,Mean imputation,leaky,13,Deep tree (unlimited),0.508,0.5070097945073939
+preprocessing,Mean imputation,leaky,13,Random forest,0.517,0.5136574963190577
+preprocessing,Mean imputation,leaky,13,Neural network (MLP),0.527,0.526946898405992
+preprocessing,Mean imputation,clean,13,Logistic regression,0.521,0.511466935535497
+preprocessing,Mean imputation,clean,13,Shallow tree (depth 3),0.509,0.518552749503873
+preprocessing,Mean imputation,clean,13,AdaBoost (stumps),0.51,0.5086722200883427
+preprocessing,Mean imputation,clean,13,AdaBoost (depth-5 trees),0.522,0.5294955508610204
+preprocessing,Mean imputation,clean,13,Deep tree (unlimited),0.511,0.510026566801101
+preprocessing,Mean imputation,clean,13,Random forest,0.497,0.5153639331668908
+preprocessing,Mean imputation,clean,13,Neural network (MLP),0.516,0.5219896293451124
+preprocessing,PCA (10 components),leaky,13,Logistic regression,0.495,0.4966250387868677
+preprocessing,PCA (10 components),leaky,13,Shallow tree (depth 3),0.535,0.5255247812823644
+preprocessing,PCA (10 components),leaky,13,AdaBoost (stumps),0.53,0.5424197363701939
+preprocessing,PCA (10 components),leaky,13,AdaBoost (depth-5 trees),0.511,0.5026092983707501
+preprocessing,PCA (10 components),leaky,13,Deep tree (unlimited),0.513,0.5156960882688363
+preprocessing,PCA (10 components),leaky,13,Random forest,0.51,0.5086922881632555
+preprocessing,PCA (10 components),leaky,13,Neural network (MLP),0.516,0.5097541416315066
+preprocessing,PCA (10 components),clean,13,Logistic regression,0.522,0.5181441944622428
+preprocessing,PCA (10 components),clean,13,Shallow tree (depth 3),0.504,0.48858154913742036
+preprocessing,PCA (10 components),clean,13,AdaBoost (stumps),0.481,0.4685594658091243
+preprocessing,PCA (10 components),clean,13,AdaBoost (depth-5 trees),0.513,0.5166652562351148
+preprocessing,PCA (10 components),clean,13,Deep tree (unlimited),0.497,0.4973242098560956
+preprocessing,PCA (10 components),clean,13,Random forest,0.5,0.4878702886548916
+preprocessing,PCA (10 components),clean,13,Neural network (MLP),0.486,0.4943562588907561
+preprocessing,Standardization,leaky,14,Logistic regression,0.484,0.4713071307130713
+preprocessing,Standardization,leaky,14,Shallow tree (depth 3),0.51,0.5187338733873388
+preprocessing,Standardization,leaky,14,AdaBoost (stumps),0.506,0.5116671667166717
+preprocessing,Standardization,leaky,14,AdaBoost (depth-5 trees),0.486,0.474963496349635
+preprocessing,Standardization,leaky,14,Deep tree (unlimited),0.522,0.5216121612161216
+preprocessing,Standardization,leaky,14,Random forest,0.506,0.508018801880188
+preprocessing,Standardization,leaky,14,Neural network (MLP),0.492,0.4754555455545555
+preprocessing,Standardization,clean,14,Logistic regression,0.484,0.4713391339133914
+preprocessing,Standardization,clean,14,Shallow tree (depth 3),0.51,0.5187338733873388
+preprocessing,Standardization,clean,14,AdaBoost (stumps),0.506,0.5116671667166717
+preprocessing,Standardization,clean,14,AdaBoost (depth-5 trees),0.486,0.474963496349635
+preprocessing,Standardization,clean,14,Deep tree (unlimited),0.522,0.5216121612161216
+preprocessing,Standardization,clean,14,Random forest,0.506,0.508018801880188
+preprocessing,Standardization,clean,14,Neural network (MLP),0.484,0.472003200320032
+preprocessing,Mean imputation,leaky,14,Logistic regression,0.475,0.4687188718871887
+preprocessing,Mean imputation,leaky,14,Shallow tree (depth 3),0.472,0.47005900590059
+preprocessing,Mean imputation,leaky,14,AdaBoost (stumps),0.506,0.5086648664866487
+preprocessing,Mean imputation,leaky,14,AdaBoost (depth-5 trees),0.453,0.4426362636263626
+preprocessing,Mean imputation,leaky,14,Deep tree (unlimited),0.483,0.48285828582858287
+preprocessing,Mean imputation,leaky,14,Random forest,0.489,0.48978497849784974
+preprocessing,Mean imputation,leaky,14,Neural network (MLP),0.481,0.46272627262726274
+preprocessing,Mean imputation,clean,14,Logistic regression,0.474,0.4690789078907891
+preprocessing,Mean imputation,clean,14,Shallow tree (depth 3),0.472,0.47005900590059
+preprocessing,Mean imputation,clean,14,AdaBoost (stumps),0.506,0.5086648664866487
+preprocessing,Mean imputation,clean,14,AdaBoost (depth-5 trees),0.504,0.5012461246124613
+preprocessing,Mean imputation,clean,14,Deep tree (unlimited),0.482,0.4818681868186818
+preprocessing,Mean imputation,clean,14,Random forest,0.482,0.4873607360736073
+preprocessing,Mean imputation,clean,14,Neural network (MLP),0.469,0.46449844984498445
+preprocessing,PCA (10 components),leaky,14,Logistic regression,0.524,0.533568
+preprocessing,PCA (10 components),leaky,14,Shallow tree (depth 3),0.511,0.5057280000000001
+preprocessing,PCA (10 components),leaky,14,AdaBoost (stumps),0.517,0.51968
+preprocessing,PCA (10 components),leaky,14,AdaBoost (depth-5 trees),0.482,0.476116
+preprocessing,PCA (10 components),leaky,14,Deep tree (unlimited),0.507,0.507
+preprocessing,PCA (10 components),leaky,14,Random forest,0.496,0.503676
+preprocessing,PCA (10 components),leaky,14,Neural network (MLP),0.497,0.494888
+preprocessing,PCA (10 components),clean,14,Logistic regression,0.514,0.5415239999999999
+preprocessing,PCA (10 components),clean,14,Shallow tree (depth 3),0.51,0.526096
+preprocessing,PCA (10 components),clean,14,AdaBoost (stumps),0.523,0.535358
+preprocessing,PCA (10 components),clean,14,AdaBoost (depth-5 trees),0.508,0.503304
+preprocessing,PCA (10 components),clean,14,Deep tree (unlimited),0.496,0.496
+preprocessing,PCA (10 components),clean,14,Random forest,0.514,0.515196
+preprocessing,PCA (10 components),clean,14,Neural network (MLP),0.506,0.5133
+preprocessing,Standardization,leaky,15,Logistic regression,0.5,0.49429117792962185
+preprocessing,Standardization,leaky,15,Shallow tree (depth 3),0.511,0.5090513033876879
+preprocessing,Standardization,leaky,15,AdaBoost (stumps),0.508,0.49294498407770715
+preprocessing,Standardization,leaky,15,AdaBoost (depth-5 trees),0.483,0.4855179145796995
+preprocessing,Standardization,leaky,15,Deep tree (unlimited),0.501,0.5007001008145173
+preprocessing,Standardization,leaky,15,Random forest,0.485,0.48475580483589625
+preprocessing,Standardization,leaky,15,Neural network (MLP),0.501,0.5032484677793603
+preprocessing,Standardization,clean,15,Logistic regression,0.5,0.4942831767774559
+preprocessing,Standardization,clean,15,Shallow tree (depth 3),0.511,0.5090513033876879
+preprocessing,Standardization,clean,15,AdaBoost (stumps),0.508,0.49294498407770715
+preprocessing,Standardization,clean,15,AdaBoost (depth-5 trees),0.483,0.4855179145796995
+preprocessing,Standardization,clean,15,Deep tree (unlimited),0.501,0.5007001008145173
+preprocessing,Standardization,clean,15,Random forest,0.485,0.48475580483589625
+preprocessing,Standardization,clean,15,Neural network (MLP),0.491,0.502184314541294
+preprocessing,Mean imputation,leaky,15,Logistic regression,0.487,0.5005920852602775
+preprocessing,Mean imputation,leaky,15,Shallow tree (depth 3),0.505,0.4950192827767199
+preprocessing,Mean imputation,leaky,15,AdaBoost (stumps),0.523,0.5174585140260197
+preprocessing,Mean imputation,leaky,15,AdaBoost (depth-5 trees),0.512,0.5102494759245331
+preprocessing,Mean imputation,leaky,15,Deep tree (unlimited),0.469,0.4686234817813766
+preprocessing,Mean imputation,leaky,15,Random forest,0.506,0.5058608439615304
+preprocessing,Mean imputation,leaky,15,Neural network (MLP),0.497,0.4998079723480181
+preprocessing,Mean imputation,clean,15,Logistic regression,0.49,0.5008281192491718
+preprocessing,Mean imputation,clean,15,Shallow tree (depth 3),0.505,0.4950192827767199
+preprocessing,Mean imputation,clean,15,AdaBoost (stumps),0.506,0.5170404538253509
+preprocessing,Mean imputation,clean,15,AdaBoost (depth-5 trees),0.51,0.49615544638427933
+preprocessing,Mean imputation,clean,15,Deep tree (unlimited),0.476,0.47556448128530504
+preprocessing,Mean imputation,clean,15,Random forest,0.501,0.5021243059000496
+preprocessing,Mean imputation,clean,15,Neural network (MLP),0.497,0.5008801267382503
+preprocessing,PCA (10 components),leaky,15,Logistic regression,0.489,0.49615761576157624
+preprocessing,PCA (10 components),leaky,15,Shallow tree (depth 3),0.522,0.5370477047704771
+preprocessing,PCA (10 components),leaky,15,AdaBoost (stumps),0.513,0.520904090409041
+preprocessing,PCA (10 components),leaky,15,AdaBoost (depth-5 trees),0.516,0.5356575657565756
+preprocessing,PCA (10 components),leaky,15,Deep tree (unlimited),0.498,0.49782978297829783
+preprocessing,PCA (10 components),leaky,15,Random forest,0.508,0.5114631463146315
+preprocessing,PCA (10 components),leaky,15,Neural network (MLP),0.496,0.49938993899389933
+preprocessing,PCA (10 components),clean,15,Logistic regression,0.505,0.4846284628462847
+preprocessing,PCA (10 components),clean,15,Shallow tree (depth 3),0.468,0.4675827582758275
+preprocessing,PCA (10 components),clean,15,AdaBoost (stumps),0.481,0.47579757975797576
+preprocessing,PCA (10 components),clean,15,AdaBoost (depth-5 trees),0.491,0.4954455445544554
+preprocessing,PCA (10 components),clean,15,Deep tree (unlimited),0.492,0.49206920692069206
+preprocessing,PCA (10 components),clean,15,Random forest,0.487,0.4982518251825182
+preprocessing,PCA (10 components),clean,15,Neural network (MLP),0.498,0.5119271927192719
+preprocessing,Standardization,leaky,16,Logistic regression,0.5,0.4946146213430638
+preprocessing,Standardization,leaky,16,Shallow tree (depth 3),0.497,0.4864765379937265
+preprocessing,Standardization,leaky,16,AdaBoost (stumps),0.5,0.4841499423852506
+preprocessing,Standardization,leaky,16,AdaBoost (depth-5 trees),0.511,0.4993918443121439
+preprocessing,Standardization,leaky,16,Deep tree (unlimited),0.51,0.5109307982843607
+preprocessing,Standardization,leaky,16,Random forest,0.499,0.500550140836054
+preprocessing,Standardization,leaky,16,Neural network (MLP),0.508,0.4998559631265604
+preprocessing,Standardization,clean,16,Logistic regression,0.5,0.4946706356827348
+preprocessing,Standardization,clean,16,Shallow tree (depth 3),0.497,0.4864765379937265
+preprocessing,Standardization,clean,16,AdaBoost (stumps),0.5,0.4841499423852506
+preprocessing,Standardization,clean,16,AdaBoost (depth-5 trees),0.511,0.4993918443121439
+preprocessing,Standardization,clean,16,Deep tree (unlimited),0.51,0.5109307982843607
+preprocessing,Standardization,clean,16,Random forest,0.499,0.500550140836054
+preprocessing,Standardization,clean,16,Neural network (MLP),0.507,0.5028167210805966
+preprocessing,Mean imputation,leaky,16,Logistic regression,0.483,0.4860644324947187
+preprocessing,Mean imputation,leaky,16,Shallow tree (depth 3),0.48,0.48454804429934056
+preprocessing,Mean imputation,leaky,16,AdaBoost (stumps),0.493,0.48923324371038984
+preprocessing,Mean imputation,leaky,16,AdaBoost (depth-5 trees),0.505,0.5068297484155944
+preprocessing,Mean imputation,leaky,16,Deep tree (unlimited),0.485,0.48510818769605013
+preprocessing,Mean imputation,leaky,16,Random forest,0.479,0.4942625312079892
+preprocessing,Mean imputation,leaky,16,Neural network (MLP),0.491,0.5007721976826067
+preprocessing,Mean imputation,clean,16,Logistic regression,0.485,0.485956404839639
+preprocessing,Mean imputation,clean,16,Shallow tree (depth 3),0.48,0.48454804429934056
+preprocessing,Mean imputation,clean,16,AdaBoost (stumps),0.493,0.48923324371038984
+preprocessing,Mean imputation,clean,16,AdaBoost (depth-5 trees),0.498,0.5233899878368863
+preprocessing,Mean imputation,clean,16,Deep tree (unlimited),0.485,0.48510818769605013
+preprocessing,Mean imputation,clean,16,Random forest,0.48,0.4987836886242878
+preprocessing,Mean imputation,clean,16,Neural network (MLP),0.497,0.498995742910185
+preprocessing,PCA (10 components),leaky,16,Logistic regression,0.467,0.470101258620206
+preprocessing,PCA (10 components),leaky,16,Shallow tree (depth 3),0.492,0.4877984765125682
+preprocessing,PCA (10 components),leaky,16,AdaBoost (stumps),0.486,0.47457114349712887
+preprocessing,PCA (10 components),leaky,16,AdaBoost (depth-5 trees),0.478,0.47882865374520656
+preprocessing,PCA (10 components),leaky,16,Deep tree (unlimited),0.491,0.4908999475074031
+preprocessing,PCA (10 components),leaky,16,Random forest,0.496,0.49244867947058607
+preprocessing,PCA (10 components),leaky,16,Neural network (MLP),0.505,0.5050348815310207
+preprocessing,PCA (10 components),clean,16,Logistic regression,0.484,0.48146129772919427
+preprocessing,PCA (10 components),clean,16,Shallow tree (depth 3),0.503,0.49769393209621765
+preprocessing,PCA (10 components),clean,16,AdaBoost (stumps),0.502,0.49493105838699464
+preprocessing,PCA (10 components),clean,16,AdaBoost (depth-5 trees),0.5,0.49476075797707153
+preprocessing,PCA (10 components),clean,16,Deep tree (unlimited),0.508,0.5067098361509703
+preprocessing,PCA (10 components),clean,16,Random forest,0.485,0.49358267984725057
+preprocessing,PCA (10 components),clean,16,Neural network (MLP),0.513,0.49956924013960624
+preprocessing,Standardization,leaky,17,Logistic regression,0.499,0.4931137520950754
+preprocessing,Standardization,leaky,17,Shallow tree (depth 3),0.501,0.5042601533655211
+preprocessing,Standardization,leaky,17,AdaBoost (stumps),0.493,0.49277373985463474
+preprocessing,Standardization,leaky,17,AdaBoost (depth-5 trees),0.503,0.5030101083639011
+preprocessing,Standardization,leaky,17,Deep tree (unlimited),0.494,0.49394578204815376
+preprocessing,Standardization,leaky,17,Random forest,0.488,0.48705553399922397
+preprocessing,Standardization,leaky,17,Neural network (MLP),0.511,0.5041061478213216
+preprocessing,Standardization,clean,17,Logistic regression,0.499,0.4930817509430339
+preprocessing,Standardization,clean,17,Shallow tree (depth 3),0.501,0.5042601533655211
+preprocessing,Standardization,clean,17,AdaBoost (stumps),0.493,0.49277373985463474
+preprocessing,Standardization,clean,17,AdaBoost (depth-5 trees),0.503,0.5030101083639011
+preprocessing,Standardization,clean,17,Deep tree (unlimited),0.494,0.49394578204815376
+preprocessing,Standardization,clean,17,Random forest,0.488,0.48705553399922397
+preprocessing,Standardization,clean,17,Neural network (MLP),0.509,0.5026100939633827
+preprocessing,Mean imputation,leaky,17,Logistic regression,0.496,0.48984163429883476
+preprocessing,Mean imputation,leaky,17,Shallow tree (depth 3),0.491,0.48771355768807684
+preprocessing,Mean imputation,leaky,17,AdaBoost (stumps),0.509,0.4920917153017509
+preprocessing,Mean imputation,leaky,17,AdaBoost (depth-5 trees),0.442,0.4373637450948234
+preprocessing,Mean imputation,leaky,17,Deep tree (unlimited),0.485,0.4851914668928081
+preprocessing,Mean imputation,leaky,17,Random forest,0.466,0.4693368961282607
+preprocessing,Mean imputation,leaky,17,Neural network (MLP),0.488,0.4948578148813358
+preprocessing,Mean imputation,clean,17,Logistic regression,0.5,0.48993363761095393
+preprocessing,Mean imputation,clean,17,Shallow tree (depth 3),0.492,0.48852758699313176
+preprocessing,Mean imputation,clean,17,AdaBoost (stumps),0.508,0.4913096871487373
+preprocessing,Mean imputation,clean,17,AdaBoost (depth-5 trees),0.487,0.4766811605217788
+preprocessing,Mean imputation,clean,17,Deep tree (unlimited),0.485,0.485167466028777
+preprocessing,Mean imputation,clean,17,Random forest,0.475,0.4582744978819238
+preprocessing,Mean imputation,clean,17,Neural network (MLP),0.496,0.49180170486137503
+preprocessing,PCA (10 components),leaky,17,Logistic regression,0.488,0.48689075630252104
+preprocessing,PCA (10 components),leaky,17,Shallow tree (depth 3),0.492,0.49949379751900763
+preprocessing,PCA (10 components),leaky,17,AdaBoost (stumps),0.509,0.5119447779111644
+preprocessing,PCA (10 components),leaky,17,AdaBoost (depth-5 trees),0.505,0.4987515006002401
+preprocessing,PCA (10 components),leaky,17,Deep tree (unlimited),0.507,0.5076630652260905
+preprocessing,PCA (10 components),leaky,17,Random forest,0.493,0.4883653461384554
+preprocessing,PCA (10 components),leaky,17,Neural network (MLP),0.495,0.49096038415366144
+preprocessing,PCA (10 components),clean,17,Logistic regression,0.493,0.47707883153261305
+preprocessing,PCA (10 components),clean,17,Shallow tree (depth 3),0.51,0.5059103641456583
+preprocessing,PCA (10 components),clean,17,AdaBoost (stumps),0.503,0.5060384153661466
+preprocessing,PCA (10 components),clean,17,AdaBoost (depth-5 trees),0.475,0.46926770708283316
+preprocessing,PCA (10 components),clean,17,Deep tree (unlimited),0.495,0.4950580232092837
+preprocessing,PCA (10 components),clean,17,Random forest,0.485,0.4881292517006803
+preprocessing,PCA (10 components),clean,17,Neural network (MLP),0.481,0.4779151660664266
+preprocessing,Standardization,leaky,18,Logistic regression,0.51,0.5240636572915625
+preprocessing,Standardization,leaky,18,Shallow tree (depth 3),0.476,0.4786668001201081
+preprocessing,Standardization,leaky,18,AdaBoost (stumps),0.521,0.5242157942147934
+preprocessing,Standardization,leaky,18,AdaBoost (depth-5 trees),0.54,0.5343489140226204
+preprocessing,Standardization,leaky,18,Deep tree (unlimited),0.526,0.5264137723951557
+preprocessing,Standardization,leaky,18,Random forest,0.54,0.54465018516665
+preprocessing,Standardization,leaky,18,Neural network (MLP),0.505,0.5191152036833149
+preprocessing,Standardization,clean,18,Logistic regression,0.51,0.524083675307777
+preprocessing,Standardization,clean,18,Shallow tree (depth 3),0.476,0.4786668001201081
+preprocessing,Standardization,clean,18,AdaBoost (stumps),0.521,0.5242157942147934
+preprocessing,Standardization,clean,18,AdaBoost (depth-5 trees),0.54,0.5343489140226204
+preprocessing,Standardization,clean,18,Deep tree (unlimited),0.526,0.5264137723951557
+preprocessing,Standardization,clean,18,Random forest,0.54,0.54465018516665
+preprocessing,Standardization,clean,18,Neural network (MLP),0.495,0.5157842057852067
+preprocessing,Mean imputation,leaky,18,Logistic regression,0.518,0.5308177359623661
+preprocessing,Mean imputation,leaky,18,Shallow tree (depth 3),0.503,0.4950055049544591
+preprocessing,Mean imputation,leaky,18,AdaBoost (stumps),0.542,0.5464117705935342
+preprocessing,Mean imputation,leaky,18,AdaBoost (depth-5 trees),0.493,0.49092983685316793
+preprocessing,Mean imputation,leaky,18,Deep tree (unlimited),0.486,0.48673806425783206
+preprocessing,Mean imputation,leaky,18,Random forest,0.512,0.5223180862776498
+preprocessing,Mean imputation,leaky,18,Neural network (MLP),0.516,0.5173215894304874
+preprocessing,Mean imputation,clean,18,Logistic regression,0.518,0.5310139125212692
+preprocessing,Mean imputation,clean,18,Shallow tree (depth 3),0.503,0.4950055049544591
+preprocessing,Mean imputation,clean,18,AdaBoost (stumps),0.542,0.5464117705935342
+preprocessing,Mean imputation,clean,18,AdaBoost (depth-5 trees),0.512,0.5266379741767591
+preprocessing,Mean imputation,clean,18,Deep tree (unlimited),0.495,0.49571614453007706
+preprocessing,Mean imputation,clean,18,Random forest,0.515,0.5378300470423379
+preprocessing,Mean imputation,clean,18,Neural network (MLP),0.508,0.5186347712941648
+preprocessing,PCA (10 components),leaky,18,Logistic regression,0.484,0.46801321189070166
+preprocessing,PCA (10 components),leaky,18,Shallow tree (depth 3),0.499,0.48175758182364126
+preprocessing,PCA (10 components),leaky,18,AdaBoost (stumps),0.501,0.46580322290061055
+preprocessing,PCA (10 components),leaky,18,AdaBoost (depth-5 trees),0.481,0.48575317786007405
+preprocessing,PCA (10 components),leaky,18,Deep tree (unlimited),0.492,0.49166249624662195
+preprocessing,PCA (10 components),leaky,18,Random forest,0.503,0.47884496046441793
+preprocessing,PCA (10 components),leaky,18,Neural network (MLP),0.511,0.5199239315383846
+preprocessing,PCA (10 components),clean,18,Logistic regression,0.483,0.4686097487738965
+preprocessing,PCA (10 components),clean,18,Shallow tree (depth 3),0.518,0.5047863076769092
+preprocessing,PCA (10 components),clean,18,AdaBoost (stumps),0.471,0.44279251326193575
+preprocessing,PCA (10 components),clean,18,AdaBoost (depth-5 trees),0.49,0.48168952056851166
+preprocessing,PCA (10 components),clean,18,Deep tree (unlimited),0.509,0.5074467020318287
+preprocessing,PCA (10 components),clean,18,Random forest,0.492,0.48817335602041834
+preprocessing,PCA (10 components),clean,18,Neural network (MLP),0.501,0.5151156040436393
+preprocessing,Standardization,leaky,19,Logistic regression,0.48,0.48623397435897436
+preprocessing,Standardization,leaky,19,Shallow tree (depth 3),0.484,0.49139823717948716
+preprocessing,Standardization,leaky,19,AdaBoost (stumps),0.478,0.4674879807692308
+preprocessing,Standardization,leaky,19,AdaBoost (depth-5 trees),0.517,0.5118709935897435
+preprocessing,Standardization,leaky,19,Deep tree (unlimited),0.505,0.5064102564102565
+preprocessing,Standardization,leaky,19,Random forest,0.489,0.4815805288461538
+preprocessing,Standardization,leaky,19,Neural network (MLP),0.496,0.481005608974359
+preprocessing,Standardization,clean,19,Logistic regression,0.479,0.4862660256410256
+preprocessing,Standardization,clean,19,Shallow tree (depth 3),0.484,0.49139823717948716
+preprocessing,Standardization,clean,19,AdaBoost (stumps),0.478,0.4674879807692308
+preprocessing,Standardization,clean,19,AdaBoost (depth-5 trees),0.517,0.5118709935897435
+preprocessing,Standardization,clean,19,Deep tree (unlimited),0.505,0.5064102564102565
+preprocessing,Standardization,clean,19,Random forest,0.489,0.4815805288461538
+preprocessing,Standardization,clean,19,Neural network (MLP),0.498,0.48899038461538463
+preprocessing,Mean imputation,leaky,19,Logistic regression,0.501,0.47444711538461537
+preprocessing,Mean imputation,leaky,19,Shallow tree (depth 3),0.491,0.49419871794871795
+preprocessing,Mean imputation,leaky,19,AdaBoost (stumps),0.481,0.48515424679487174
+preprocessing,Mean imputation,leaky,19,AdaBoost (depth-5 trees),0.486,0.4831971153846154
+preprocessing,Mean imputation,leaky,19,Deep tree (unlimited),0.502,0.5026442307692308
+preprocessing,Mean imputation,leaky,19,Random forest,0.472,0.48727163461538464
+preprocessing,Mean imputation,leaky,19,Neural network (MLP),0.508,0.497676282051282
+preprocessing,Mean imputation,clean,19,Logistic regression,0.5,0.4746033653846154
+preprocessing,Mean imputation,clean,19,Shallow tree (depth 3),0.491,0.49419871794871795
+preprocessing,Mean imputation,clean,19,AdaBoost (stumps),0.494,0.4876021634615385
+preprocessing,Mean imputation,clean,19,AdaBoost (depth-5 trees),0.487,0.4983133012820513
+preprocessing,Mean imputation,clean,19,Deep tree (unlimited),0.504,0.5052884615384615
+preprocessing,Mean imputation,clean,19,Random forest,0.487,0.48560296474358977
+preprocessing,Mean imputation,clean,19,Neural network (MLP),0.494,0.49458733974358976
+preprocessing,PCA (10 components),leaky,19,Logistic regression,0.511,0.5113984103427723
+preprocessing,PCA (10 components),leaky,19,Shallow tree (depth 3),0.497,0.4901796464672729
+preprocessing,PCA (10 components),leaky,19,AdaBoost (stumps),0.519,0.5024960898592349
+preprocessing,PCA (10 components),leaky,19,AdaBoost (depth-5 trees),0.516,0.5174506282226161
+preprocessing,PCA (10 components),leaky,19,Deep tree (unlimited),0.51,0.509958358500906
+preprocessing,PCA (10 components),leaky,19,Random forest,0.495,0.5014080506898249
+preprocessing,PCA (10 components),leaky,19,Neural network (MLP),0.529,0.5316151381449732
+preprocessing,PCA (10 components),clean,19,Logistic regression,0.5,0.5049461780624103
+preprocessing,PCA (10 components),clean,19,Shallow tree (depth 3),0.5,0.4998999963998704
+preprocessing,PCA (10 components),clean,19,AdaBoost (stumps),0.522,0.5214627726598157
+preprocessing,PCA (10 components),clean,19,AdaBoost (depth-5 trees),0.523,0.5177586393110152
+preprocessing,PCA (10 components),clean,19,Deep tree (unlimited),0.512,0.5118504266153582
+preprocessing,PCA (10 components),clean,19,Random forest,0.498,0.50483017388626
+preprocessing,PCA (10 components),clean,19,Neural network (MLP),0.495,0.5044901616458192
